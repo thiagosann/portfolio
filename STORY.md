@@ -42,13 +42,12 @@ Regra: nenhuma tela parada. Todo trecho tem algo se mexendo, reagindo ao scroll 
 ## Áudio
 - Desligado por padrão, botão 🔊.
 - Sound design gerado em código (Web Audio): ambiente por capítulo + "tic" a cada Pix. Sem música de fundo.
-- "Ouça meu pitch de 60 s" com a voz do Thiago (EN prioridade, PT também).
+- Sem voz do Thiago (decidido em 02/12).
 
 ## Material pendente do Thiago
 - [ ] Pode contar a origem publicamente (Crateús, hospital, suporte)?
 - [ ] Tom: cinematográfico e curto, ou mais técnico?
 - [ ] Fotos: retrato, trabalhando, num cliente/Crateús, foto de Crateús (referência)
-- [ ] Áudio do pitch (EN e PT)
 
 ## Ordem de produção
 1. Protótipo dos capítulos 2 e 3 (validar a sensação da câmera)
