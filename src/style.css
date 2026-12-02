@@ -310,7 +310,7 @@ html[data-mode="relax"] { --accent: #ffb547; }
 @media (max-width: 1000px) { .ag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .ag-grid { grid-template-columns: 1fr; } }
 .ag { display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: var(--r); border: 1px solid var(--line); background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 0%), rgba(192,139,255,.12), transparent 60%), var(--bg-2); transition: transform .3s; }
-.ag.meta { grid-column: span 2; border-color: rgba(192,139,255,.45); }
+.ag.meta { border-color: rgba(192,139,255,.45); }
 @media (max-width: 560px) { .ag.meta { grid-column: auto; } }
 .ag-icon { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; border: 1px solid rgba(192,139,255,.4); color: #c08bff; font-family: var(--mono); font-size: 16px; }
 .ag h3 { font-family: var(--display); font-weight: 400; font-size: 26px; text-transform: uppercase; margin-top: 6px; }

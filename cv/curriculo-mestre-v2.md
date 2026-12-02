@@ -24,6 +24,7 @@ Base: o currículo mestre de 01/12, complementado com o inventário de projetos,
 | UFC, Gestão de Sistemas de Informação (2021–2024, não concluído) | inventário | entrou em Formação |
 | Datas das certificações (Copilot mar/2026, Udemy fev/2026) | inventário | entrou |
 | Skills: MongoDB, Python, Next.js, FastAPI, React/Preact/Vite, xUnit, Inno Setup, OpenCV | inventário + Vercel | entrou |
+| Agente de QA no BTG (test plan → banco → Bruno → pré-validação) | mensagem de 02/12 | entrou no BTG e em Skills |
 
 ## Dúvidas que só você responde
 
@@ -54,6 +55,7 @@ Banking · Account opening and onboarding team
 - Implemented most of the payroll product that PAN's corporate clients use to pay employees through the bank.
 - Event-driven integrations with Kafka, RabbitMQ and GraphQL, with retries and failure handling in critical flows; AWS (DynamoDB, SNS), PostgreSQL.
 - Built an AI-assisted incident diagnostics workflow (GitHub Copilot agent mode + Azure DevOps MCP server + Datadog APM/traces): the agent matches the error time in the logs against PRs and code and points to the breaking change. Investigations went from days to minutes (in one case, ~15 minutes across 3 repositories).
+- The team's AI focal point: built QA agents that read the test plan from Azure DevOps (MCP), pulled matching fixtures from the database (DBCode), generated every scenario as ready-to-run Bruno requests (e.g. all 11 scenarios of a test plan) and pre-validated each flow before handing it over: zero manual setup, just fire and capture evidence.
 - Go-to technical reference: onboarded new developers (environment, architecture, business rules) and reviewed code.
 
 **Software Engineer, Core Banking & Pix — FitBank** · Sep 2023 – Sep 2025 · Remote
@@ -86,7 +88,8 @@ Technology agency: custom systems, websites, automation
 - **Architecture:** event-driven systems, microservices, multi-tenancy, idempotency, observability, payments
 - **Data & infra:** PostgreSQL, SQL Server, SQLite, DynamoDB, MongoDB, Kafka, RabbitMQ, AWS (SNS, DynamoDB), Docker, Azure DevOps CI/CD, Datadog, Vercel
 - **Quality:** xUnit, automated testing, code review, installers with rollback (Inno Setup)
-- **AI:** LLM agents, MCP, RAG, structured outputs, Claude (API and Claude Code), GitHub Copilot agent mode, Ollama, Whisper
+- **AI:** LLM agents (QA, dev, video, marketing, meta-agents), MCP, RAG, structured outputs, Claude (API and Claude Code), GitHub Copilot agent mode, Ollama, Whisper
+- **Tools:** Bruno, DBCode/DBeaver, Azure DevOps Test Plans
 - **Front-end:** React, Preact, Next.js, Vite, GSAP, three.js, Tailwind
 
 ### Education & languages
@@ -114,6 +117,7 @@ Construo sistemas bancários que não podem parar e uso IA como parte do meu jei
 - Implementei a maior parte do produto de folha de pagamento para as empresas clientes do PAN.
 - Integrações orientadas a eventos com Kafka, RabbitMQ e GraphQL, com retry e tratamento de falhas; AWS (DynamoDB, SNS) e PostgreSQL.
 - Fluxo de diagnóstico com IA (Copilot em modo agente, MCP do Azure DevOps e Datadog): cruza o horário do erro com os PRs e o código e aponta a mudança que quebrou. Investigação de dias passou a levar minutos (num caso, ~15 minutos atravessando 3 repositórios).
+- Ponto focal de IA do time: agentes de QA que liam o test plan no Azure DevOps (MCP), buscavam a massa no banco (DBCode), montavam todos os cenários prontos no Bruno (ex.: os 11 cenários de um test plan) e pré-validavam cada fluxo. Zero preparação manual: só disparar e registrar a evidência.
 - Referência técnica do time: onboarding de devs novos e revisão de código.
 
 **Engenheiro de Software, Core Banking e Pix — FitBank** · set/2023 – set/2025 · remoto
@@ -139,7 +143,7 @@ Construo sistemas bancários que não podem parar e uso IA como parte do meu jei
 - **Agenda Society:** reserva de campo mobile-first (React 19, ~106 KB gzip).
 
 ### Competências
-C# · .NET 8/9 · ASP.NET Core · EF Core · GraphQL · Kafka · RabbitMQ · PostgreSQL · SQL Server · SQLite · DynamoDB · MongoDB · AWS · Docker · Datadog · Azure DevOps · xUnit · Python · TypeScript · React/Next.js · microsserviços · multi-tenant · mensageria · idempotência · observabilidade · Pix/pagamentos · IA aplicada (agentes, MCP, RAG, Claude, Copilot)
+C# · .NET 8/9 · ASP.NET Core · EF Core · GraphQL · Kafka · RabbitMQ · PostgreSQL · SQL Server · SQLite · DynamoDB · MongoDB · AWS · Docker · Datadog · Azure DevOps · xUnit · Python · TypeScript · React/Next.js · microsserviços · multi-tenant · mensageria · idempotência · observabilidade · Pix/pagamentos · IA aplicada (agentes de QA/dev/vídeo/marketing, MCP, RAG, Claude, Copilot) · Bruno · DBCode
 
 ### Formação e idiomas
 - Tecnólogo em Análise e Desenvolvimento de Sistemas — UNINTER (2026; confirmar)

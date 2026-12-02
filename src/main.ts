@@ -115,8 +115,9 @@ function render() {
           <div class="big-counter zero"><b>0</b><span class="mono">${t(story.bridge.lost)}</span></div>
         </div>
         <p class="ch-body reveal">${t(story.bridge.body)}</p>
+        <p class="ch-body reveal">${t(story.bridge.qaLine)}</p>
         <div class="incident" data-inc><p class="mono"><i></i>${t(story.bridge.incT)}</p><p>${t(story.bridge.incB)}</p><div class="inc-time"><s>dias</s> → <b>~15 min</b></div></div>
-        <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-case="btg">${t(ui.open)} ${arrow}</button></div>
+        <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-qa>▶ ${t(story.bridge.qaBtn)}</button><button class="btn magnetic" data-case="btg">${t(ui.open)} ${arrow}</button></div>
       </div>
     </div>
   </section>
@@ -545,6 +546,13 @@ document.getElementById('app')!.addEventListener('click', async (e) => {
   }
   if (el.closest('[data-skip]')) { openModal(resumeHTML()); return; }
   if (el.closest('[data-mclose]')) { closeModal(); return; }
+  if (el.closest('[data-qa]')) {
+    openModal('<div data-qa-box></div>', true);
+    const { mountDemo } = await import('./demos/index');
+    await mountDemo(document.querySelector<HTMLElement>('[data-qa-box]')!, projects.find((p) => p.id === 'qa')!, lang);
+    document.querySelector<HTMLElement>('[data-qa-box] [data-go]')?.click();
+    return;
+  }
   const caseBtn = el.closest<HTMLElement>('[data-case]');
   if (caseBtn) { openCase(caseBtn.dataset.case!); return; }
   if (el.closest('[data-close]')) { closeCase(); return; }

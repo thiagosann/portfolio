@@ -10,7 +10,7 @@ Resumo do que usar:
 - Easter eggs: interruptor Foco/Relax; monitor "200 OK — o projeto tá bravo"; PS2 + HD com OPL; Vegvísir + livro com citação; bola de futevôlei com "Altinha streak +1".
 
 Pendências (conflitos com o currículo, não publicar até confirmar):
-- [ ] BTG: internalizado como engenheiro pleno? (currículo diz contrato terminando em dez/2026)
+- [x] BTG: NÃO foi internalizado; saída em dez/2026 (não mencionar demissão no site)
 - [ ] FitBank: cargo de Arquiteto de Software? (currículo: Software Engineer + Dev Lead)
 - [ ] Placas NFC impressas em 3D por ele ou por fornecedor?
 - [ ] "Tese" = Forja? "Projeto Bravo" = VILAO?

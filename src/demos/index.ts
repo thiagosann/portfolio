@@ -4,7 +4,7 @@ import type { Project } from '../story';
 
 const mods: Record<string, () => Promise<{ mount: (el: HTMLElement, lang: Lang) => void }>> = {
   pdv: () => import('./pdv'), aiops: () => import('./aiops'), vilao: () => import('./vilao'), clipforge: () => import('./clipforge'),
-  forja: () => import('./forja'), factory: () => import('./factory'), nfc: () => import('./nfc'), iot: () => import('./iot'),
+  forja: () => import('./forja'), factory: () => import('./factory'), qa: () => import('./qa'), nfc: () => import('./nfc'), iot: () => import('./iot'),
 };
 
 export async function mountDemo(el: HTMLElement, p: Project, lang: Lang) {

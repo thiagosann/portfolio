@@ -159,6 +159,7 @@ export const cases: Case[] = [
       { pt: 'Abertura de contas multi-tenant: uma plataforma servindo duas marcas, com APIs, armazenamento de documentos e integrações externas', en: 'Multi-tenant account opening: one platform serving two brands, with APIs, document storage and third-party integrations' },
       { pt: 'Maior parte da implementação do produto de folha de pagamento para as empresas clientes do PAN', en: 'Most of the implementation of the payroll product for PAN’s corporate clients' },
       { pt: 'Integrações orientadas a eventos com Kafka, RabbitMQ e GraphQL, com retry e tratamento de falhas nos fluxos críticos', en: 'Event-driven integrations with Kafka, RabbitMQ and GraphQL, with retries and failure handling in critical flows' },
+      { pt: 'Ponto focal de IA do time: agentes que liam o test plan do QA (MCP do Azure DevOps), buscavam a massa no banco (DBCode), montavam todos os cenários no Bruno e pré-validavam cada request', en: 'The team’s AI focal point: agents that read the QA test plan (Azure DevOps MCP), fetched fixtures from the database (DBCode), built every scenario in Bruno and pre-validated each request' },
       { pt: 'Referência técnica do time: onboarding de devs novos (ambiente, arquitetura, regras de negócio) e revisão de código', en: 'Go-to technical reference: onboarded new developers (environment, architecture, business rules) and reviewed code' },
     ],
     how: {
@@ -177,10 +178,11 @@ export const cases: Case[] = [
     results: [
       { pt: '130 mil clientes migrados do PAN para o BTG, sem perda de informação', en: '130k customers migrated from PAN to BTG with no data loss' },
       { pt: 'Investigação de incidente de dias para minutos (~15 min em 3 repositórios)', en: 'Incident investigation from days to minutes (~15 min across 3 repositories)' },
+      { pt: 'Cenários de teste do QA preparados e pré-validados pelos agentes, sem trabalho manual: só disparar e tirar o print', en: 'QA test scenarios prepared and pre-validated by agents with zero manual work: just fire and screenshot' },
       { pt: 'Abertura de contas servindo duas marcas na mesma plataforma', en: 'Account opening serving two brands on one platform' },
       { pt: 'Folha de pagamento entregue para as empresas clientes', en: 'Payroll product delivered to corporate clients' },
     ],
-    stack: ['C#', '.NET', 'AWS', 'DynamoDB', 'SNS', 'PostgreSQL', 'Kafka', 'RabbitMQ', 'GraphQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot'],
+    stack: ['C#', '.NET', 'AWS', 'DynamoDB', 'SNS', 'PostgreSQL', 'Kafka', 'RabbitMQ', 'GraphQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot', 'Bruno', 'DBCode'],
   },
   {
     id: 'motos',
@@ -386,6 +388,7 @@ export const career: { org: string; role: T; period: T; bullets: T[] }[] = [
       { pt: 'Migração de 130 mil clientes do Banco PAN para a plataforma do grupo, sem perda de informação.', en: 'Migrated 130k Banco PAN customers onto the group platform with no data loss.' },
       { pt: 'Abertura de contas multi-tenant para duas marcas e produto de folha de pagamento para empresas.', en: 'Multi-tenant account opening for two brands and a corporate payroll product.' },
       { pt: 'Diagnóstico de incidentes com IA (Copilot + MCP + Datadog): de dias para minutos.', en: 'AI-assisted incident diagnosis (Copilot + MCP + Datadog): from days to minutes.' },
+      { pt: 'Ponto focal de IA do time: agentes de QA do test plan ao Bruno, com pré-validação.', en: 'Team AI focal point: QA agents from test plan to Bruno, with pre-flight checks.' },
       { pt: 'Referência técnica: onboarding de devs novos e revisão de código.', en: 'Technical reference: onboarding new developers and code review.' },
     ],
   },
@@ -499,6 +502,7 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     title: { pt: 'IA aplicada', en: 'Applied AI' },
     text: { pt: 'IA como parte da engenharia, com regra escrita e aprovação humana.', en: 'AI as part of engineering, with written rules and human approval.' },
     proof: [
+      { pt: 'Ponto focal de IA no time do BTG: agente de QA do test plan ao Bruno, com pré-validação', en: 'AI focal point on the BTG team: a QA agent from test plan to Bruno, with pre-flight checks' },
       { pt: 'Time de agentes que opera a Bravo e construiu o sistema da loja', en: 'An agent team that runs Bravo and built the shop system' },
       { pt: 'LLM local com RAG (VILAO) e pipeline Whisper + Claude (ClipForge)', en: 'Local LLM with RAG (VILAO) and a Whisper + Claude pipeline (ClipForge)' },
     ],
