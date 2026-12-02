@@ -6,7 +6,7 @@ import './style.css';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { profile, ui, stats, cases, sites, lab, career, education, stack, type Lang, type Case } from './content';
+import { profile, ui, stats, cases, sites, lab, career, education, stack, fundamentals, type Lang, type Case } from './content';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -35,7 +35,7 @@ function render() {
   <header class="nav">
     <a href="#top" class="logo" aria-label="${profile.name}"><span>TS</span></a>
     <nav class="nav-links">
-      <a href="#work">${t(ui.nav.work)}</a><a href="#web">${t(ui.nav.web)}</a><a href="#lab">${t(ui.nav.lab)}</a><a href="#career">${t(ui.nav.career)}</a><a href="#contact">${t(ui.nav.contact)}</a>
+      <a href="#work">${t(ui.nav.work)}</a><a href="#engine">${t(ui.nav.engine)}</a><a href="#fund">${t(ui.nav.fund)}</a><a href="#web">${t(ui.nav.web)}</a><a href="#lab">${t(ui.nav.lab)}</a><a href="#career">${t(ui.nav.career)}</a><a href="#contact">${t(ui.nav.contact)}</a>
     </nav>
     <div class="nav-right">
       <button class="lang" data-lang aria-label="Language">
@@ -93,9 +93,37 @@ function render() {
     </div>
   </section>
 
+  <section class="section wrap" id="engine">
+    <div class="section-head">
+      <p class="eyebrow mono">02 — ${t(ui.nav.engine)}</p>
+      <h2 class="reveal">${t(ui.engineTitle)}</h2>
+      <p class="section-lead reveal">${t(ui.engineLead)}</p>
+    </div>
+    <div class="engine" data-engine></div>
+    <p class="engine-note">${t(ui.engineNote)}</p>
+  </section>
+
+  <section class="section wrap" id="fund">
+    <div class="section-head">
+      <p class="eyebrow mono">03 — ${t(ui.nav.fund)}</p>
+      <h2 class="reveal">${t(ui.fundTitle)}</h2>
+      <p class="section-lead reveal">${t(ui.fundLead)}</p>
+    </div>
+    <div class="fund">
+      ${fundamentals.map((f, i) => `
+        <article class="fund-card reveal">
+          <span class="mono fund-n">${String(i + 1).padStart(2, '0')}</span>
+          <h3>${t(f.title)}</h3>
+          <p>${t(f.text)}</p>
+          <ul>${f.proof.map((p) => `<li>${t(p)}</li>`).join('')}</ul>
+          <span class="mono fund-tech">${f.tech}</span>
+        </article>`).join('')}
+    </div>
+  </section>
+
   <section class="section wrap" id="web">
     <div class="section-head">
-      <p class="eyebrow mono">02 — ${t(ui.nav.web)}</p>
+      <p class="eyebrow mono">04 — ${t(ui.nav.web)}</p>
       <h2 class="reveal">${t(ui.webTitle)}</h2>
       <p class="section-lead reveal">${t(ui.webLead)}</p>
     </div>
@@ -117,13 +145,14 @@ function render() {
 
   <section class="section wrap" id="lab">
     <div class="section-head">
-      <p class="eyebrow mono">03 — ${t(ui.nav.lab)}</p>
+      <p class="eyebrow mono">05 — ${t(ui.nav.lab)}</p>
       <h2 class="reveal">${t(ui.labTitle)}</h2>
       <p class="section-lead reveal">${t(ui.labLead)}</p>
     </div>
     <div class="lab">
-      ${lab.map((l) => `
-        <${l.href ? `a href="${l.href}" target="_blank" rel="noopener"` : 'div'} class="lab-card reveal">
+      ${lab.map((l, i) => `
+        <${l.href ? `a href="${l.href}" target="_blank" rel="noopener"` : 'div'} class="lab-card reveal ${i === 0 && l.shot ? 'lab-feature' : ''}">
+          ${i === 0 && l.shot ? `<img src="${l.shot}" alt="${l.name}" loading="lazy" width="1440" height="900">` : ''}
           <span class="lab-top mono"><span>${t(l.tag)}</span><span class="status">${t(l.status)}</span></span>
           <h3>${l.name}${l.href ? ` ${arrow}` : ''}</h3>
           <p>${t(l.desc)}</p>
@@ -134,7 +163,7 @@ function render() {
 
   <section class="section wrap" id="career">
     <div class="section-head">
-      <p class="eyebrow mono">04 — ${t(ui.nav.career)}</p>
+      <p class="eyebrow mono">06 — ${t(ui.nav.career)}</p>
       <h2 class="reveal">${t(ui.careerTitle)}</h2>
     </div>
     <div class="career-grid">
@@ -160,7 +189,7 @@ function render() {
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <p class="eyebrow mono">05 — ${t(ui.nav.contact)}</p>
+      <p class="eyebrow mono">07 — ${t(ui.nav.contact)}</p>
       <h2 class="contact-title reveal">${t(ui.contactTitleA)}<br><em>${t(ui.contactTitleB)}</em></h2>
       <p class="section-lead reveal">${t(ui.contactLead)}</p>
       <div class="contact-links reveal">${contactLinks()}</div>
@@ -267,6 +296,14 @@ function bind() {
       card.style.setProperty('--my', `${e.clientY - r.top}px`);
     });
   });
+
+  const engineEl = document.querySelector<HTMLElement>('[data-engine]')!;
+  const eio = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) return;
+    eio.disconnect();
+    import('./engine').then(({ mountEngine }) => mountEngine(engineEl, lang));
+  }, { rootMargin: '600px' });
+  eio.observe(engineEl);
 
   animate();
   if (location.hash.startsWith('#case/')) openCase(location.hash.slice(6), false);
