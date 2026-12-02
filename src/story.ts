@@ -165,3 +165,17 @@ export const agents = {
   ],
   factoryTitle: { pt: 'Teste o agente que cria agentes', en: 'Try the agent that builds agents' },
 };
+
+export const once = {
+  a: { pt: 'EU SÓ FAÇO', en: 'I ONLY DO IT' },
+  b: { pt: 'A PRIMEIRA VEZ.', en: 'THE FIRST TIME.' },
+  sub: { pt: 'Da segunda em diante, meus agentes já sabem executar. Vale para tudo: código, teste, site, conteúdo, sistema.', en: 'From the second time on, my agents already know how to run it. That goes for everything: code, tests, websites, content, systems.' },
+  me: { pt: 'eu estruturo', en: 'I structure it' },
+  agent: { pt: 'agente executa', en: 'agent runs it' },
+  run: { pt: 'execução', en: 'run' },
+  examples: [
+    { k: { pt: 'Teste · BTG', en: 'Testing · BTG' }, first: { pt: 'Estruturei o ambiente de teste uma vez.', en: 'I structured the test environment once.' }, then: { pt: 'Todo test plan depois: os agentes já sabiam arquitetar o teste e preparar o cenário.', en: 'Every test plan after that: the agents already knew how to design the test and set up the scenario.' } },
+    { k: { pt: 'Mapa · Hélio', en: 'Map · Hélio' }, first: { pt: 'Fiz o mapa de clientes para energia solar.', en: 'I built the customer map for solar energy.' }, then: { pt: 'O mesmo mapa vira imobiliária, clínica, revenda, rede de lojas: qualquer base com endereço.', en: 'The same map becomes real estate, clinics, dealerships, retail chains: any base with an address.' } },
+    { k: { pt: 'Sites · Bravo', en: 'Websites · Bravo' }, first: { pt: 'Escrevi o motor de movimento num site.', en: 'I wrote the motion engine for one site.' }, then: { pt: 'Nos nichos seguintes, zero arquivos de animação alterados. Só o conteúdo muda.', en: 'On the next niches, zero animation files changed. Only the content changes.' } },
+  ],
+};

@@ -44,7 +44,7 @@ Senior Backend Engineer (.NET/C#) · Fintech & Payments (Pix) · Applied AI (LLM
 Crateús, CE, Brazil · Remote (UTC-3) · thiagosann10@gmail.com · linkedin.com/in/thiagosantana-dev · thiago-santana.vercel.app
 
 ### Summary
-Backend engineer who builds banking systems that can't go down, and uses AI as part of how he builds them. 3+ years shipping critical C#/.NET systems in Brazilian banking and fintech: I owned Pix (Brazil's Central Bank instant payments) end to end at FitBank, at a peak of 2 million transactions per hour (~550/s), and was part of the BTG Pactual team that migrated 130,000 Banco PAN customers onto the group platform with zero data loss. I've led technically with and without the title: dev lead on Pix infrastructure and the go-to technical reference at a large bank. On the side I founded Bravo Home, where I ship custom systems to real clients and run operations with a team of AI agents.
+Backend engineer who builds banking systems that can't go down, and uses AI as part of how he builds them. 3+ years shipping critical C#/.NET systems in Brazilian banking and fintech: I owned Pix (Brazil's Central Bank instant payments) end to end at FitBank, at a peak of 2 million transactions per hour (~550/s), and was part of the BTG Pactual team that migrated 130,000 Banco PAN customers onto the group platform with zero data loss. I've led technically with and without the title: dev lead on Pix infrastructure and the go-to technical reference at a large bank. On the side I founded Bravo Home, where I ship custom systems to real clients and run operations with a team of AI agents. My rule: I only do something by hand the first time; from then on, my agents know how to run it.
 
 ### Experience
 
@@ -107,7 +107,7 @@ Engenheiro Backend Sênior .NET/C# · Fintech e Pagamentos (Pix) · IA aplicada
 Crateús-CE · Remoto · thiagosann10@gmail.com · linkedin.com/in/thiagosantana-dev · thiago-santana.vercel.app
 
 ### Resumo
-Construo sistemas bancários que não podem parar e uso IA como parte do meu jeito de construir. São mais de 3 anos em sistemas críticos em C#/.NET em banco e fintech. No FitBank fui responsável pelo Pix de ponta a ponta, com pico de 2 milhões de transações por hora (~550 por segundo). No grupo BTG Pactual fiz parte do time que migrou 130 mil clientes do Banco PAN para a plataforma do grupo, sem perda de informação. Fui dev lead da infraestrutura Pix e referência técnica do time. Em paralelo, fundei a Bravo Home, onde entrego sistemas sob medida para clientes reais e opero a empresa com um time de agentes de IA.
+Construo sistemas bancários que não podem parar e uso IA como parte do meu jeito de construir. São mais de 3 anos em sistemas críticos em C#/.NET em banco e fintech. No FitBank fui responsável pelo Pix de ponta a ponta, com pico de 2 milhões de transações por hora (~550 por segundo). No grupo BTG Pactual fiz parte do time que migrou 130 mil clientes do Banco PAN para a plataforma do grupo, sem perda de informação. Fui dev lead da infraestrutura Pix e referência técnica do time. Em paralelo, fundei a Bravo Home, onde entrego sistemas sob medida para clientes reais e opero a empresa com um time de agentes de IA. Minha regra: só faço na mão a primeira vez; da segunda em diante, meus agentes já sabem executar.
 
 ### Experiência
 

@@ -8,7 +8,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import { profile, ui, ribbons, stats, cases, sites, career, education, stack, fundamentals, type Lang, type Case } from './content';
-import { story, photos, projects, agents } from './story';
+import { story, photos, projects, agents, once } from './story';
 import type { World } from './world';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -131,6 +131,17 @@ function render() {
         <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-case="motos">${t(caseById('motos').title)} ${arrow}</button><button class="btn magnetic" data-case="aiops">${t(caseById('aiops').title)} ${arrow}</button></div>
       </div>
       <div class="side-photo reveal">${photo('client')}</div>
+    </div>
+  </section>
+
+  <section class="once" id="uma-vez">
+    <div class="wrap">
+      <h2 class="once-title"><span class="reveal">${t(once.a)}</span><span class="outline reveal">${t(once.b)}</span></h2>
+      <p class="once-sub reveal">${t(once.sub)}</p>
+      <div class="ledger" data-ledger>
+        ${Array.from({ length: 9 }, (_, i) => `<div class="lg-row ${i === 0 ? 'me' : ''}" style="--d:${i * 0.14}s;--w:${i === 0 ? 100 : 9 + ((i * 7) % 5)}%"><span class="mono">${i + 1}ª ${t(once.run)}</span><i><b></b></i><em class="mono">${i === 0 ? t(once.me) : `${t(once.agent)} ✓`}</em></div>`).join('')}
+      </div>
+      <div class="once-ex">${once.examples.map((x) => `<article class="reveal"><p class="mono">${t(x.k)}</p><h3><span>1ª</span> ${t(x.first)}</h3><p><span>2ª+</span> ${t(x.then)}</p></article>`).join('')}</div>
     </div>
   </section>
 
@@ -449,7 +460,7 @@ function bind() {
 function animate() {
   mm?.revert();
   mm = gsap.matchMedia();
-  if (reduced) { document.querySelector('.hscroll')?.classList.add('static'); return; }
+  if (reduced) { document.querySelector('.hscroll')?.classList.add('static'); document.querySelector('[data-ledger]')?.classList.add('on'); return; }
 
   gsap.fromTo('.mega .line > span', { yPercent: 110 }, { yPercent: 0, duration: 1.4, ease: 'expo.out', stagger: 0.12, delay: 0.2 });
   gsap.fromTo('.reveal-now', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'power3.out', stagger: 0.08, delay: 0.55 });
@@ -462,6 +473,7 @@ function animate() {
     gsap.fromTo(el, { y: 44, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
   gsap.fromTo('.incident', { opacity: 0 }, { opacity: 1, scrollTrigger: { trigger: '#travessia', start: '55% bottom', end: '60% bottom', scrub: true } });
   gsap.to('.talk-track', { xPercent: -30, ease: 'none', scrollTrigger: { trigger: '.final', start: 'top bottom', end: 'bottom top', scrub: true } });
+  ScrollTrigger.create({ trigger: '[data-ledger]', start: 'top 80%', once: true, onEnter: () => document.querySelector('[data-ledger]')?.classList.add('on') });
   gsap.to('.progress i', { scaleX: 1, ease: 'none', scrollTrigger: { start: 0, end: 'max', scrub: true } });
 
   mm.add('(min-width: 900px)', () => {
