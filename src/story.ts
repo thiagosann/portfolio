@@ -104,7 +104,7 @@ export const story = {
     n: '07',
     kicker: { pt: 'Próximo capítulo', en: 'Next chapter' },
     title: { pt: 'O próximo sistema que não pode parar pode ser o seu.', en: 'The next system that can’t go down could be yours.' },
-    quote: { pt: 'Progresso consistente vence intensidade esporádica. No design de sistemas, no treino e na vida.', en: 'Consistent progress beats sporadic intensity. In system design, in the gym, and in life.' },
+    quote: { pt: 'O que eu aprendo com IA vira estrutura para o time. Da segunda vez em diante, todo mundo entrega mais rápido.', en: 'What I learn with AI becomes structure for the team. From the second time on, everyone ships faster.' },
   },
 
   eggs: {
