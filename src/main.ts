@@ -115,7 +115,6 @@ function render() {
           <div class="big-counter zero"><b>0</b><span class="mono">${t(story.bridge.lost)}</span></div>
         </div>
         <p class="ch-body reveal">${t(story.bridge.body)}</p>
-        <p class="ch-body reveal">${t(story.bridge.qaLine)}</p>
         <div class="incident" data-inc><p class="mono"><i></i>${t(story.bridge.incT)}</p><p>${t(story.bridge.incB)}</p><div class="inc-time"><s>dias</s> → <b>~15 min</b></div></div>
         <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-qa>▶ ${t(story.bridge.qaBtn)}</button><button class="btn magnetic" data-case="btg">${t(ui.open)} ${arrow}</button></div>
       </div>
@@ -123,14 +122,13 @@ function render() {
   </section>
 
   <section class="chap tall" id="retorno" data-k="5" style="--accent:#ffb547">
-    <div class="bigword" aria-hidden="true">BRAVO</div>
-    <div class="sticky wrap two">
+    <div class="bigword" aria-hidden="true">BUILD</div>
+    <div class="sticky wrap">
       <div class="panel">
         ${chapterHead(story.home.n, story.home.kicker, story.home.title)}
         <p class="ch-body reveal">${t(story.home.body)}</p>
         <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-case="motos">${t(caseById('motos').title)} ${arrow}</button><button class="btn magnetic" data-case="aiops">${t(caseById('aiops').title)} ${arrow}</button></div>
       </div>
-      <div class="side-photo reveal">${photo('client')}</div>
     </div>
   </section>
 
@@ -147,7 +145,7 @@ function render() {
 
   <section class="solid" id="projetos">
     <div class="wrap">
-      <div class="sec-head"><p class="mono ch-kicker reveal"><span>04 · Bravo</span>${t(story.home.projects)}</p><p class="ch-body reveal">${t(story.home.projectsLead)}</p></div>
+      <div class="sec-head"><p class="mono ch-kicker reveal"><span>04 · Projetos</span>${t(story.home.projects)}</p><p class="ch-body reveal">${t(story.home.projectsLead)}</p></div>
       <div class="pj-grid">
         ${projects.map((pj) => `
           <article class="pj reveal" data-pj="${pj.id}">
@@ -381,7 +379,7 @@ function onScroll() {
     world?.setLocal(a.k, lp);
     if (a.k === 4) {
       const mig = document.querySelector('[data-mig]');
-      if (mig) mig.textContent = Math.round(Math.min(1, lp * 1.25) * 130000).toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US');
+      if (mig) mig.textContent = Math.round(Math.min(1, lp * 1.25) * 28000000).toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US');
       document.querySelector('[data-inc]')?.classList.toggle('on', lp > 0.6);
     }
     if (a.k === 3 && lp > 0 && !pixStart) pixStart = performance.now();

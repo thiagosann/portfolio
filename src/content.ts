@@ -18,12 +18,12 @@ export const ui = {
   nav: { work: { pt: 'Cases', en: 'Work' }, engine: { pt: 'Sala de máquinas', en: 'Engine room' }, fund: { pt: 'Fundamentos', en: 'Fundamentals' }, web: { pt: 'Web', en: 'Web' }, lab: { pt: 'Lab', en: 'Lab' }, career: { pt: 'Carreira', en: 'Career' }, contact: { pt: 'Contato', en: 'Contact' } },
   cv: { pt: 'Currículo', en: 'Résumé' },
   available: { pt: 'Disponível para vagas remotas', en: 'Open to remote roles' },
-  heroKicker: { pt: 'Backend Engineer · .NET / C# · Fintech · IA aplicada', en: 'Backend Engineer · .NET / C# · Fintech · Applied AI' },
+  heroKicker: { pt: 'Engenheiro de Software Sênior · C#/.NET · Microsserviços · AWS', en: 'Senior Software Engineer · C#/.NET · Microservices · AWS' },
   heroTitleA: { pt: 'Construo sistemas', en: 'I build systems' },
   heroTitleB: { pt: 'que não podem parar.', en: 'that can’t go down.' },
   heroLead: {
-    pt: 'Operei o Pix de ponta a ponta em escala de milhões por hora, migrei 130 mil clientes do Banco PAN para a plataforma do BTG Pactual e entrego sistemas completos para empresas reais, usando IA como parte do meu jeito de construir.',
-    en: 'I ran Pix end to end at millions of transactions per hour, migrated 130k Banco PAN customers onto BTG Pactual’s platform, and ship complete systems for real businesses, with AI built into how I work.',
+    pt: 'Engenheiro de Software Sênior com cerca de 3 anos e meio em sistemas financeiros críticos de alto volume. Pix de ponta a ponta no pico de 2 milhões por hora, migração de 28 milhões de clientes do Banco PAN para o BTG Pactual sem perda de dados, e IA aplicada no dia a dia da engenharia.',
+    en: 'Senior Software Engineer with about three and a half years on high-volume, mission-critical financial systems. Pix end to end at a peak of 2 million per hour, the migration of 28 million Banco PAN customers to BTG Pactual with zero data loss, and AI built into day-to-day engineering.',
   },
   heroCta: { pt: 'Ver os cases', en: 'See the work' },
   sceneCaption: { pt: 'Cada pulso é um Pix. No pico, eram ~550 por segundo.', en: 'Each pulse is a Pix payment. At peak, ~550 per second.' },
@@ -37,7 +37,7 @@ export const ui = {
   fundTitle: { pt: 'Fundamentos', en: 'Fundamentals' },
   fundLead: { pt: 'O que sustenta tudo isso. Cada fundamento com a prova de onde eu usei.', en: 'What holds it all together. Each fundamental with proof of where I used it.' },
   webTitle: { pt: 'Sites no ar', en: 'Live websites' },
-  webLead: { pt: 'Sites para negócios locais pela Bravo Home: briefing, design, código, SEO local e publicação. Todos clicáveis.', en: 'Sites for local businesses through Bravo Home: brief, design, code, local SEO and launch. All clickable.' },
+  webLead: { pt: 'Front-end com movimento, SEO local e deploy na Vercel. Todos no ar e clicáveis.', en: 'Motion-driven front-ends, local SEO and Vercel deploys. All live and clickable.' },
   visit: { pt: 'Visitar', en: 'Visit' },
   labTitle: { pt: 'Lab', en: 'Lab' },
   labLead: { pt: 'Produtos, protótipos e ferramentas que construo para mim e para testar ideias.', en: 'Products, prototypes and tools I build for myself and to test ideas.' },
@@ -62,15 +62,15 @@ export const ui = {
 };
 
 export const ribbons: { a: T; b: T } = {
-  a: { pt: 'PIX · 2 MILHÕES POR HORA ✦ BANCO PAN → BTG ✦ 130 MIL CLIENTES MIGRADOS ✦ ZERO PERDA DE DADO ✦ 20+ RELEASES EM PRODUÇÃO ✦ DEV LEAD ✦', en: 'PIX · 2 MILLION PER HOUR ✦ BANCO PAN → BTG ✦ 130K CUSTOMERS MIGRATED ✦ ZERO DATA LOSS ✦ 20+ PRODUCTION RELEASES ✦ DEV LEAD ✦' },
-  b: { pt: '.NET 9 ✦ C# ✦ KAFKA ✦ RABBITMQ ✦ POSTGRESQL ✦ DYNAMODB ✦ AWS ✦ DATADOG ✦ MCP ✦ RAG ✦ AGENTES DE IA ✦', en: '.NET 9 ✦ C# ✦ KAFKA ✦ RABBITMQ ✦ POSTGRESQL ✦ DYNAMODB ✦ AWS ✦ DATADOG ✦ MCP ✦ RAG ✦ AI AGENTS ✦' },
+  a: { pt: 'PIX · 2 MILHÕES POR HORA ✦ BANCO PAN → BTG ✦ 28 MILHÕES DE CLIENTES MIGRADOS ✦ ZERO PERDA DE DADO ✦ 50+ RELEASES EM PRODUÇÃO ✦ TECH LEAD ✦', en: 'PIX · 2 MILLION PER HOUR ✦ BANCO PAN → BTG ✦ 28 MILLION CUSTOMERS MIGRATED ✦ ZERO DATA LOSS ✦ 50+ PRODUCTION RELEASES ✦ TECH LEAD ✦' },
+  b: { pt: 'C# ✦ .NET 8 ✦ MICROSSERVIÇOS ✦ RABBITMQ ✦ AWS SQS/SNS ✦ POSTGRESQL ✦ REDIS ✦ KUBERNETES ✦ DATADOG ✦ MCP ✦ AGENTES DE IA ✦', en: 'C# ✦ .NET 8 ✦ MICROSERVICES ✦ RABBITMQ ✦ AWS SQS/SNS ✦ POSTGRESQL ✦ REDIS ✦ KUBERNETES ✦ DATADOG ✦ MCP ✦ AI AGENTS ✦' },
 };
 
 export const stats: { value: string; label: T }[] = [
+  { value: '28 mi', label: { pt: 'clientes migrados do PAN para o BTG, zero perda', en: 'customers migrated from PAN to BTG, zero loss' } },
   { value: '2M', label: { pt: 'Pix por hora no pico (FitBank)', en: 'Pix payments per hour at peak (FitBank)' } },
-  { value: '20+', label: { pt: 'releases em produção num core bancário', en: 'production releases on a core banking system' } },
-  { value: '130 mil', label: { pt: 'clientes migrados do PAN para o BTG, zero perda', en: 'customers migrated from PAN to BTG, zero loss' } },
-  { value: '130+', label: { pt: 'testes automatizados no sistema da loja', en: 'automated tests in the dealership system' } },
+  { value: '50+', label: { pt: 'releases do Pix em produção', en: 'Pix production releases' } },
+  { value: '-90%', label: { pt: 'no tempo de investigação de incidentes, com agentes de IA', en: 'incident investigation time, with AI agents' } },
 ];
 
 export type Case = {
@@ -97,7 +97,7 @@ export const cases: Case[] = [
     id: 'pix',
     tag: { pt: 'Fintech · Core Banking', en: 'Fintech · Core Banking' },
     title: { pt: 'Pix ponta a ponta', en: 'Pix, end to end' },
-    org: { pt: 'FitBank · Engenheiro de Software e Dev Lead', en: 'FitBank · Software Engineer & Dev Lead' },
+    org: { pt: 'FitBank · Engenheiro de Software e Tech Lead', en: 'FitBank · Software Engineer & Tech Lead' },
     year: '2023 — 2025',
     summary: {
       pt: 'Dono técnico do ciclo completo do Pix: chaves, Pix In/Out, agendado, recorrente, automático e QR codes, integrado ao Banco Central.',
@@ -114,7 +114,9 @@ export const cases: Case[] = [
       { pt: 'Desenvolvimento e evolução de Pix In/Out, Agendado, Recorrente, Automático e QR estático/dinâmico', en: 'Built and evolved Pix in/out, scheduled, recurring, automatic and static/dynamic QR' },
       { pt: 'Integração com o SPI e o DICT do Banco Central', en: 'Integration with the Central Bank’s SPI and DICT' },
       { pt: 'Resposta a incidentes em produção e análise de causa raiz', en: 'Production incident response and root-cause analysis' },
-      { pt: 'Dev Lead de jul/2024 a abr/2025: decisões técnicas, entregas e ciclo de release, revisão de código e arquitetura e mentoria, sem sair do código', en: 'Dev Lead from Jul 2024 to Apr 2025: technical decisions, delivery and release cycle, code and architecture reviews and mentoring, while still coding' },
+      { pt: 'Tech Lead de jul/2024 a abr/2025, liderando 3 desenvolvedores: refinamento com arquitetos e POs, ciclo de releases, code review e mentoria, sem sair do código', en: 'Tech Lead from Jul 2024 to Apr 2025, leading 3 developers: refinement with architects and POs, release cycle, code review and mentoring, still writing code' },
+      { pt: 'Adequações regulatórias do Banco Central entregues dentro do prazo', en: 'Central Bank regulatory changes delivered on schedule' },
+      { pt: 'Microsserviços C#/.NET com RabbitMQ, MongoDB, MySQL, Redis, Docker e Kubernetes', en: 'C#/.NET microservices with RabbitMQ, MongoDB, MySQL, Redis, Docker and Kubernetes' },
     ],
     how: {
       kind: 'flow',
@@ -132,63 +134,65 @@ export const cases: Case[] = [
     },
     results: [
       { pt: '2 milhões de Pix por hora no pico (~550 por segundo)', en: '2 million Pix payments per hour at peak (~550 per second)' },
-      { pt: '20+ releases em produção, quase semanais, as críticas de madrugada', en: '20+ production releases, almost weekly, critical ones overnight' },
+      { pt: '50+ releases do Pix em produção, em ritmo praticamente semanal', en: '50+ Pix production releases, at an almost weekly pace' },
+      { pt: 'Pix Automático e o ciclo completo do Pix disponibilizados como produtos comercializados pela empresa', en: 'Pix Automático and the full Pix lifecycle shipped as products the company sells' },
       { pt: 'Todo o portfólio de produtos Pix sob a minha responsabilidade técnica', en: 'The whole Pix product line under my technical ownership' },
     ],
-    stack: ['C#', '.NET', 'RabbitMQ', 'SQL', 'ASP.NET MVC', 'SPI / DICT'],
+    stack: ['C#', '.NET', 'RabbitMQ', 'MongoDB', 'MySQL', 'Redis', 'Docker', 'Kubernetes', 'SPI / DICT'],
   },
   {
     id: 'btg',
     tag: { pt: 'Banco · Migração · Onboarding', en: 'Banking · Migration · Onboarding' },
     title: { pt: 'Migração Banco PAN → BTG', en: 'Banco PAN → BTG migration' },
-    org: { pt: 'Grupo BTG Pactual (via Act Digital) · Backend Engineer .NET', en: 'BTG Pactual group (via Act Digital) · .NET Backend Engineer' },
+    org: { pt: 'BTG Pactual e Banco PAN (via act digital) · Engenheiro de Software Sênior', en: 'BTG Pactual & Banco PAN (via act digital) · Senior Software Engineer' },
     year: '2025 — 2026',
-    summary: {
-      pt: 'Time de onboarding que migrou os clientes do Banco PAN para a plataforma do BTG: 130 mil clientes, zero perda de informação. Também entreguei a abertura de contas multimarca e a folha de pagamento para empresas.',
-      en: 'Onboarding team that migrated Banco PAN customers onto BTG’s platform: 130k customers, zero data loss. I also shipped multi-brand account opening and a corporate payroll product.',
-    },
-    metric: { value: '130 mil', label: { pt: 'clientes migrados, zero perda', en: 'customers migrated, zero loss' } },
-    accent: '#7aa2ff',
     word: { pt: 'PAN→BTG', en: 'PAN→BTG' },
+    summary: {
+      pt: 'Time de abertura de contas e onboarding na migração de 28 milhões de clientes do Banco PAN para o BTG Pactual: zero perda de dados e entrega de 1 a 2 semanas antes do prazo.',
+      en: 'Account opening and onboarding team on the migration of 28 million Banco PAN customers to BTG Pactual: zero data loss, delivered 1 to 2 weeks ahead of schedule.',
+    },
+    metric: { value: '28 mi', label: { pt: 'clientes migrados, zero perda', en: 'customers migrated, zero loss' } },
+    accent: '#7aa2ff',
     context: {
-      pt: 'Depois que o BTG adquiriu o Banco PAN, a base de clientes precisava passar para a plataforma do grupo sem perder um único dado e sem parar a operação. Eu atuei no time de onboarding, que cuida da porta de entrada do banco: abertura de contas, documentos e integrações com os outros sistemas.',
-      en: 'After BTG acquired Banco PAN, the customer base had to move onto the group platform without losing a single record and without stopping operations. I worked on the onboarding team, which owns the bank’s front door: account opening, documents and integrations with other systems.',
+      pt: 'Depois que o BTG adquiriu o Banco PAN, a base de clientes precisava passar para a plataforma do grupo sem perder um único dado e sem parar a operação. Eu atuei no time de abertura de contas e onboarding, desenvolvendo microsserviços C#/.NET numa arquitetura multi-tenant compartilhada entre PAN e BTG.',
+      en: 'After BTG acquired Banco PAN, the customer base had to move onto the group platform without losing a single record and without stopping operations. I worked on the account opening and onboarding team, building C#/.NET microservices on a multi-tenant architecture shared by PAN and BTG.',
     },
     role: [
-      { pt: 'Migração da base de clientes do PAN para a plataforma do grupo: 130 mil clientes, zero perda de informação', en: 'Migrated PAN’s customer base onto the group platform: 130k customers, zero data loss' },
-      { pt: 'Abertura de contas multi-tenant: uma plataforma servindo duas marcas, com APIs, armazenamento de documentos e integrações externas', en: 'Multi-tenant account opening: one platform serving two brands, with APIs, document storage and third-party integrations' },
-      { pt: 'Maior parte da implementação do produto de folha de pagamento para as empresas clientes do PAN', en: 'Most of the implementation of the payroll product for PAN’s corporate clients' },
-      { pt: 'Integrações orientadas a eventos com Kafka, RabbitMQ e GraphQL, com retry e tratamento de falhas nos fluxos críticos', en: 'Event-driven integrations with Kafka, RabbitMQ and GraphQL, with retries and failure handling in critical flows' },
+      { pt: 'Microsserviços C#/.NET em arquitetura multi-tenant compartilhada entre PAN e BTG', en: 'C#/.NET microservices on a multi-tenant architecture shared by PAN and BTG' },
+      { pt: 'APIs REST, serviços de processamento de documentos e integrações com sistemas legados', en: 'REST APIs, document processing services and legacy system integrations' },
+      { pt: 'Comunicação assíncrona com RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox', en: 'Asynchronous messaging with RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern' },
+      { pt: 'Resiliência: retry, filas de erro e reprocessamento de mensagens', en: 'Resilience: retries, error queues and message reprocessing' },
+      { pt: 'Folha de pagamento: alterações em 13 repositórios e cerca de 130 mil contas abertas', en: 'Payroll: changes across 13 repositories and about 130,000 accounts opened' },
       { pt: 'Ponto focal de IA do time: agentes que liam o test plan do QA (MCP do Azure DevOps), buscavam a massa no banco (DBCode), montavam todos os cenários no Bruno e pré-validavam cada request', en: 'The team’s AI focal point: agents that read the QA test plan (Azure DevOps MCP), fetched fixtures from the database (DBCode), built every scenario in Bruno and pre-validated each request' },
-      { pt: 'Referência técnica do time: onboarding de devs novos (ambiente, arquitetura, regras de negócio) e revisão de código', en: 'Go-to technical reference: onboarded new developers (environment, architecture, business rules) and reviewed code' },
+      { pt: 'Decisões arquiteturais, releases em produção, investigação de incidentes e mentoria de 4 novos desenvolvedores', en: 'Architecture decisions, production releases, incident investigation and mentoring 4 new developers' },
     ],
     how: {
       kind: 'list',
       items: [
-        { pt: 'Problema: migrar sem perder dado → validação e conferência dos registros migrados, com o cliente ativo na plataforma nova', en: 'Problem: migrate with no data loss → validation and reconciliation of migrated records, with customers live on the new platform' },
+        { pt: 'Problema: migrar 28 milhões de clientes sem perder dado → validação e conferência dos registros migrados, com o cliente ativo na plataforma nova', en: 'Problem: migrate 28 million customers without losing data → validation and reconciliation of migrated records, with customers live on the new platform' },
         { pt: 'Problema: duas marcas, uma plataforma → abertura de contas multi-tenant, com regras e documentos separados por organização', en: 'Problem: two brands, one platform → multi-tenant account opening with per-organization rules and documents' },
-        { pt: 'Problema: integrações que falham → eventos em Kafka/RabbitMQ com retry e tratamento de falhas; AWS (DynamoDB, SNS) e PostgreSQL', en: 'Problem: integrations fail → Kafka/RabbitMQ events with retries and failure handling; AWS (DynamoDB, SNS) and PostgreSQL' },
-        { pt: 'Problema: incidentes demorados → IA conectada a logs, traces, PRs e código para achar a mudança que quebrou', en: 'Problem: slow incident triage → AI wired to logs, traces, PRs and code to find the breaking change' },
+        { pt: 'Problema: mensagem perdida entre banco e fila → padrão Outbox, retry, filas de erro e reprocessamento (RabbitMQ, SQS/SNS)', en: 'Problem: messages lost between database and queue → Outbox pattern, retries, error queues and reprocessing (RabbitMQ, SQS/SNS)' },
+        { pt: 'Problema: chamadas demais entre serviços → um fluxo de cinco componentes virou um único Worker Service, com endpoints unificados', en: 'Problem: too many service calls → a five-component flow became a single Worker Service, with unified endpoints' },
       ],
     },
     challenge: {
-      pt: 'Um incidente podia atravessar três repositórios e várias filas, e a investigação levava dias. Montei um fluxo com o Copilot em modo agente, o servidor MCP do Azure DevOps e o Datadog (APM e traces): o agente cruza o horário do erro nos logs com os PRs e o código e aponta a mudança que quebrou. Num caso real, a causa foi achada em cerca de 15 minutos, atravessando 3 repositórios.',
-      en: 'An incident could span three repositories and several queues, and investigations took days. I built a workflow with Copilot agent mode, the Azure DevOps MCP server and Datadog (APM and traces): the agent matches the error time in the logs against PRs and code and points to the breaking change. In one real case the root cause was found in about 15 minutes, across 3 repositories.',
+      pt: 'Um incidente podia atravessar vários repositórios e filas, e a investigação levava dias. Desenvolvi fluxos de investigação com IA integrando GitHub Copilot, MCP, Azure DevOps e Datadog: o agente cruza o horário do erro nos logs com os PRs e o código e aponta a mudança que quebrou. O tempo de investigação caiu mais de 90% (num caso real, cerca de 15 minutos atravessando 3 repositórios).',
+      en: 'An incident could span several repositories and queues, and investigations took days. I built AI investigation workflows integrating GitHub Copilot, MCP, Azure DevOps and Datadog: the agent matches the error time in the logs against PRs and code and points to the breaking change. Investigation time dropped by more than 90% (in one real case, about 15 minutes across 3 repositories).',
     },
     results: [
-      { pt: '130 mil clientes migrados do PAN para o BTG, sem perda de informação', en: '130k customers migrated from PAN to BTG with no data loss' },
-      { pt: 'Investigação de incidente de dias para minutos (~15 min em 3 repositórios)', en: 'Incident investigation from days to minutes (~15 min across 3 repositories)' },
-      { pt: 'Cenários de teste do QA preparados e pré-validados pelos agentes, sem trabalho manual: só disparar e tirar o print', en: 'QA test scenarios prepared and pre-validated by agents with zero manual work: just fire and screenshot' },
-      { pt: 'Abertura de contas servindo duas marcas na mesma plataforma', en: 'Account opening serving two brands on one platform' },
-      { pt: 'Folha de pagamento entregue para as empresas clientes', en: 'Payroll product delivered to corporate clients' },
+      { pt: '28 milhões de clientes migrados do PAN para o BTG, sem perda de dados, 1 a 2 semanas antes do prazo', en: '28 million customers migrated from PAN to BTG with no data loss, 1 to 2 weeks ahead of schedule' },
+      { pt: 'Cerca de 130 mil contas abertas pela folha de pagamento', en: 'About 130,000 accounts opened through payroll' },
+      { pt: 'Mais de 90% de redução no tempo de investigação de incidentes', en: 'Over 90% less time investigating incidents' },
+      { pt: 'Até 50% menos chamadas aos serviços', en: 'Up to 50% fewer service calls' },
+      { pt: 'Cenários de teste do QA preparados e pré-validados pelos agentes, sem trabalho manual', en: 'QA test scenarios prepared and pre-validated by agents with zero manual work' },
     ],
-    stack: ['C#', '.NET', 'AWS', 'DynamoDB', 'SNS', 'PostgreSQL', 'Kafka', 'RabbitMQ', 'GraphQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot', 'Bruno', 'DBCode'],
+    stack: ['C#', '.NET 8', 'ASP.NET Core', 'RabbitMQ', 'AWS SQS', 'AWS SNS', 'GraphQL', 'Outbox', 'PostgreSQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot', 'Bruno', 'DBCode'],
   },
   {
     id: 'motos',
-    tag: { pt: 'Sistema · Produto', en: 'System · Product' },
-    title: { pt: 'Gestão para lojas de motos', en: 'Motorcycle dealership system' },
-    org: { pt: 'Bravo Home · 2 lojas em Crateús-CE', en: 'Bravo Home · 2 dealerships in Crateús, Brazil' }, // nomes dos clientes só com autorização
+    tag: { pt: 'Sistema · Full stack', en: 'System · Full stack' },
+    title: { pt: 'CRM para revendas de motos', en: 'CRM for motorcycle dealers' },
+    org: { pt: 'Projeto independente · em produção em 2 revendas', en: 'Independent project · in production at 2 dealerships' },
     year: '2026',
     summary: {
       pt: 'Do papel e da planilha para um sistema completo: estoque, clientes, vendas parceladas, contrato e recibo em PDF, instalado na loja com backup cifrado.',
@@ -209,7 +213,7 @@ export const cases: Case[] = [
     how: {
       kind: 'list',
       items: [
-        { pt: 'API .NET 9 self-contained rodando como serviço do Windows, com SQLite', en: 'Self-contained .NET 9 API running as a Windows service, on SQLite' },
+        { pt: 'API .NET self-contained rodando como serviço do Windows, com SQLite', en: 'Self-contained .NET API running as a Windows service, on SQLite' },
         { pt: 'Front em Preact + TypeScript: 7,5 a 13 KB gzip', en: 'Preact + TypeScript front-end: 7.5 to 13 KB gzipped' },
         { pt: 'Perfis de acesso, auditoria, exclusão lógica e custo oculto para vendedor', en: 'Roles, audit trail, soft delete and cost hidden from sales staff' },
         { pt: 'Documentos cifrados, backup diário cifrado e verificado, restauração por linha de comando', en: 'Encrypted documents, verified encrypted daily backups, CLI restore' },
@@ -224,19 +228,19 @@ export const cases: Case[] = [
       { pt: '130+ testes automatizados', en: '130+ automated tests' },
       { pt: 'API com média de ~18 ms (meta: 150 ms); busca em 1.000 clientes ≤150 ms', en: '~18 ms average API latency (target: 150 ms); search over 1,000 customers ≤150 ms' },
       { pt: 'Serviço usa 8,8 MB de memória em repouso', en: 'Service idles at 8.8 MB of memory' },
-      { pt: 'Segundo cliente fechado a partir do primeiro', en: 'Second client signed through the first' },
+      { pt: 'Em produção em duas revendas', en: 'In production at two dealerships' },
     ],
-    stack: ['.NET 9', 'SQLite', 'Preact', 'TypeScript', 'Vite', 'xUnit', 'Inno Setup', 'PowerShell'],
+    stack: ['C#', '.NET', 'SQLite', 'Preact', 'TypeScript', 'Vite', 'xUnit', 'Inno Setup', 'PowerShell'],
   },
   {
     id: 'aiops',
     tag: { pt: 'IA · Multiagente', en: 'AI · Multi-agent' },
     title: { pt: 'Bravo AI Ops', en: 'Bravo AI Ops' },
-    org: { pt: 'Bravo Home · empresa operada por agentes', en: 'Bravo Home · a company run by agents' },
+    org: { pt: 'Projeto independente · operação com agentes', en: 'Independent project · agent-run operations' },
     year: '2026',
     summary: {
-      pt: 'Um time de agentes de IA que opera vendas, marketing, financeiro e desenvolvimento de uma empresa real. Nada sai sem o meu OK.',
-      en: 'A team of AI agents that runs sales, marketing, finance and development for a real company. Nothing ships without my sign-off.',
+      pt: 'Um time de agentes de IA que opera vendas, marketing, financeiro e desenvolvimento de ponta a ponta. Nada sai sem o meu OK.',
+      en: 'A team of AI agents that runs sales, marketing, finance and development end to end. Nothing ships without my sign-off.',
     },
     metric: { value: '6', label: { pt: 'agentes especialistas', en: 'specialist agents' } },
     accent: '#c08bff',
@@ -342,7 +346,7 @@ export const cases: Case[] = [
     },
     results: [
       { pt: 'No ar com domínio próprio (retificamelhor.com.br)', en: 'Live on its own domain (retificamelhor.com.br)' },
-      { pt: 'Base do motor de sites por nicho da Bravo', en: 'Basis for Bravo’s niche site engine' },
+      { pt: 'Base de um motor de sites reaproveitável por nicho', en: 'Basis for a site engine reused across niches' },
     ],
     stack: ['Vite', 'GSAP', 'Lenis', 'SVG', 'Canvas', 'JSON-LD', 'Vercel'],
     link: { href: 'https://retificamelhor.com.br', label: { pt: 'Ver o site', en: 'Visit the site' } },
@@ -362,7 +366,6 @@ export const sites: { name: string; niche: T; href: string; shot: string; note: 
   { name: 'Jander Melo', niche: { pt: 'Fonoaudiologia', en: 'Speech therapy' }, href: 'https://jandermelofono.com.br', shot: '/shots/jander.jpg', note: { pt: 'No ar com domínio próprio', en: 'Live on its own domain' } },
   { name: 'Neném Motos', niche: { pt: 'Loja de motos', en: 'Motorcycle shop' }, href: 'https://nenem-motos.vercel.app', shot: '/shots/nenem.jpg', note: { pt: 'Pronto para vender', en: 'Ready to sell' } },
   { name: 'Caio Medeiros Advocacia', niche: { pt: 'Escritório de advocacia', en: 'Law firm' }, href: 'https://caio-medeiros-advocacia.vercel.app', shot: '/shots/caio.jpg', note: { pt: 'Site + consultoria de processos', en: 'Site + process consulting' } },
-  { name: 'Bravo Home', niche: { pt: 'Minha empresa', en: 'My company' }, href: 'https://bravohome.com.br', shot: '/shots/bravo.jpg', note: { pt: 'React + Tailwind + SEO local', en: 'React + Tailwind + local SEO' } },
 ];
 
 export const lab: { name: string; tag: T; desc: T; stack: string; href?: string; status: T; shot?: string }[] = [
@@ -370,7 +373,7 @@ export const lab: { name: string; tag: T; desc: T; stack: string; href?: string;
   { name: 'Forja', tag: { pt: 'Jurídico', en: 'Legal tech' }, desc: { pt: 'Gerador de petições para um escritório de advocacia, com acesso restrito à equipe.', en: 'A petition generator for a law firm, restricted to the firm’s staff.' }, stack: 'Next.js · FastAPI · Vercel', status: { pt: 'uso interno', en: 'internal use' } },
   { name: 'Ficha Capilar', tag: { pt: 'Formulário → PDF', en: 'Form → PDF' }, desc: { pt: 'Ficha de avaliação em 7 etapas para uma clínica de terapia capilar, com pré-visualização do documento, fichas salvas e PDF pronto para imprimir.', en: 'A 7-step assessment form for a hair therapy clinic, with live document preview, saved records and print-ready PDF.' }, stack: 'HTML · JS · PDF', href: 'https://ficha-arima-de-paula.vercel.app', status: { pt: 'no ar', en: 'live' }, shot: '/shots/ficha.jpg' },
   { name: 'VILAO', tag: { pt: 'Segundo cérebro', en: 'Second brain' }, desc: { pt: 'HUD pessoal 100% local com LLMs e RAG: missões diárias gamificadas, planejamento semanal, briefing às 7h30 e sync do vault.', en: 'A fully local personal HUD with LLMs and RAG: gamified daily missions, weekly planning, a 7:30 briefing and vault sync.' }, stack: 'Ollama · RAG · Docker · Obsidian', status: { pt: 'em uso diário', en: 'used daily' } },
-  { name: 'ClipForge', tag: { pt: 'Vídeo + IA', en: 'Video + AI' }, desc: { pt: 'Pipeline que transcreve gameplay na GPU, escolhe os melhores trechos com IA e renderiza Shorts verticais.', en: 'A pipeline that transcribes gameplay on the GPU, picks the best moments with AI and renders vertical Shorts.' }, stack: '.NET 9 · Whisper · Claude API · FFmpeg', status: { pt: 'pausado · 21 testes', en: 'paused · 21 tests' } },
+  { name: 'ClipForge', tag: { pt: 'Vídeo + IA', en: 'Video + AI' }, desc: { pt: 'Pipeline que transcreve gameplay na GPU, escolhe os melhores trechos com IA e renderiza Shorts verticais.', en: 'A pipeline that transcribes gameplay on the GPU, picks the best moments with AI and renders vertical Shorts.' }, stack: '.NET · Whisper · Claude API · FFmpeg', status: { pt: 'pausado · 21 testes', en: 'paused · 21 tests' } },
   { name: 'Agenda Society', tag: { pt: 'SaaS mobile', en: 'Mobile SaaS' }, desc: { pt: 'Reserva de campo pelo celular, sem cadastro, com painel do dono, horário fixo e confirmação automática para cliente fiel.', en: 'Pitch booking on mobile with no sign-up, an owner panel, recurring slots and auto-confirm for regulars.' }, stack: 'React 19 · Tailwind v4 · ~106 KB gzip', href: 'https://real-society-demo.vercel.app', status: { pt: 'protótipo no ar', en: 'live prototype' } },
   { name: 'Motor de sites', tag: { pt: 'Processo', en: 'Process' }, desc: { pt: 'Templates com movimento (Zênite e Shari) + brief estruturado + tokens: o mesmo código de animação serve vários nichos.', en: 'Motion templates (Zênite and Shari) + structured brief + tokens: the same animation code serves many niches.' }, stack: 'Vite · GSAP · Lenis · Canvas', status: { pt: 'em evolução', en: 'evolving' } },
   { name: 'Placas NFC', tag: { pt: 'Produto físico', en: 'Physical product' }, desc: { pt: 'Placas de avaliação no Google e Wi-Fi por aproximação, com arte gerada em Python que lê o QR de volta antes de imprimir.', en: 'Tap-to-review and Wi-Fi plaques, with art generated in Python that reads its QR back before printing.' }, stack: 'Python · OpenCV · NFC', status: { pt: 'à venda', en: 'on sale' } },
@@ -379,46 +382,42 @@ export const lab: { name: string; tag: T; desc: T; stack: string; href?: string;
 
 export const career: { org: string; role: T; period: T; bullets: T[] }[] = [
   {
-    org: 'Bravo Home', role: { pt: 'Fundador', en: 'Founder' }, period: { pt: 'jun/2026 — hoje', en: 'Jun 2026 — now' },
-    bullets: [{ pt: 'Sistemas sob medida, sites, automação e consultoria para negócios locais, operados com um time de agentes de IA.', en: 'Custom systems, websites, automation and consulting for local businesses, run with a team of AI agents.' }],
-  },
-  {
-    org: 'BTG Pactual', role: { pt: 'Backend Software Engineer .NET (via Act Digital)', en: '.NET Backend Software Engineer (via Act Digital)' }, period: { pt: 'out/2025 — dez/2026', en: 'Oct 2025 — Dec 2026' },
+    org: 'act digital · BTG Pactual / Banco PAN', role: { pt: 'Engenheiro de Software Sênior', en: 'Senior Software Engineer' }, period: { pt: 'out/2025 — dez/2026', en: 'Oct 2025 — Dec 2026' },
     bullets: [
-      { pt: 'Migração de 130 mil clientes do Banco PAN para a plataforma do grupo, sem perda de informação.', en: 'Migrated 130k Banco PAN customers onto the group platform with no data loss.' },
-      { pt: 'Abertura de contas multi-tenant para duas marcas e produto de folha de pagamento para empresas.', en: 'Multi-tenant account opening for two brands and a corporate payroll product.' },
-      { pt: 'Diagnóstico de incidentes com IA (Copilot + MCP + Datadog): de dias para minutos.', en: 'AI-assisted incident diagnosis (Copilot + MCP + Datadog): from days to minutes.' },
-      { pt: 'Ponto focal de IA do time: agentes de QA do test plan ao Bruno, com pré-validação.', en: 'Team AI focal point: QA agents from test plan to Bruno, with pre-flight checks.' },
-      { pt: 'Referência técnica: onboarding de devs novos e revisão de código.', en: 'Technical reference: onboarding new developers and code review.' },
+      { pt: 'Migração de cerca de 28 milhões de clientes do Banco PAN para o BTG Pactual, sem perda de dados e 1 a 2 semanas antes do prazo.', en: 'Migration of about 28 million Banco PAN customers to BTG Pactual, with no data loss and 1 to 2 weeks ahead of schedule.' },
+      { pt: 'Microsserviços C#/.NET multi-tenant (PAN e BTG), RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox.', en: 'Multi-tenant C#/.NET microservices (PAN and BTG), RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern.' },
+      { pt: 'Folha de pagamento: 13 repositórios e cerca de 130 mil contas abertas.', en: 'Payroll: 13 repositories and about 130,000 accounts opened.' },
+      { pt: 'Investigação de incidentes com IA (Copilot, MCP, Azure DevOps, Datadog): mais de 90% mais rápida.', en: 'AI-assisted incident investigation (Copilot, MCP, Azure DevOps, Datadog): over 90% faster.' },
+      { pt: 'Até 50% menos chamadas aos serviços: 5 componentes viraram 1 Worker Service.', en: 'Up to 50% fewer service calls: 5 components became 1 Worker Service.' },
+      { pt: 'Ponto focal de IA do time e mentoria de 4 novos desenvolvedores.', en: 'The team’s AI focal point; mentored 4 new developers.' },
     ],
   },
   {
-    org: 'FitBank', role: { pt: 'Software Engineer, Core Banking & Pix · Dev Lead', en: 'Software Engineer, Core Banking & Pix · Dev Lead' }, period: { pt: 'set/2023 — set/2025', en: 'Sep 2023 — Sep 2025' },
+    org: 'FitBank', role: { pt: 'Engenheiro de Software · Tech Lead (jul/2024 – abr/2025)', en: 'Software Engineer · Tech Lead (Jul 2024 – Apr 2025)' }, period: { pt: 'set/2023 — set/2025', en: 'Sep 2023 — Sep 2025' },
     bullets: [
-      { pt: 'Dono técnico do ciclo completo do Pix, integrado ao SPI e ao DICT do Banco Central.', en: 'Technical owner of the full Pix lifecycle, integrated with the Central Bank’s SPI and DICT.' },
-      { pt: 'Pico de 2 milhões de Pix por hora; 20+ releases em produção, as críticas de madrugada.', en: 'Peak of 2 million Pix payments per hour; 20+ production releases, critical ones overnight.' },
-      { pt: 'Dev Lead (jul/2024 – abr/2025): decisões técnicas, releases, revisão de arquitetura e mentoria.', en: 'Dev Lead (Jul 2024 – Apr 2025): technical decisions, releases, architecture reviews and mentoring.' },
+      { pt: 'Pix de ponta a ponta: In/Out, DICT, Agendado, Recorrente, Automático, devoluções e QR, integrado ao SPI do Banco Central.', en: 'Pix end to end: in/out, DICT, scheduled, recurring, automatic, refunds and QR, integrated with the Central Bank’s SPI.' },
+      { pt: 'Pico de 2 milhões de Pix por hora; 50+ releases em produção; operação 24/7.', en: 'Peak of 2 million Pix per hour; 50+ production releases; 24/7 operations.' },
+      { pt: 'Tech Lead de 3 desenvolvedores; adequações regulatórias do Banco Central no prazo.', en: 'Tech Lead for 3 developers; Central Bank regulatory changes delivered on time.' },
     ],
   },
 ];
 
 export const education: T[] = [
-  { pt: 'CST em Análise e Desenvolvimento de Sistemas · UNINTER', en: 'Associate degree in Systems Analysis & Development · UNINTER' },
-  { pt: 'Gestão de Sistemas de Informação · UFC (2021–2024)', en: 'Information Systems Management · UFC (2021–2024)' },
+  { pt: 'CST em Análise e Desenvolvimento de Sistemas · UNINTER (2024–2026)', en: 'Associate degree in Systems Analysis & Development · UNINTER (2024–2026)' },
   { pt: 'GitHub Copilot · Microsoft (2026)', en: 'GitHub Copilot · Microsoft (2026)' },
-  { pt: 'Desenvolvimento Seguro de Software Avançado · Udemy (2026)', en: 'Advanced Secure Software Development · Udemy (2026)' },
+  { pt: 'Desenvolvimento Seguro de Software Avançado (2026)', en: 'Advanced Secure Software Development (2026)' },
   { pt: 'Inglês B2 · EF SET 53/100 · Português nativo', en: 'English B2 · EF SET 53/100 · Native Portuguese' },
 ];
 
 export const stack: { group: T; items: string[] }[] = [
-  { group: { pt: 'Backend', en: 'Backend' }, items: ['C#', '.NET 8/9', 'ASP.NET Core', 'EF Core', 'REST', 'GraphQL', 'Microsserviços', 'TypeScript', 'PowerShell', 'Python'] },
-  { group: { pt: 'Bancos de dados', en: 'Databases' }, items: ['PostgreSQL', 'SQL Server', 'SQLite', 'DynamoDB', 'MongoDB'] },
-  { group: { pt: 'Mensageria & Cloud', en: 'Messaging & Cloud' }, items: ['Kafka', 'RabbitMQ', 'AWS SNS', 'AWS', 'Docker', 'Azure DevOps CI/CD', 'Vercel'] },
+  { group: { pt: 'Backend', en: 'Backend' }, items: ['C#', '.NET 8', 'ASP.NET Core', 'EF Core', 'REST', 'GraphQL', 'Microsserviços', 'Worker Services', 'Clean Code', 'SOLID'] },
+  { group: { pt: 'Bancos de dados', en: 'Databases' }, items: ['SQL Server', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'SQLite'] },
+  { group: { pt: 'Mensageria & Cloud', en: 'Messaging & Cloud' }, items: ['RabbitMQ', 'AWS SQS', 'AWS SNS', 'Outbox', 'AWS', 'Docker', 'Kubernetes', 'Azure DevOps CI/CD'] },
   { group: { pt: 'Observabilidade', en: 'Observability' }, items: ['Datadog APM', 'Traces', 'Monitores', 'Causa raiz'] },
-  { group: { pt: 'Pagamentos', en: 'Payments' }, items: ['Pix', 'SPI', 'DICT', 'Core banking', 'Idempotência', 'Reconciliação'] },
-  { group: { pt: 'IA aplicada', en: 'Applied AI' }, items: ['Agentes LLM', 'MCP', 'RAG', 'Structured outputs', 'Claude API', 'Claude Code', 'Copilot agente', 'Ollama', 'Whisper'] },
-  { group: { pt: 'Front-end', en: 'Front-end' }, items: ['React', 'Preact', 'Next.js', 'Vite', 'GSAP', 'three.js', 'Tailwind'] },
-  { group: { pt: 'Qualidade & entrega', en: 'Quality & delivery' }, items: ['xUnit', 'Testes automatizados', 'Code review', 'Inno Setup', 'Releases com rollback'] },
+  { group: { pt: 'Pagamentos', en: 'Payments' }, items: ['Pix', 'SPI', 'DICT', 'Pix Automático', 'Core banking', 'Idempotência'] },
+  { group: { pt: 'IA aplicada', en: 'Applied AI' }, items: ['Agentes LLM', 'MCP', 'RAG', 'Structured outputs', 'Claude Code', 'GitHub Copilot', 'Ollama'] },
+  { group: { pt: 'Qualidade & testes', en: 'Quality & testing' }, items: ['xUnit', 'Testes automatizados', 'Code review', 'Bruno', 'Azure Test Plans'] },
+  { group: { pt: 'Front-end', en: 'Front-end' }, items: ['TypeScript', 'React', 'Next.js', 'Vite', 'three.js', 'GSAP'] },
 ];
 
 export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
@@ -426,20 +425,20 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     title: { pt: 'Bancos de dados', en: 'Databases' },
     text: { pt: 'Modelo dados para que o estado do dinheiro nunca fique ambíguo: transações com estado explícito, chaves únicas para idempotência, auditoria e exclusão lógica.', en: 'I model data so the state of money is never ambiguous: transactions with explicit states, unique keys for idempotency, audit trails and soft deletes.' },
     proof: [
-      { pt: 'Migração de 130 mil clientes do PAN sem perda de informação (PostgreSQL, DynamoDB)', en: 'Migrated 130k PAN customers with no data loss (PostgreSQL, DynamoDB)' },
+      { pt: 'Migração de 28 milhões de clientes do PAN para o BTG sem perda de dados', en: 'Migrated 28 million PAN customers to BTG with no data loss' },
       { pt: 'Pix em SQL no FitBank, no pico de 2 milhões de transações por hora', en: 'Pix on SQL at FitBank, peaking at 2 million transactions per hour' },
       { pt: 'SQLite em produção na loja: auditoria, documentos cifrados, backup diário cifrado e verificado, busca em 1.000 clientes ≤150 ms', en: 'SQLite in production at the shop: audit trail, encrypted documents, verified encrypted daily backups, search over 1,000 customers ≤150 ms' },
     ],
-    tech: 'PostgreSQL · SQL Server · SQLite · DynamoDB · MongoDB · EF Core',
+    tech: 'SQL Server · PostgreSQL · MongoDB · MySQL · Redis · EF Core',
   },
   {
     title: { pt: 'Mensageria e eventos', en: 'Messaging & events' },
     text: { pt: 'Sistemas que conversam por eventos, aguentam falha e não processam nada duas vezes.', en: 'Systems that talk through events, survive failures and never process anything twice.' },
     proof: [
       { pt: 'RabbitMQ no core do Pix (FitBank)', en: 'RabbitMQ at the core of Pix (FitBank)' },
-      { pt: 'Kafka, RabbitMQ e SNS com retry e tratamento de falhas nos fluxos críticos do BTG', en: 'Kafka, RabbitMQ and SNS with retries and failure handling in BTG’s critical flows' },
+      { pt: 'RabbitMQ, AWS SQS/SNS e padrão Outbox com retry, filas de erro e reprocessamento no BTG', en: 'RabbitMQ, AWS SQS/SNS and the Outbox pattern with retries, error queues and reprocessing at BTG' },
     ],
-    tech: 'RabbitMQ · Kafka · AWS SNS · retry · DLQ',
+    tech: 'RabbitMQ · AWS SQS/SNS · Outbox · retry · DLQ',
   },
   {
     title: { pt: 'Pagamentos e consistência', en: 'Payments & consistency' },
@@ -501,7 +500,7 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     text: { pt: 'IA como parte da engenharia, com regra escrita e aprovação humana.', en: 'AI as part of engineering, with written rules and human approval.' },
     proof: [
       { pt: 'Ponto focal de IA no time do BTG: agente de QA do test plan ao Bruno, com pré-validação', en: 'AI focal point on the BTG team: a QA agent from test plan to Bruno, with pre-flight checks' },
-      { pt: 'Time de agentes que opera a Bravo e construiu o sistema da loja', en: 'An agent team that runs Bravo and built the shop system' },
+      { pt: 'Investigação de incidentes mais de 90% mais rápida com Copilot, MCP e Datadog', en: 'Incident investigation over 90% faster with Copilot, MCP and Datadog' },
       { pt: 'LLM local com RAG (VILAO) e pipeline Whisper + Claude (ClipForge)', en: 'Local LLM with RAG (VILAO) and a Whisper + Claude pipeline (ClipForge)' },
     ],
     tech: 'Agentes · MCP · RAG · Claude · Copilot · Ollama',
@@ -510,10 +509,10 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     title: { pt: 'Liderança técnica', en: 'Technical leadership' },
     text: { pt: 'Liderei com e sem o cargo: decisão técnica, revisão, mentoria e o cliente na mesa.', en: 'I’ve led with and without the title: technical decisions, reviews, mentoring and the client at the table.' },
     proof: [
-      { pt: 'Dev Lead da infraestrutura Pix no FitBank', en: 'Dev Lead on Pix infrastructure at FitBank' },
+      { pt: 'Tech Lead do time de Pix no FitBank', en: 'Tech Lead of the Pix team at FitBank' },
       { pt: 'Referência técnica e onboarding de devs no BTG', en: 'Technical reference and developer onboarding at BTG' },
-      { pt: 'Levantamento com o dono e instalação presencial nos clientes da Bravo', en: 'Discovery with owners and on-site installs for Bravo clients' },
+      { pt: 'Tech Lead de 3 desenvolvedores no Pix e mentoria de 4 novos desenvolvedores no BTG', en: 'Tech Lead for 3 developers on Pix; mentored 4 new developers at BTG' },
     ],
-    tech: 'Dev Lead · code review · mentoria',
+    tech: 'Tech Lead · code review · mentoria',
   },
 ];

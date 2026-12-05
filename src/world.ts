@@ -271,9 +271,9 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   const scan = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 8), new THREE.MeshBasicMaterial({ color: '#ff5c8a', transparent: true, opacity: 0, blending: THREE.AdditiveBlending }));
   scan.position.set(-14, -12, 9.2); bridge.add(scan);
 
-  // ---------- cidade (Bravo Home)
+  // ---------- cidade (projetos)
   const town = new THREE.Group(); town.position.copy(TOWN); scene.add(town);
-  const clientNames = ['MOTOS', 'RETÍFICA', 'DENTISTA', 'ESPETARIA', 'ADVOCACIA', 'SOLAR', 'CELULARES', 'SALÃO'];
+  const clientNames = ['CRM MOTOS', 'AI OPS', 'AGENTE QA', 'HÉLIO', 'FORJA', 'ANAMNESE', 'PILA', 'VILAO'];
   const clients: { mat: THREE.MeshStandardMaterial; light: THREE.PointLight; tag: THREE.Sprite }[] = [];
   const winTex = (() => {
     const c = document.createElement('canvas'); c.width = 32; c.height = 64; const x = c.getContext('2d')!;

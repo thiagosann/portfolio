@@ -349,7 +349,7 @@ html[data-mode="relax"] { --accent: #ffb547; }
 @media (max-width: 900px) { .skill-grid b { font-size: 16px; } .skill-grid span { font-size: 12px; } .skill-grid li { padding: 10px; } }
 
 /* Telas baixas (notebook): card mais compacto para caber inteiro */
-@media (min-width: 901px) and (max-height: 860px) {
+@media (min-width: 901px) and (max-height: 960px) {
   .sticky { padding-top: 80px; padding-bottom: 20px; }
   .panel { padding: 24px 28px; }
   .ch-title { font-size: clamp(34px, 4vw, 58px); }
@@ -367,3 +367,10 @@ html[data-mode="relax"] { --accent: #ffb547; }
   .chap.tall { min-height: 0; padding: 40px 0 120px; }
   .chap.tall > .sticky { position: relative; min-height: 0; }
 }
+.duo { flex-wrap: nowrap; gap: 28px; }
+.duo .big-counter b { font-size: clamp(40px, 4.4vw, 72px); white-space: nowrap; }
+@media (max-width: 520px) { .duo { gap: 16px; } .duo .big-counter b { font-size: 34px; } }
+
+#escala .panel, #travessia .panel { max-width: 760px; }
+#travessia .ch-body { margin-top: 12px; }
+#travessia .incident p + p { font-size: 13px; }

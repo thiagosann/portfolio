@@ -1,101 +1,71 @@
-# Currículo mestre v2 — Thiago Santana (02/12/2026)
+# Currículo mestre v3 — Thiago Santana (05/12/2026)
 
-Base: o currículo mestre de 01/12, complementado com o inventário de projetos, o histórico de conversas e os projetos encontrados na conta da Vercel.
+Base: o perfil do LinkedIn de 05/12/2026 (fonte da verdade para números e cargos), complementado com o agente de QA, os projetos independentes e o portfólio.
 
-## O que entrou de novo em relação ao currículo de 01/12
-
-| Item | Onde estava | Status |
-|---|---|---|
-| Nome do Banco PAN nos itens do BTG | pitch de 60 s | usado (você pediu) |
-| 130 mil clientes migrados | sua mensagem de 02/12 | usado no lugar de "milhões" (ver dúvida 1) |
-| 2 milhões de Pix/hora (~550/s) | sua mensagem de 02/12 | confirmado, sem "(confirmar)" |
-| Link do portfólio | novo | thiago-santana.vercel.app |
-| Hélio, mapa de clientes de energia solar (o "CRM solar") | conta da Vercel | entrou em Projetos |
-| Forja, gerador de petições (Next.js + FastAPI) | conta da Vercel | entrou na Bravo |
-| Ficha Capilar, formulário de 7 etapas com PDF | conta da Vercel | entrou na Bravo |
-| 13 sites no ar, 3 com domínio próprio | inventário + Vercel | entrou na Bravo |
-| Placas NFC com arte gerada em Python e checagem do QR (OpenCV) | inventário | entrou na Bravo |
-| Automação de loja (8 dispositivos, 4 rotinas) | inventário | entrou na Bravo |
-| Agenda Society (protótipo React 19, ~106 KB gzip) | inventário | entrou em Projetos |
-| Sistema da loja: 8,8 MB de memória, busca ≤150 ms, bug de cache resolvido | inventário | entrou |
-| PILA: HEIC/TIFF, 700 fotos em 3 min 11 s com CPU 4x mais lenta | inventário | entrou |
-| FitBank: liderou 1 dev | inventário | entrou no Dev Lead |
-| JN Moura (Suporte, 2023) e Hospital São Lucas (Estágio de TI, 2018) | inventário | entrou em "Experiência anterior" |
-| UFC, Gestão de Sistemas de Informação (2021–2024, não concluído) | inventário | entrou em Formação |
-| Datas das certificações (Copilot mar/2026, Udemy fev/2026) | inventário | entrou |
-| Skills: MongoDB, Python, Next.js, FastAPI, React/Preact/Vite, xUnit, Inno Setup, OpenCV | inventário + Vercel | entrou |
-| Agente de QA no BTG (test plan → banco → Bruno → pré-validação) | mensagem de 02/12 | entrou no BTG e em Skills |
+## O que mudou em relação à v2
+- Números do LinkedIn: 28 milhões de clientes migrados (PAN → BTG), 1 a 2 semanas antes do prazo; cerca de 130 mil contas abertas pela folha de pagamento (13 repositórios); mais de 90% de redução na investigação de incidentes; até 50% menos chamadas aos serviços; 50+ releases do Pix; Tech Lead de 3 desenvolvedores; mentoria de 4 desenvolvedores.
+- Título: Engenheiro de Software Sênior / Senior Software Engineer.
+- Stack: .NET 8; Kafka saiu; entraram AWS SQS/SNS, Outbox, Redis, Kubernetes, MySQL, SQL Server.
+- Saíram: Bravo Home como experiência (virou "Projetos independentes"), Hospital São Lucas, JN Moura, UFC, placas NFC e automação de loja.
+- UNINTER: fev/2024 – dez/2026.
 
 ## Dúvidas que só você responde
-
-1. **130 mil vs. "milhões":** o currículo de 01/12 dizia "milhões de clientes migrados; ~130 mil ativos hoje". Você disse agora que a volumetria migrada é 130 mil. Usei **130 mil migrados** em todo lugar. Se foram milhões de registros e 130 mil clientes ativos, me fala que eu ajusto.
-2. **UNINTER:** a previsão de conclusão era jul/2026. Já concluiu? Se sim, troco "conclusão em 2026" por "concluído em 2026".
-3. **Data final do BTG** (último dia do aviso prévio).
-4. **JN Moura e Hospital São Lucas:** o que você fazia (uma linha cada).
-5. **Hélio:** é ele o "CRM solar"? Se tiver mais detalhe (para quem foi, o que faz além do mapa, stack), vira um case completo no site.
-6. **Telefone:** ficou fora do PDF público do site (qualquer pessoa baixa). Nos currículos que você envia direto para vaga, pode manter.
+1. Inglês: o LinkedIn diz "Full Professional"; o certificado é EF SET 53/100 (B2). Mantive B2 com o certificado.
+2. Telefone: fora do PDF público do site. Nos currículos enviados direto para vaga, pode manter.
 
 ---
 
 ## VERSÃO EM INGLÊS
 
 **Thiago Santana**
-Senior Backend Engineer (.NET/C#) · Fintech & Payments (Pix) · Applied AI (LLM agents, MCP, RAG)
+Senior Software Engineer · C#/.NET · Microservices · Distributed Systems · AWS
 Crateús, CE, Brazil · Remote (UTC-3) · thiagosann10@gmail.com · linkedin.com/in/thiagosantana-dev · thiago-santana.vercel.app
 
 ### Summary
-Backend engineer who builds banking systems that can't go down, and uses AI as part of how he builds them. 3+ years shipping critical C#/.NET systems in Brazilian banking and fintech: I owned Pix (Brazil's Central Bank instant payments) end to end at FitBank, at a peak of 2 million transactions per hour (~550/s), and was part of the BTG Pactual team that migrated 130,000 Banco PAN customers onto the group platform with zero data loss. I've led technically with and without the title: dev lead on Pix infrastructure and the go-to technical reference at a large bank. On the side I founded Bravo Home, where I ship custom systems to real clients and run operations with a team of AI agents. My rule: I only do something by hand the first time; from then on, my agents know how to run it.
+Senior Software Engineer specialized in backend and microservices, with about three and a half years building and running high-volume, mission-critical systems in finance: banks, fintechs and payment platforms. Solid experience in C#/.NET, distributed systems, REST APIs, event-driven architecture and cloud, on products such as the full Pix infrastructure, account opening platforms, payroll and 24/7 production support. Strong in technical leadership, architecture decisions, code review, mentoring and AI-assisted software development. My rule: I only do something by hand the first time; from then on, my agents know how to run it.
 
 ### Experience
 
-**Backend Software Engineer — BTG Pactual group (through Act Digital)** · Oct 2025 – Dec 2026 · Remote
-Banking · Account opening and onboarding team
-- Part of the team that migrated Banco PAN's customer base onto the BTG Pactual group platform: 130,000 customers, zero data loss.
-- Evolved account opening to a multi-tenant model serving two brands on one platform: APIs, document storage and third-party integrations.
-- Implemented most of the payroll product that PAN's corporate clients use to pay employees through the bank.
-- Event-driven integrations with Kafka, RabbitMQ and GraphQL, with retries and failure handling in critical flows; AWS (DynamoDB, SNS), PostgreSQL.
-- Built an AI-assisted incident diagnostics workflow (GitHub Copilot agent mode + Azure DevOps MCP server + Datadog APM/traces): the agent matches the error time in the logs against PRs and code and points to the breaking change. Investigations went from days to minutes (in one case, ~15 minutes across 3 repositories).
-- The team's AI focal point: built QA agents that read the test plan from Azure DevOps (MCP), pulled matching fixtures from the database (DBCode), generated every scenario as ready-to-run Bruno requests (e.g. all 11 scenarios of a test plan) and pre-validated each flow before handing it over: zero manual setup, just fire and capture evidence.
-- Go-to technical reference: onboarded new developers (environment, architecture, business rules) and reviewed code.
+**Senior Software Engineer — act digital (BTG Pactual / Banco PAN)** · Oct 2025 – Dec 2026 · Remote
+Account opening and onboarding team for Banco PAN and BTG Pactual
+- Took part in the migration of about 28 million Banco PAN customers to BTG Pactual, with zero data loss, delivered 1 to 2 weeks ahead of schedule.
+- Built and supported C#/.NET microservices on a multi-tenant architecture shared by PAN and BTG: REST APIs, document processing services and legacy integrations.
+- Asynchronous messaging with RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern; resilience with retries, error queues and message reprocessing.
+- Payroll: changes across 13 repositories, resulting in about 130,000 accounts opened.
+- Built AI incident investigation workflows with GitHub Copilot, MCP, Azure DevOps and Datadog, cutting investigation time by more than 90%.
+- The team's AI focal point: QA agents that read the test plan from Azure DevOps (MCP), pulled fixtures from the database (DBCode), generated every scenario as ready-to-run Bruno requests and pre-validated each flow, with zero manual setup.
+- Cut service calls by up to 50% by replacing a five-component flow with a single Worker Service and unifying endpoints.
+- Architecture decisions, production releases, incident investigation; mentored four new developers.
 
-**Software Engineer, Core Banking & Pix — FitBank** · Sep 2023 – Sep 2025 · Remote
-Payments infrastructure fintech
-- Owned Pix end to end, from development to production incidents: keys and key directory (DICT), Pix in/out, scheduled, recurring and automatic Pix, static and dynamic QR codes, integrated in real time with the Central Bank (SPI).
-- Operated at a peak of 2 million Pix transactions per hour (~550/s).
-- Shipped 20+ production releases, almost weekly, the most critical ones overnight.
-- **Dev Lead (Jul 2024 – Apr 2025):** owned technical decisions, delivery and release cycle, code and architecture reviews, and mentored one developer, while still coding.
-- Stack: C#/.NET, RabbitMQ, SQL, ASP.NET MVC/Razor.
+**Software Engineer — FitBank** · Sep 2023 – Sep 2025 · Remote
+**Tech Lead (Jul 2024 – Apr 2025):** led a team of three developers while still coding.
+- Built and supported Pix end to end: Pix in/out, DICT key management and portability, scheduled, recurring and automatic Pix, refunds, static and dynamic QR codes.
+- C#/.NET microservices with RabbitMQ between services and for real-time integration with the Central Bank's SPI; MongoDB, MySQL, Redis, Docker and Kubernetes.
+- Peak of 2 million Pix transactions per hour (~550/s), with 24/7 operations.
+- Shipped 50+ Pix production releases at an almost weekly pace.
+- Delivered Pix Automático and the full Pix feature set as products sold by the company, contributing to revenue.
+- Delivered Central Bank regulatory changes on schedule, leading the technical delivery as Tech Lead; refinement with architects and POs, release management, code and architecture reviews, mentoring.
+- Clean Code, SOLID and automated testing.
 
-**Founder & Developer — Bravo Home** · Jun 2026 – Present · Brazil
-Technology agency: custom systems, websites, automation
-- **Dealership management system (in production, 2 clients):** took it from idea to on-site installation. .NET 9 API as a self-contained Windows service, SQLite, Preact/TypeScript; inventory, customers, installment sales, PDF contracts and receipts, role-based access, audit trail, encrypted documents, encrypted and verified daily backups, Windows installer with upgrade and rollback. 130+ automated tests; ~18 ms average API latency; search over 1,000 customers ≤150 ms; 8.8 MB idle memory; 7–13 KB of gzipped JS. Fixed a stale-update bug caused by heuristic browser caching with proper Cache-Control and version checks. A second dealership signed on through the first.
-- **Legal tech for a law firm:** on-site process diagnosis and improvement backlog; Forja, a petition generator (Next.js + FastAPI); and PILA, an offline browser tool that merges hundreds of document photos (including HEIC/TIFF) into PDFs with no data leaving the machine (700 photos / 332 MB in 3 min 11 s on a 4x-throttled CPU).
-- **Multi-agent operations:** designed a team of specialized Claude agents (sales, marketing, ops, finance, dev) with written rules, file-based handoffs, scoped tool permissions and human approval before anything is sent out.
-- **Websites:** 13 sites for local businesses (Vite, GSAP, Lenis, SVG/canvas motion, local SEO with JSON-LD, Vercel), 3 on their own domains; e.g. a scroll-driven animated engine for an engine-rebuilding shop and an interactive dental chart for a dentist.
-- **Other deliveries:** a 7-step assessment form with PDF output for a hair clinic; NFC review/Wi-Fi plaques with art generated in Python that reads its QR code back (OpenCV) before printing; smart-store automation (8 devices, 4 routines).
-
-**Earlier experience:** Support — JN Moura (2023) · IT Intern — Hospital São Lucas (2018)
-
-### Projects
-- **Portfolio with a live engine room (thiago-santana.vercel.app):** a mini Pix system running in the browser: real SQLite (WebAssembly) with an open SQL console, a MongoDB-query document store, a RabbitMQ-model broker (topic exchange, prefetch, ack/nack, exponential-backoff retry, DLQ), cache-aside with TTL and event invalidation, idempotency keys, HMAC-signed messages, token-bucket rate limiting and a SQL-injection vs. parameterized-query demo.
-- **Hélio — solar customer map (CRM):** every customer on the city map, search by name, street, district, ID or phone, installed kWp and pending jobs.
-- **VILAO — personal AI assistant (daily use):** local LLMs (Ollama) + RAG (AnythingLLM) over a Markdown knowledge base that re-indexes every 30 min; local agent API that runs the daily plan and the morning briefing; Docker + nginx dashboard. Sensitive data is kept out of the index.
-- **ClipForge (prototype):** .NET 9 pipeline: Whisper on GPU → Claude API with structured outputs to pick the best moments → FFmpeg vertical clips. 21 automated tests.
-- **Agenda Society (prototype):** mobile-first booking for sports pitches with an owner panel; React 19, Tailwind v4, ~106 KB gzipped.
+### Independent projects
+- **Portfolio with a live engine room (thiago-santana.vercel.app):** a mini Pix system running in the browser: real SQLite (WebAssembly), a MongoDB-query document store, a RabbitMQ-model broker with retry and DLQ, cache-aside, idempotency keys, HMAC-signed messages, rate limiting and a SQL-injection demo.
+- **Dealer CRM (in production at 2 dealerships):** inventory, customers with CPF/CNPJ validation and encrypted documents, installment sales with PDF contracts and promissory notes, role-based access, audit trail and verified encrypted backups. .NET API as a Windows service, SQLite, Preact/TypeScript; 130+ automated tests; ~18 ms average API latency; installer with upgrade and rollback.
+- **Multi-agent operations:** a team of specialized Claude agents (sales, marketing, finance, dev, QA, meta-agent) with written rules, file-based hand-offs, scoped tools and human approval before anything ships.
+- **Hélio (geospatial CRM):** a customer map with search and installed-capacity metrics, reusable for any address-based portfolio.
+- **Digital anamnesis system:** a 7-step form with validation, postal-code autofill, live preview and print-ready PDF.
+- **Forja:** a template-based petition generator (Next.js + FastAPI). **PILA:** an offline tool that turns 700 document photos into PDFs in ~3 minutes with no data leaving the machine.
 
 ### Skills
-- **Backend:** C#, .NET 8/9, ASP.NET Core, REST, GraphQL, Entity Framework Core, TypeScript, Python, PowerShell
-- **Architecture:** event-driven systems, microservices, multi-tenancy, idempotency, observability, payments
-- **Data & infra:** PostgreSQL, SQL Server, SQLite, DynamoDB, MongoDB, Kafka, RabbitMQ, AWS (SNS, DynamoDB), Docker, Azure DevOps CI/CD, Datadog, Vercel
-- **Quality:** xUnit, automated testing, code review, installers with rollback (Inno Setup)
-- **AI:** LLM agents (QA, dev, video, marketing, meta-agents), MCP, RAG, structured outputs, Claude (API and Claude Code), GitHub Copilot agent mode, Ollama, Whisper
-- **Tools:** Bruno, DBCode/DBeaver, Azure DevOps Test Plans
-- **Front-end:** React, Preact, Next.js, Vite, GSAP, three.js, Tailwind
+- **Backend:** C#, .NET 8, ASP.NET Core, EF Core, REST, GraphQL, microservices, Worker Services, Clean Code, SOLID
+- **Messaging & cloud:** RabbitMQ, AWS SQS/SNS, Outbox pattern, AWS, Docker, Kubernetes, Azure DevOps CI/CD
+- **Data:** SQL Server, PostgreSQL, MongoDB, MySQL, Redis
+- **Observability & quality:** Datadog (APM, traces, monitors), automated testing, xUnit, Bruno, Azure Test Plans
+- **Payments:** Pix, SPI, DICT, Pix Automático, idempotency, Central Bank regulatory requirements
+- **AI:** LLM agents, MCP, RAG, structured outputs, Claude Code, GitHub Copilot (agent mode)
 
 ### Education & languages
-- Technologist in Systems Analysis and Development — UNINTER (2026; confirmar)
-- Information Systems Management — Federal University of Ceará (UFC), 2021–2024 (not completed)
-- GitHub Copilot certification (Microsoft, Mar 2026) · Advanced Secure Software Development (Udemy, Feb 2026)
+- Associate degree (Technologist) in Systems Analysis and Development — UNINTER (Feb 2024 – Dec 2026)
+- GitHub Copilot certification (Microsoft) · Advanced Secure Software Development
 - Portuguese (native) · English (B2, EF SET 53/100)
 
 ---
@@ -103,50 +73,47 @@ Technology agency: custom systems, websites, automation
 ## VERSÃO EM PORTUGUÊS
 
 **Thiago Santana**
-Engenheiro Backend Sênior .NET/C# · Fintech e Pagamentos (Pix) · IA aplicada
+Engenheiro de Software Sênior · C#/.NET · Microsserviços · Sistemas Distribuídos · AWS
 Crateús-CE · Remoto · thiagosann10@gmail.com · linkedin.com/in/thiagosantana-dev · thiago-santana.vercel.app
 
 ### Resumo
-Construo sistemas bancários que não podem parar e uso IA como parte do meu jeito de construir. São mais de 3 anos em sistemas críticos em C#/.NET em banco e fintech. No FitBank fui responsável pelo Pix de ponta a ponta, com pico de 2 milhões de transações por hora (~550 por segundo). No grupo BTG Pactual fiz parte do time que migrou 130 mil clientes do Banco PAN para a plataforma do grupo, sem perda de informação. Fui dev lead da infraestrutura Pix e referência técnica do time. Em paralelo, fundei a Bravo Home, onde entrego sistemas sob medida para clientes reais e opero a empresa com um time de agentes de IA. Minha regra: só faço na mão a primeira vez; da segunda em diante, meus agentes já sabem executar.
+Engenheiro de Software Sênior, especialista em backend e microsserviços, com cerca de 3 anos e meio construindo e sustentando sistemas críticos de alto volume no setor financeiro: bancos, fintechs e plataformas de pagamento. Experiência sólida em C#/.NET, sistemas distribuídos, APIs REST, arquitetura orientada a eventos e cloud, em produtos como a infraestrutura completa do Pix, abertura de contas, folha de pagamento e sustentação de produção 24/7. Destaque em liderança técnica, decisões de arquitetura, code review, mentoria e desenvolvimento assistido por IA. Minha regra: só faço na mão a primeira vez; da segunda em diante, meus agentes já sabem executar.
 
 ### Experiência
 
-**Engenheiro de Software Backend .NET — Grupo BTG Pactual (via Act Digital)** · out/2025 – dez/2026 · remoto
-- Time que migrou a base de clientes do Banco PAN para a plataforma do grupo: 130 mil clientes, zero perda de informação.
-- Abertura de contas multi-tenant para duas marcas na mesma plataforma: APIs, armazenamento de documentos e integrações externas.
-- Implementei a maior parte do produto de folha de pagamento para as empresas clientes do PAN.
-- Integrações orientadas a eventos com Kafka, RabbitMQ e GraphQL, com retry e tratamento de falhas; AWS (DynamoDB, SNS) e PostgreSQL.
-- Fluxo de diagnóstico com IA (Copilot em modo agente, MCP do Azure DevOps e Datadog): cruza o horário do erro com os PRs e o código e aponta a mudança que quebrou. Investigação de dias passou a levar minutos (num caso, ~15 minutos atravessando 3 repositórios).
-- Ponto focal de IA do time: agentes de QA que liam o test plan no Azure DevOps (MCP), buscavam a massa no banco (DBCode), montavam todos os cenários prontos no Bruno (ex.: os 11 cenários de um test plan) e pré-validavam cada fluxo. Zero preparação manual: só disparar e registrar a evidência.
-- Referência técnica do time: onboarding de devs novos e revisão de código.
+**Engenheiro de Software Sênior — act digital (BTG Pactual / Banco PAN)** · out/2025 – dez/2026 · remoto
+Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
+- Migração de cerca de 28 milhões de clientes do Banco PAN para o BTG Pactual, sem perda de dados e com entrega de 1 a 2 semanas antes do prazo.
+- Microsserviços C#/.NET em arquitetura multi-tenant compartilhada entre PAN e BTG: APIs REST, processamento de documentos e integrações com sistemas legados.
+- Comunicação assíncrona com RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox; resiliência com retry, filas de erro e reprocessamento.
+- Folha de pagamento: alterações em 13 repositórios e cerca de 130 mil contas abertas.
+- Fluxos de investigação de incidentes com IA (GitHub Copilot, MCP, Azure DevOps e Datadog), reduzindo o tempo de investigação em mais de 90%.
+- Ponto focal de IA do time: agentes de QA que liam o test plan no Azure DevOps (MCP), buscavam a massa no banco (DBCode), montavam todos os cenários prontos no Bruno e pré-validavam cada fluxo, sem preparação manual.
+- Até 50% menos chamadas aos serviços, trocando um fluxo de cinco componentes por um único Worker Service e unificando endpoints.
+- Decisões arquiteturais, releases em produção, investigação de incidentes e mentoria de quatro novos desenvolvedores.
 
-**Engenheiro de Software, Core Banking e Pix — FitBank** · set/2023 – set/2025 · remoto
-- Pix de ponta a ponta, do desenvolvimento aos incidentes em produção: DICT, Pix In/Out, Agendado, Recorrente, Automático e QR Codes, integrado ao SPI do Banco Central.
-- Pico de 2 milhões de Pix por hora (~550 por segundo).
-- Mais de 20 releases em produção, quase semanais, as críticas de madrugada.
-- **Dev Lead (jul/2024 – abr/2025):** decisões técnicas, entregas, releases, revisão de código e arquitetura e mentoria de um desenvolvedor, sem sair do código.
+**Engenheiro de Software — FitBank** · set/2023 – set/2025 · remoto
+**Tech Lead (jul/2024 – abr/2025):** liderança técnica de três desenvolvedores, sem sair do código.
+- Pix de ponta a ponta: Pix In/Out, gerenciamento e portabilidade de chaves DICT, Agendado, Recorrente, Automático, devoluções e QR Codes estáticos e dinâmicos.
+- Microsserviços C#/.NET com RabbitMQ entre serviços e na integração em tempo real com o SPI do Banco Central; MongoDB, MySQL, Redis, Docker e Kubernetes.
+- Pico de 2 milhões de Pix por hora (~550 por segundo), com operação 24/7.
+- Mais de 50 releases do Pix em produção, em ritmo praticamente semanal.
+- Pix Automático e o ciclo completo do Pix disponibilizados como produtos comercializados pela empresa.
+- Adequações regulatórias do Banco Central entregues no prazo, conduzindo tecnicamente como Tech Lead; refinamento com arquitetos e POs, gestão de releases, code review e mentoria.
+- Clean Code, SOLID e testes automatizados.
 
-**Fundador e Desenvolvedor — Bravo Home** · jun/2026 – hoje
-- **Sistema de gestão para lojas de motos (em produção, 2 clientes):** da ideia à instalação. .NET 9, SQLite e Preact; estoque, vendas com parcelas, contrato e recibo em PDF, perfis, auditoria, documentos e backup cifrados, instalador Windows com rollback; 130+ testes, API com média de 18 ms, 8,8 MB de memória em repouso. A segunda loja veio indicada pela primeira.
-- **Jurídico:** diagnóstico de processos num escritório de advocacia; Forja, gerador de petições (Next.js + FastAPI); PILA, ferramenta offline de fotos para PDF (700 fotos em ~3 min, sem dado sair do computador).
-- **Operação com um time de agentes de IA** (Claude Code), com regras escritas e aprovação humana.
-- **13 sites para o comércio local** (Vite, GSAP, SEO local, Vercel), 3 com domínio próprio.
-- Ficha de avaliação com PDF para clínica capilar; placas NFC com arte gerada em Python e checagem do QR (OpenCV); automação de loja (8 dispositivos, 4 rotinas).
-
-**Experiência anterior:** Suporte — JN Moura (2023) · Estágio de TI — Hospital São Lucas (2018)
-
-### Projetos
+### Projetos independentes
 - **Portfólio com sala de máquinas ao vivo (thiago-santana.vercel.app):** mini-sistema de Pix no navegador com SQLite real, banco de documentos com consultas MongoDB, broker no modelo do RabbitMQ com retry e DLQ, cache-aside, idempotência, HMAC, rate limit e demonstração de SQL injection.
-- **Hélio:** mapa de clientes de energia solar (CRM), com busca e indicadores de kWp instalado.
-- **VILAO:** assistente pessoal com LLM local e RAG, em uso diário.
-- **ClipForge:** pipeline .NET 9 com Whisper, Claude API e FFmpeg (protótipo, 21 testes).
-- **Agenda Society:** reserva de campo mobile-first (React 19, ~106 KB gzip).
+- **CRM para revendas de motos (em produção em 2 revendas):** estoque, clientes com validação de CPF/CNPJ e documentos cifrados, vendas parceladas com contrato e promissórias em PDF, perfis de acesso, auditoria e backup cifrado verificado; API .NET como serviço Windows, SQLite e Preact/TypeScript; 130+ testes; média de 18 ms por requisição.
+- **Operação multiagente:** time de agentes Claude especializados (vendas, marketing, financeiro, dev, QA e meta-agente), com regras escritas, passagem de bastão por arquivo e aprovação humana.
+- **Hélio (CRM geoespacial):** mapa de clientes com busca e indicadores de capacidade instalada, reaproveitável para qualquer carteira com endereço.
+- **Anamnese digital:** formulário em 7 etapas com validação, CEP automático, pré-visualização e PDF pronto para imprimir.
+- **Forja:** gerador de petições por modelo (Next.js + FastAPI). **PILA:** 700 fotos de documentos em PDF em ~3 min, sem dado sair do computador.
 
 ### Competências
-C# · .NET 8/9 · ASP.NET Core · EF Core · GraphQL · Kafka · RabbitMQ · PostgreSQL · SQL Server · SQLite · DynamoDB · MongoDB · AWS · Docker · Datadog · Azure DevOps · xUnit · Python · TypeScript · React/Next.js · microsserviços · multi-tenant · mensageria · idempotência · observabilidade · Pix/pagamentos · IA aplicada (agentes de QA/dev/vídeo/marketing, MCP, RAG, Claude, Copilot) · Bruno · DBCode
+C# · .NET 8 · ASP.NET Core · EF Core · REST · GraphQL · microsserviços · Worker Services · RabbitMQ · AWS SQS/SNS · Outbox · SQL Server · PostgreSQL · MongoDB · MySQL · Redis · AWS · Docker · Kubernetes · Azure DevOps CI/CD · Datadog · testes automatizados · Bruno · Pix/SPI/DICT · Clean Code · SOLID · IA aplicada (agentes, MCP, RAG, Claude Code, GitHub Copilot)
 
 ### Formação e idiomas
-- Tecnólogo em Análise e Desenvolvimento de Sistemas — UNINTER (2026; confirmar)
-- Gestão de Sistemas de Informação — UFC, 2021–2024 (não concluído)
-- Certificação GitHub Copilot (Microsoft, mar/2026) · Desenvolvimento Seguro de Software Avançado (Udemy, fev/2026)
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — UNINTER (fev/2024 – dez/2026)
+- Certificação GitHub Copilot (Microsoft) · Desenvolvimento Seguro de Software Avançado
 - Português (nativo) · Inglês (B2, EF SET 53/100)

@@ -12,7 +12,7 @@ const FLOWS: { label: { pt: string; en: string }; ask: string; steps: Step[]; dr
       { agent: 'financeiro', file: 'handoff/03-preco.md', text: 'Custo das placas + horas de site. Margem mínima respeitada. Parcelamento em 2x.' },
       { agent: 'marketing', file: 'handoff/04-copy.md', text: 'Título: “Pão quentinho, pedido sem fila.” Fotos reais do balcão, nada de banco de imagem.' },
     ],
-    draft: 'Proposta Bravo Home · Padaria do Sertão\n\n1. Site com cardápio e pedido no WhatsApp\n2. Google Meu Negócio configurado\n3. 2 placas NFC (avaliação + Wi-Fi)\n\nPrazo: 10 dias úteis · 2x sem juros',
+    draft: 'Proposta · Padaria do Sertão\n\n1. Site com cardápio e pedido no WhatsApp\n2. Google Meu Negócio configurado\n3. 2 placas NFC (avaliação + Wi-Fi)\n\nPrazo: 10 dias úteis · 2x sem juros',
   },
   {
     label: { pt: 'Posts da semana', en: 'This week’s posts' },
