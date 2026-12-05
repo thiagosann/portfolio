@@ -10,7 +10,7 @@ export const profile = {
   email: 'thiagosann10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/thiagosantana-dev',
   github: '',
-  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205c', en: '/cv-thiago-santana-en.pdf?v=20261205c' },
+  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205d', en: '/cv-thiago-santana-en.pdf?v=20261205d' },
   location: { pt: 'Crateús-CE, Brasil · remoto (UTC-3)', en: 'Crateús, Brazil · remote (UTC-3)' },
 };
 
@@ -63,7 +63,7 @@ export const ui = {
 
 export const ribbons: { a: T; b: T } = {
   a: { pt: 'PIX · 2 MILHÕES POR HORA ✦ BANCO PAN → BTG ✦ 28 MILHÕES DE CLIENTES MIGRADOS ✦ ZERO PERDA DE DADO ✦ 50+ RELEASES EM PRODUÇÃO ✦ TECH LEAD ✦', en: 'PIX · 2 MILLION PER HOUR ✦ BANCO PAN → BTG ✦ 28 MILLION CUSTOMERS MIGRATED ✦ ZERO DATA LOSS ✦ 50+ PRODUCTION RELEASES ✦ TECH LEAD ✦' },
-  b: { pt: 'C# ✦ .NET 8 ✦ MICROSSERVIÇOS ✦ RABBITMQ ✦ AWS SQS/SNS ✦ POSTGRESQL ✦ REDIS ✦ KUBERNETES ✦ DATADOG ✦ MCP ✦ AGENTES DE IA ✦', en: 'C# ✦ .NET 8 ✦ MICROSERVICES ✦ RABBITMQ ✦ AWS SQS/SNS ✦ POSTGRESQL ✦ REDIS ✦ KUBERNETES ✦ DATADOG ✦ MCP ✦ AI AGENTS ✦' },
+  b: { pt: 'C# ✦ .NET ✦ MICROSSERVIÇOS ✦ RABBITMQ ✦ AWS SQS/SNS ✦ POSTGRESQL ✦ REDIS ✦ KUBERNETES ✦ DATADOG ✦ MCP ✦ AGENTES DE IA ✦', en: 'C# ✦ .NET ✦ MICROSERVICES ✦ RABBITMQ ✦ AWS SQS/SNS ✦ POSTGRESQL ✦ REDIS ✦ KUBERNETES ✦ DATADOG ✦ MCP ✦ AI AGENTS ✦' },
 };
 
 export const stats: { value: string; label: T }[] = [
@@ -186,7 +186,7 @@ export const cases: Case[] = [
       { pt: 'Até 50% menos chamadas aos serviços', en: 'Up to 50% fewer service calls' },
       { pt: 'Cenários de teste do QA preparados e pré-validados pelos agentes, sem trabalho manual', en: 'QA test scenarios prepared and pre-validated by agents with zero manual work' },
     ],
-    stack: ['C#', '.NET 8', 'ASP.NET Core', 'RabbitMQ', 'AWS SQS', 'AWS SNS', 'GraphQL', 'Outbox', 'PostgreSQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot', 'Bruno', 'DBCode'],
+    stack: ['C#', '.NET', 'ASP.NET Core', 'RabbitMQ', 'AWS SQS', 'AWS SNS', 'GraphQL', 'Outbox', 'PostgreSQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot', 'Bruno', 'DBCode'],
   },
   {
     id: 'motos',
@@ -411,7 +411,7 @@ export const education: T[] = [
 ];
 
 export const stack: { group: T; items: string[] }[] = [
-  { group: { pt: 'Backend e arquitetura', en: 'Backend & architecture' }, items: ['C#', '.NET Core', '.NET 8', 'Microsserviços', 'Desenvolvimento de back-end', 'Sistemas distribuídos', 'ASP.NET Core', 'API REST', 'Arquitetura de software', 'Arquitetura orientada a eventos', 'Clean Architecture', 'Princípios SOLID', 'Multi-tenancy', 'Escalabilidade', 'Desenvolvimento de API', 'Gateway de API', 'ASP.NET MVC', '.NET Framework', 'EF Core', 'GraphQL', 'Worker Services'] },
+  { group: { pt: 'Backend e arquitetura', en: 'Backend & architecture' }, items: ['C#', '.NET', '.NET Core', 'Microsserviços', 'Desenvolvimento de back-end', 'Sistemas distribuídos', 'ASP.NET Core', 'API REST', 'Arquitetura de software', 'Arquitetura orientada a eventos', 'Clean Architecture', 'Princípios SOLID', 'Multi-tenancy', 'Escalabilidade', 'Desenvolvimento de API', 'Gateway de API', 'ASP.NET MVC', '.NET Framework', 'EF Core', 'GraphQL', 'Worker Services'] },
   { group: { pt: 'Mensageria e cloud', en: 'Messaging & cloud' }, items: ['Amazon Web Services', 'RabbitMQ', 'Amazon SQS', 'Amazon SNS', 'Padrão Outbox', 'Computação em nuvem', 'Docker', 'Kubernetes'] },
   { group: { pt: 'Bancos de dados', en: 'Databases' }, items: ['SQL', 'PostgreSQL', 'Microsoft SQL Server', 'MongoDB', 'MySQL', 'Redis', 'Elasticsearch'] },
   { group: { pt: 'DevOps e confiabilidade', en: 'DevOps & reliability' }, items: ['CI/CD', 'Azure DevOps', 'DevOps', 'Git', 'Observabilidade de software', 'Datadog', 'Análise de causa raiz (RCA)', 'SRE'] },

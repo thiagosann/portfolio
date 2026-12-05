@@ -36,7 +36,7 @@ export const story = {
     },
     hint: { pt: 'Esse é o meu setup. Passa o mouse: tem coisa escondida aqui.', en: 'This is my setup. Hover around: there’s stuff hidden here.' },
     skills: [
-      { k: 'C# · .NET 8', v: { pt: 'ASP.NET Core, microsserviços, Worker Services', en: 'ASP.NET Core, microservices, Worker Services' } },
+      { k: 'C# · .NET', v: { pt: 'ASP.NET Core, microsserviços, Worker Services', en: 'ASP.NET Core, microservices, Worker Services' } },
       { k: 'Pix · core banking', v: { pt: '2M/hora no pico, 50+ releases', en: '2M/hour at peak, 50+ releases' } },
       { k: 'RabbitMQ · SQS · SNS', v: { pt: 'Outbox, retry e reprocessamento', en: 'Outbox, retries and reprocessing' } },
       { k: 'SQL Server · PostgreSQL', v: { pt: 'MongoDB, MySQL e Redis', en: 'MongoDB, MySQL and Redis' } },

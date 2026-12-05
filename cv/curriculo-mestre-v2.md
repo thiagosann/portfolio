@@ -5,7 +5,7 @@ Base: o perfil do LinkedIn de 05/12/2026 (fonte da verdade para números e cargo
 ## O que mudou em relação à v2
 - Números do LinkedIn: 28 milhões de clientes migrados (PAN → BTG), 1 a 2 semanas antes do prazo; cerca de 130 mil contas abertas pela folha de pagamento (13 repositórios); mais de 90% de redução na investigação de incidentes; até 50% menos chamadas aos serviços; 50+ releases do Pix; Tech Lead de 3 desenvolvedores; mentoria de 4 desenvolvedores.
 - Título: Engenheiro de Software Sênior / Senior Software Engineer.
-- Stack: .NET 8; Kafka saiu; entraram AWS SQS/SNS, Outbox, Redis, Kubernetes, MySQL, SQL Server.
+- Stack: .NET; Kafka saiu; entraram AWS SQS/SNS, Outbox, Redis, Kubernetes, MySQL, SQL Server.
 - Saíram: Bravo Home como experiência (virou "Projetos independentes"), Hospital São Lucas, JN Moura, UFC, placas NFC e automação de loja.
 - UNINTER: fev/2024 – dez/2026.
 
@@ -58,7 +58,7 @@ Account opening and onboarding team for Banco PAN and BTG Pactual
 - **PILA:** in-browser tool (no server) that turns 700 document photos (332 MB) into PDFs in ~3 minutes: HEIC/TIFF decoding in Web Workers and its own PDF/ZIP writers.
 
 ### Skills
-- **Backend & architecture:** C#, .NET Core, .NET 8, microservices, backend development, distributed systems, ASP.NET Core, REST APIs, software architecture, event-driven architecture, Clean Architecture, SOLID, multi-tenancy, scalability, API development, API gateway, ASP.NET MVC, .NET Framework, EF Core, GraphQL, Worker Services
+- **Backend & architecture:** C#, .NET, .NET Core, microservices, backend development, distributed systems, ASP.NET Core, REST APIs, software architecture, event-driven architecture, Clean Architecture, SOLID, multi-tenancy, scalability, API development, API gateway, ASP.NET MVC, .NET Framework, EF Core, GraphQL, Worker Services
 - **Messaging & cloud:** AWS, RabbitMQ, Amazon SQS, Amazon SNS, Outbox pattern, cloud computing, Docker, Kubernetes
 - **Databases:** SQL, PostgreSQL, Microsoft SQL Server, MongoDB, MySQL, Redis, Elasticsearch
 - **DevOps & reliability:** CI/CD, Azure DevOps, DevOps, Git, software observability, Datadog, root cause analysis (RCA), SRE
@@ -119,7 +119,7 @@ Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - **PILA:** 700 fotos de documentos em PDF em ~3 min, 100% no navegador: HEIC/TIFF decodificados em Web Workers e gerador próprio de PDF e ZIP.
 
 ### Competências
-- **Backend e arquitetura:** C#, .NET Core, .NET 8, microsserviços, desenvolvimento de back-end, sistemas distribuídos, ASP.NET Core, API REST, arquitetura de software, arquitetura orientada a eventos, Clean Architecture, princípios SOLID, multi-tenancy, escalabilidade, desenvolvimento de API, gateway de API, ASP.NET MVC, .NET Framework, EF Core, GraphQL, Worker Services
+- **Backend e arquitetura:** C#, .NET, .NET Core, microsserviços, desenvolvimento de back-end, sistemas distribuídos, ASP.NET Core, API REST, arquitetura de software, arquitetura orientada a eventos, Clean Architecture, princípios SOLID, multi-tenancy, escalabilidade, desenvolvimento de API, gateway de API, ASP.NET MVC, .NET Framework, EF Core, GraphQL, Worker Services
 - **Mensageria e cloud:** AWS, RabbitMQ, Amazon SQS, Amazon SNS, padrão Outbox, computação em nuvem, Docker, Kubernetes
 - **Bancos de dados:** SQL, PostgreSQL, Microsoft SQL Server, MongoDB, MySQL, Redis, Elasticsearch
 - **DevOps e confiabilidade:** CI/CD, Azure DevOps, DevOps, Git, observabilidade de software, Datadog, análise de causa raiz (RCA), SRE
