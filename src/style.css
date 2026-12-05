@@ -338,8 +338,8 @@ html[data-mode="relax"] { --accent: #ffb547; }
 .once-ex h3 { font-size: 20px; font-weight: 500; letter-spacing: -.01em; }
 .once-ex h3 span, .once-ex p span { font-family: var(--display); font-weight: 400; margin-right: 6px; }
 .once-ex h3 span { color: var(--amber); }
-.once-ex p:last-child { color: #c4c9d4; font-size: 15px; }
-.once-ex p:last-child span { color: #c08bff; }
+.once-ex h3 + p { color: #c4c9d4; font-size: 15px; }
+.once-ex h3 + p span { color: #c08bff; }
 
 .skill-grid { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 22px; }
 .skill-grid li { display: grid; gap: 2px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,.02); }
@@ -387,3 +387,8 @@ html[data-mode="relax"] { --accent: #ffb547; }
 @media (max-width: 440px) { .stack-strip { grid-template-columns: 1fr; } }
 .resume-skills { display: grid; gap: 8px; font-size: 13px; color: #b5bbc8; }
 .resume-skills b { color: var(--text); font-weight: 500; margin-right: 4px; }
+
+.once-impact { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); display: flex; align-items: baseline; gap: 10px; }
+.once-impact b { font-family: var(--display); font-weight: 400; font-size: 48px; line-height: 1; color: var(--accent); }
+.once-impact small { color: var(--muted); font-size: 13px; }
+.once-ex article { align-content: stretch; display: flex; flex-direction: column; }

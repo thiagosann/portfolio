@@ -139,7 +139,7 @@ function render() {
       <div class="ledger" data-ledger>
         ${Array.from({ length: 9 }, (_, i) => `<div class="lg-row ${i === 0 ? 'me' : ''}" style="--d:${i * 0.14}s;--w:${i === 0 ? 100 : 9 + ((i * 7) % 5)}%"><span class="mono">${i + 1}ª ${t(once.run)}</span><i><b></b></i><em class="mono">${i === 0 ? t(once.me) : `${t(once.agent)} ✓`}</em></div>`).join('')}
       </div>
-      <div class="once-ex">${once.examples.map((x) => `<article class="reveal"><p class="mono">${t(x.k)}</p><h3><span>1ª</span> ${t(x.first)}</h3><p><span>2ª+</span> ${t(x.then)}</p></article>`).join('')}</div>
+      <div class="once-ex">${once.examples.map((x) => `<article class="reveal"><p class="mono">${t(x.k)}</p><h3><span>1ª</span> ${t(x.first)}</h3><p><span>2ª+</span> ${t(x.then)}</p><div class="once-impact"><b>${x.impact.v}</b><small>${t(x.impact.l)}</small></div></article>`).join('')}</div>
     </div>
   </section>
 
