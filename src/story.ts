@@ -3,8 +3,8 @@ type T = { pt: string; en: string };
 
 // Fotos: coloque os arquivos em public/photos/ e preencha os caminhos.
 export const photos: Record<'portrait' | 'work' | 'client', string> = {
-  portrait: '', // ex.: '/photos/retrato.jpg'
-  work: '',
+  portrait: '/photos/retrato.webp',
+  work: '/photos/trabalhando.webp',
   client: '',
 };
 
@@ -28,17 +28,20 @@ export const story = {
 
   origin: {
     n: '01',
-    kicker: { pt: 'A base · 2016 — 2023', en: 'The groundwork · 2016 — 2023' },
-    title: { pt: 'Comecei pelo básico.', en: 'I started with the basics.' },
+    kicker: { pt: 'O setup · hoje', en: 'The setup · today' },
+    title: { pt: 'Hoje eu trabalho assim.', en: 'This is how I work today.' },
     body: {
-      pt: 'Técnico em Informática na EEEP Manoel Mano, em Crateús. Estágio de TI no Hospital São Lucas. Análise técnica na JN Moura. Foi ali que eu aprendi a regra que levo até hoje: se uma tarefa precisa ser feita na mão mais de duas vezes, ela já virou candidata a automação.',
-      en: 'IT technical school at EEEP Manoel Mano, in Crateús. IT internship at Hospital São Lucas. Technical analyst at JN Moura. That’s where I picked up the rule I still follow: if a task has to be done by hand more than twice, it’s already a candidate for automation.',
+      pt: 'Backend .NET sênior em sistemas financeiros que não podem parar. Arquitetura orientada a eventos, banco de dados, observabilidade e IA no centro do fluxo: meus agentes testam, investigam incidente e preparam entrega. Se uma tarefa precisa ser feita na mão mais de duas vezes, ela já virou candidata a automação.',
+      en: 'Senior .NET backend engineer for financial systems that can’t go down. Event-driven architecture, databases, observability and AI at the center of the workflow: my agents test, investigate incidents and prepare deliveries. If a task has to be done by hand more than twice, it’s already a candidate for automation.',
     },
     hint: { pt: 'Esse é o meu setup. Passa o mouse: tem coisa escondida aqui.', en: 'This is my setup. Hover around: there’s stuff hidden here.' },
-    timeline: [
-      { y: '2016', t: { pt: 'Técnico em Informática · EEEP Manoel Mano', en: 'IT technical school · EEEP Manoel Mano' } },
-      { y: '2018', t: { pt: 'Estágio de TI · Hospital São Lucas', en: 'IT intern · Hospital São Lucas' } },
-      { y: '2023', t: { pt: 'Suporte e análise técnica · JN Moura', en: 'Support & technical analysis · JN Moura' } },
+    skills: [
+      { k: '.NET 9 · C#', v: { pt: 'APIs, workers e microsserviços', en: 'APIs, workers and microservices' } },
+      { k: 'Pix · core banking', v: { pt: '2M transações/hora no pico', en: '2M transactions/hour at peak' } },
+      { k: 'Kafka · RabbitMQ', v: { pt: 'eventos com retry e DLQ', en: 'events with retry and DLQ' } },
+      { k: 'PostgreSQL · DynamoDB', v: { pt: '130 mil clientes migrados, zero perda', en: '130k customers migrated, zero loss' } },
+      { k: 'Datadog · Azure DevOps', v: { pt: 'causa raiz de dias para minutos', en: 'root cause from days to minutes' } },
+      { k: 'Agentes · MCP', v: { pt: 'ponto focal de IA do time no BTG', en: 'the team’s AI focal point at BTG' } },
     ],
   },
 

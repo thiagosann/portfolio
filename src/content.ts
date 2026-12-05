@@ -400,8 +400,6 @@ export const career: { org: string; role: T; period: T; bullets: T[] }[] = [
       { pt: 'Dev Lead (jul/2024 – abr/2025): decisões técnicas, releases, revisão de arquitetura e mentoria.', en: 'Dev Lead (Jul 2024 – Apr 2025): technical decisions, releases, architecture reviews and mentoring.' },
     ],
   },
-  { org: 'JN Moura', role: { pt: 'Suporte', en: 'Support' }, period: { pt: '2023', en: '2023' }, bullets: [] },
-  { org: 'Hospital São Lucas', role: { pt: 'Estágio de TI', en: 'IT Intern' }, period: { pt: '2018', en: '2018' }, bullets: [] },
 ];
 
 export const education: T[] = [

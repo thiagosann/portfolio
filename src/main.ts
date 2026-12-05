@@ -81,12 +81,12 @@ function render() {
   </div>
 
   <section class="chap tall" id="origem" data-k="2">
-    <div class="bigword" aria-hidden="true">CRATEÚS</div>
+    <div class="bigword" aria-hidden="true">SENIOR</div>
     <div class="sticky wrap two">
       <div class="panel">
         ${chapterHead(story.origin.n, story.origin.kicker, story.origin.title)}
         <p class="ch-body reveal">${t(story.origin.body)}</p>
-        <ol class="mini-tl reveal">${story.origin.timeline.map((x) => `<li><b>${x.y}</b><span>${t(x.t)}</span></li>`).join('')}</ol>
+        <ul class="skill-grid reveal">${story.origin.skills.map((x) => `<li><b>${x.k}</b><span>${t(x.v)}</span></li>`).join('')}</ul>
         <p class="egg-hint mono reveal">◎ ${t(story.origin.hint)}</p>
       </div>
       <div class="side-photo reveal">${photo('work')}</div>

@@ -70,10 +70,11 @@ html.pick, html.pick * { cursor: pointer; }
 .chap { position: relative; }
 .chap.tall { min-height: 220vh; }
 .sticky { position: sticky; top: 0; min-height: 100vh; display: flex; align-items: center; padding-top: 80px; padding-bottom: 40px; }
-.sticky.two { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: center; }
-.side-photo { justify-self: end; align-self: end; width: min(240px, 100%); transform: rotate(2deg); }
+.sticky.two { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 48px; align-items: center; }
+.side-photo { justify-self: end; align-self: center; width: 100%; transform: rotate(2deg); }
+.photo img { object-position: center 25%; }
 .sticky { padding-top: 96px; }
-@media (max-width: 900px) { .sticky.two { grid-template-columns: 1fr; gap: 20px; } .side-photo { justify-self: start; width: 180px; } }
+@media (max-width: 900px) { .sticky.two { grid-template-columns: 1fr; gap: 20px; } .side-photo { justify-self: start; width: 160px; } }
 .panel { max-width: 620px; padding: 34px; border-radius: 22px; background: linear-gradient(160deg, rgba(10,12,18,.78), rgba(6,7,10,.6)); border: 1px solid var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
 @media (max-width: 600px) { .panel { padding: 22px; } }
 .ch-kicker { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; color: var(--muted); margin-bottom: 14px; }
@@ -128,10 +129,6 @@ html.pick, html.pick * { cursor: pointer; }
 .big-counter span { color: var(--muted); }
 .big-counter.zero b { color: var(--text); }
 .duo { display: flex; gap: 40px; flex-wrap: wrap; }
-.mini-tl { list-style: none; margin-top: 22px; display: grid; gap: 8px; }
-.mini-tl li { display: flex; gap: 14px; align-items: baseline; padding-top: 8px; border-top: 1px solid var(--line); }
-.mini-tl b { font-family: var(--display); font-weight: 400; font-size: 22px; color: var(--amber); min-width: 52px; }
-.mini-tl span { color: #c4c9d4; font-size: 15px; }
 .egg-hint { margin-top: 20px; color: var(--amber); text-transform: none; }
 
 .incident { margin-top: 22px; padding: 16px 18px; border-radius: 14px; border: 1px solid rgba(255,92,138,.4); background: rgba(255,92,138,.06); opacity: 0; }
@@ -211,7 +208,7 @@ html.pick, html.pick * { cursor: pointer; }
 .mail { display: inline-block; margin-top: 40px; font-family: var(--display); font-size: clamp(28px, 5.4vw, 80px); line-height: 1; border-bottom: 2px solid var(--accent); }
 .mail:hover { color: var(--accent); }
 .contact-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
-.final-tl { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 80px; padding-top: 20px; border-top: 1px solid var(--line); }
+.final-tl { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 80px; padding-top: 20px; border-top: 1px solid var(--line); }
 .final-tl li { display: grid; gap: 2px; }
 .final-tl span { color: var(--muted); font-size: 10px; }
 .final-tl b { font-family: var(--display); font-weight: 400; font-size: 22px; }
@@ -343,3 +340,30 @@ html[data-mode="relax"] { --accent: #ffb547; }
 .once-ex h3 span { color: var(--amber); }
 .once-ex p:last-child { color: #c4c9d4; font-size: 15px; }
 .once-ex p:last-child span { color: #c08bff; }
+
+.skill-grid { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 22px; }
+.skill-grid li { display: grid; gap: 2px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,.02); }
+.skill-grid b { font-family: var(--display); font-weight: 400; font-size: 19px; letter-spacing: .02em; color: var(--accent); }
+.skill-grid span { color: #b5bbc8; font-size: 13px; }
+@media (max-width: 340px) { .skill-grid { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .skill-grid b { font-size: 16px; } .skill-grid span { font-size: 12px; } .skill-grid li { padding: 10px; } }
+
+/* Telas baixas (notebook): card mais compacto para caber inteiro */
+@media (min-width: 901px) and (max-height: 860px) {
+  .sticky { padding-top: 80px; padding-bottom: 20px; }
+  .panel { padding: 24px 28px; }
+  .ch-title { font-size: clamp(34px, 4vw, 58px); }
+  .ch-body { font-size: 15px; margin-top: 12px; }
+  .skill-grid { margin-top: 14px; gap: 6px; }
+  .skill-grid li { padding: 8px 12px; }
+  .skill-grid b { font-size: 16px; }
+  .big-counter { margin-top: 12px; }
+  .big-counter b { font-size: clamp(44px, 5.6vw, 80px); }
+  .ch-cta { margin-top: 16px; }
+  .incident { margin-top: 12px; padding: 12px 14px; }
+}
+/* Celular: capítulos em fluxo normal (sem prender), para nada ficar cortado */
+@media (max-width: 900px) {
+  .chap.tall { min-height: 0; padding: 40px 0 120px; }
+  .chap.tall > .sticky { position: relative; min-height: 0; }
+}

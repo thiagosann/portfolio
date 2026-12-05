@@ -3,8 +3,8 @@
 The Thiago is still sending information. When he's done, he confirms everything here at once.
 
 ## Material
-- [ ] Portrait photo (chest up, plain background) → site opening
-- [ ] Photo working at the computer → chapter 01 (the setup)
+- [x] Portrait photo → site opening (retrato.webp)
+- [x] Photo working at the computer → chapter 01 (trabalhando.webp)
 - [ ] Photo at a client or in Crateús → chapter 04 (the return)
 - [ ] (optional) Photo of Crateús, as a reference for the 3D town
 
@@ -17,13 +17,13 @@ The Thiago is still sending information. When he's done, he confirms everything 
 - [ ] Elasticsearch and the GH-300 certification: where he used it / exact name
 - [ ] 130k vs. "millions": were 130k customers migrated, or millions of records with 130k active?
 - [ ] UNINTER: already finished? (expected Jul/2026)
-- [ ] JN Moura and Hospital São Lucas: what he did (one line each)
 - [ ] Hélio: more details (who it was for, what it does beyond the map, stack) so it becomes a full case
 
 ## Final approval
 - [ ] Approve the preview → move it to thiago-santana.vercel.app
 
 ## Already resolved
+- [x] Hospital São Lucas and JN Moura removed from the site (focus on Senior roles)
 - [x] BTG: not brought in-house; period out/2025 – dez/2026, with no mention of the dismissal
 - [x] No voice audio on the site
 - [x] Origin public (it's already in the CV)
