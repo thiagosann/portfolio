@@ -57,12 +57,15 @@ Account opening and onboarding team for Banco PAN and BTG Pactual
 - **PILA:** in-browser tool (no server) that turns 700 document photos (332 MB) into PDFs in ~3 minutes: HEIC/TIFF decoding in Web Workers and its own PDF/ZIP writers.
 
 ### Skills
-- **Backend:** C#, .NET 8, ASP.NET Core, EF Core, REST, GraphQL, microservices, Worker Services, Clean Code, SOLID
-- **Messaging & cloud:** RabbitMQ, AWS SQS/SNS, Outbox pattern, AWS, Docker, Kubernetes, Azure DevOps CI/CD
-- **Data:** SQL Server, PostgreSQL, MongoDB, MySQL, Redis
-- **Observability & quality:** Datadog (APM, traces, monitors), automated testing, xUnit, Bruno, Azure Test Plans
-- **Payments:** Pix, SPI, DICT, Pix Automático, idempotency, Central Bank regulatory requirements
-- **AI:** LLM agents, MCP, RAG, structured outputs, Claude Code, GitHub Copilot (agent mode)
+- **Backend & architecture:** C#, .NET Core, .NET 8, microservices, backend development, distributed systems, ASP.NET Core, REST APIs, software architecture, event-driven architecture, Clean Architecture, SOLID, multi-tenancy, scalability, API development, API gateway, ASP.NET MVC, .NET Framework, EF Core, GraphQL, Worker Services
+- **Messaging & cloud:** AWS, RabbitMQ, Amazon SQS, Amazon SNS, Outbox pattern, cloud computing, Docker, Kubernetes
+- **Databases:** SQL, PostgreSQL, Microsoft SQL Server, MongoDB, MySQL, Redis, Elasticsearch
+- **DevOps & reliability:** CI/CD, Azure DevOps, DevOps, Git, software observability, Datadog, root cause analysis (RCA), SRE
+- **Quality & security:** automated testing, test automation, unit and integration testing, xUnit, Postman, Bruno; application security, OWASP, vulnerability management, JWT
+- **Payments:** electronic payments, Pix, SPI, DICT, Pix Automático, idempotency
+- **AI:** AI-assisted development, AI agents, artificial intelligence, Claude Code, GitHub Copilot, Model Context Protocol (MCP), prompt engineering, automation, Obsidian
+- **Front-end & full stack:** full-stack development, TypeScript, JavaScript, Node.js, React.js, HTML5, CSS, web design
+- **Leadership & process:** technical leadership, SDLC, Agile, Scrum, Kanban
 
 ### Education & languages
 - Associate degree (Technologist) in Systems Analysis and Development — UNINTER (Feb 2024 – Dec 2026)
@@ -114,7 +117,15 @@ Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - **PILA:** 700 fotos de documentos em PDF em ~3 min, 100% no navegador: HEIC/TIFF decodificados em Web Workers e gerador próprio de PDF e ZIP.
 
 ### Competências
-C# · .NET 8 · ASP.NET Core · EF Core · REST · GraphQL · microsserviços · Worker Services · RabbitMQ · AWS SQS/SNS · Outbox · SQL Server · PostgreSQL · MongoDB · MySQL · Redis · AWS · Docker · Kubernetes · Azure DevOps CI/CD · Datadog · testes automatizados · Bruno · Pix/SPI/DICT · Clean Code · SOLID · IA aplicada (agentes, MCP, RAG, Claude Code, GitHub Copilot)
+- **Backend e arquitetura:** C#, .NET Core, .NET 8, microsserviços, desenvolvimento de back-end, sistemas distribuídos, ASP.NET Core, API REST, arquitetura de software, arquitetura orientada a eventos, Clean Architecture, princípios SOLID, multi-tenancy, escalabilidade, desenvolvimento de API, gateway de API, ASP.NET MVC, .NET Framework, EF Core, GraphQL, Worker Services
+- **Mensageria e cloud:** AWS, RabbitMQ, Amazon SQS, Amazon SNS, padrão Outbox, computação em nuvem, Docker, Kubernetes
+- **Bancos de dados:** SQL, PostgreSQL, Microsoft SQL Server, MongoDB, MySQL, Redis, Elasticsearch
+- **DevOps e confiabilidade:** CI/CD, Azure DevOps, DevOps, Git, observabilidade de software, Datadog, análise de causa raiz (RCA), SRE
+- **Qualidade e segurança:** testes automatizados, automação de testes, testes de unidade e de integração, xUnit, Postman, Bruno; segurança de aplicações, OWASP, gestão de vulnerabilidades, JWT
+- **Pagamentos:** pagamentos eletrônicos, Pix, SPI, DICT, Pix Automático, idempotência
+- **IA:** desenvolvimento assistido por IA, agentes de IA, inteligência artificial, Claude Code, GitHub Copilot, Model Context Protocol (MCP), engenharia de prompt, automação, Obsidian
+- **Front-end e full stack:** desenvolvimento full stack, TypeScript, JavaScript, Node.js, React.js, HTML5, CSS, web design
+- **Liderança e processo:** liderança técnica, SDLC, metodologias ágeis, Scrum, Kanban
 
 ### Formação e idiomas
 - Tecnólogo em Análise e Desenvolvimento de Sistemas — UNINTER (fev/2024 – dez/2026)

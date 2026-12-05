@@ -10,13 +10,15 @@ The Thiago is still sending information. When he's done, he confirms everything 
 - [ ] "Tese" = Forja? "Projeto Bravo" = VILAO?
 - [ ] The phrase "aguenta o tranco em produção às 3 da manhã sem acordar ninguém" (Gemini guessed it) is OK? It's in the opening.
 - [ ] PILA: allow embedding it in the portfolio? (only his own domain)
-- [ ] Elasticsearch and the GH-300 certification: where he used it / exact name
 - [ ] Hélio: more details (who it was for, what it does beyond the map, stack) so it becomes a full case
+
+- [ ] New project "Conselho — Two AI Agents Talking by Voice" (on the LinkedIn): what it is, stack, link/demo → becomes a card
 
 ## Final approval
 - [ ] Approve the preview → move it to thiago-santana.vercel.app
 
 ## Already resolved
+- [x] 72 LinkedIn competencies on the site (Planta + quick résumé) and in the CV; Elasticsearch at Fits 450; GitHub Copilot certification
 - [x] Rework 05/12 from the LinkedIn: 28M customers migrated, ~130k accounts opened (payroll), -90% incident investigation, 50+ releases, Tech Lead of 3 devs, .NET 8, no Kafka (RabbitMQ + SQS/SNS)
 - [x] FitBank title: Software Engineer + Tech Lead (as on the LinkedIn)
 - [x] UNINTER: Feb/2024 – Dec/2026

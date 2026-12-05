@@ -379,3 +379,11 @@ html[data-mode="relax"] { --accent: #ffb547; }
 .final { z-index: 3; background: linear-gradient(180deg, rgba(5,7,11,.35) 0%, rgba(5,7,11,.82) 18%, rgba(5,7,11,.94) 100%); }
 .final .wrap > * { position: relative; }
 .final .ch-title, .final .quote { text-shadow: 0 2px 24px rgba(0,0,0,.7); }
+
+.stack-count { color: var(--accent); margin-top: 40px; }
+.stack-strip { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 16px; }
+@media (max-width: 1100px) { .stack-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .stack-strip { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 440px) { .stack-strip { grid-template-columns: 1fr; } }
+.resume-skills { display: grid; gap: 8px; font-size: 13px; color: #b5bbc8; }
+.resume-skills b { color: var(--text); font-weight: 500; margin-right: 4px; }

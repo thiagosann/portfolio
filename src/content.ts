@@ -10,7 +10,7 @@ export const profile = {
   email: 'thiagosann10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/thiagosantana-dev',
   github: '',
-  cv: { pt: '/cv-thiago-santana-pt.pdf', en: '/cv-thiago-santana-en.pdf' },
+  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205', en: '/cv-thiago-santana-en.pdf?v=20261205' },
   location: { pt: 'Crateús-CE, Brasil · remoto (UTC-3)', en: 'Crateús, Brazil · remote (UTC-3)' },
 };
 
@@ -411,14 +411,16 @@ export const education: T[] = [
 ];
 
 export const stack: { group: T; items: string[] }[] = [
-  { group: { pt: 'Backend', en: 'Backend' }, items: ['C#', '.NET 8', 'ASP.NET Core', 'EF Core', 'REST', 'GraphQL', 'Microsserviços', 'Worker Services', 'Clean Code', 'SOLID'] },
-  { group: { pt: 'Bancos de dados', en: 'Databases' }, items: ['SQL Server', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'SQLite'] },
-  { group: { pt: 'Mensageria & Cloud', en: 'Messaging & Cloud' }, items: ['RabbitMQ', 'AWS SQS', 'AWS SNS', 'Outbox', 'AWS', 'Docker', 'Kubernetes', 'Azure DevOps CI/CD'] },
-  { group: { pt: 'Observabilidade', en: 'Observability' }, items: ['Datadog APM', 'Traces', 'Monitores', 'Causa raiz'] },
-  { group: { pt: 'Pagamentos', en: 'Payments' }, items: ['Pix', 'SPI', 'DICT', 'Pix Automático', 'Core banking', 'Idempotência'] },
-  { group: { pt: 'IA aplicada', en: 'Applied AI' }, items: ['Agentes LLM', 'MCP', 'RAG', 'Structured outputs', 'Claude Code', 'GitHub Copilot', 'Ollama'] },
-  { group: { pt: 'Qualidade & testes', en: 'Quality & testing' }, items: ['xUnit', 'Testes automatizados', 'Code review', 'Bruno', 'Azure Test Plans'] },
-  { group: { pt: 'Front-end', en: 'Front-end' }, items: ['TypeScript', 'React', 'Next.js', 'Vite', 'three.js', 'GSAP'] },
+  { group: { pt: 'Backend e arquitetura', en: 'Backend & architecture' }, items: ['C#', '.NET Core', '.NET 8', 'Microsserviços', 'Desenvolvimento de back-end', 'Sistemas distribuídos', 'ASP.NET Core', 'API REST', 'Arquitetura de software', 'Arquitetura orientada a eventos', 'Clean Architecture', 'Princípios SOLID', 'Multi-tenancy', 'Escalabilidade', 'Desenvolvimento de API', 'Gateway de API', 'ASP.NET MVC', '.NET Framework', 'EF Core', 'GraphQL', 'Worker Services'] },
+  { group: { pt: 'Mensageria e cloud', en: 'Messaging & cloud' }, items: ['Amazon Web Services', 'RabbitMQ', 'Amazon SQS', 'Amazon SNS', 'Padrão Outbox', 'Computação em nuvem', 'Docker', 'Kubernetes'] },
+  { group: { pt: 'Bancos de dados', en: 'Databases' }, items: ['SQL', 'PostgreSQL', 'Microsoft SQL Server', 'MongoDB', 'MySQL', 'Redis', 'Elasticsearch'] },
+  { group: { pt: 'DevOps e confiabilidade', en: 'DevOps & reliability' }, items: ['CI/CD', 'Azure DevOps', 'DevOps', 'Git', 'Observabilidade de software', 'Datadog', 'Análise de causa raiz (RCA)', 'SRE'] },
+  { group: { pt: 'Qualidade e testes', en: 'Quality & testing' }, items: ['Testes automatizados', 'Automação de testes', 'Teste de unidade', 'Teste de integração', 'xUnit', 'Postman', 'Bruno'] },
+  { group: { pt: 'Segurança', en: 'Security' }, items: ['Segurança de aplicações', 'OWASP', 'Gestão de vulnerabilidade', 'JSON Web Token (JWT)'] },
+  { group: { pt: 'Pagamentos', en: 'Payments' }, items: ['Pagamentos eletrônicos', 'Pix', 'SPI', 'DICT', 'Pix Automático', 'Idempotência'] },
+  { group: { pt: 'IA aplicada', en: 'Applied AI' }, items: ['Desenvolvimento assistido por IA', 'Agentes de IA', 'Inteligência artificial', 'Claude Code', 'GitHub Copilot', 'Model Context Protocol (MCP)', 'Engenharia de prompt', 'Automação', 'Obsidian'] },
+  { group: { pt: 'Front-end e full stack', en: 'Front-end & full stack' }, items: ['Desenvolvimento full stack', 'TypeScript', 'JavaScript', 'Node.js', 'React.js', 'HTML5', 'CSS', 'Web design'] },
+  { group: { pt: 'Liderança e processo', en: 'Leadership & process' }, items: ['Liderança técnica', 'SDLC', 'Metodologias Agile', 'Scrum', 'Kanban', 'Desenvolvimento de software', 'Inglês'] },
 ];
 
 export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [

@@ -204,6 +204,7 @@ function render() {
             <span class="mono fund-tech">${f.tech}</span>
           </article>`).join('')}
       </div>
+      <p class="mono stack-count reveal">${stack.reduce((n, g) => n + g.items.length, 0)} ${lang === 'pt' ? 'competências' : 'skills'}</p>
       <div class="stack-strip reveal">${stack.map((g) => `<div><span class="mono">${t(g.group)}</span><p>${g.items.map((i) => `<i>${i}</i>`).join('')}</p></div>`).join('')}</div>
     </div>
   </section>
@@ -278,6 +279,8 @@ function resumeHTML() {
       <ol class="resume-tl">${career.map((c) => `<li><span class="mono">${t(c.period)}</span><div><b>${c.org}</b> · ${t(c.role)}${c.bullets.length ? `<ul>${c.bullets.map((b) => `<li>${t(b)}</li>`).join('')}</ul>` : ''}</div></li>`).join('')}</ol>
       <h3 class="mono">${t(ui.workTitle)}</h3>
       <div class="resume-cases">${cases.map((c) => `<button data-case="${c.id}" style="--accent:${c.accent}"><b>${t(c.title)}</b><span>${c.metric.value} · ${t(c.metric.label)}</span></button>`).join('')}</div>
+      <h3 class="mono">${t(ui.stackTitle)}</h3>
+      <div class="resume-skills">${stack.map((g) => `<p><b>${t(g.group)}</b> ${g.items.join(' · ')}</p>`).join('')}</div>
       <h3 class="mono">${t(ui.educationTitle)}</h3>
       <ul class="resume-edu">${education.map((e) => `<li>${t(e)}</li>`).join('')}</ul>
       <div class="contact-links"><a class="btn btn-primary" href="mailto:${profile.email}">${profile.email}</a><a class="btn" href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn ${arrow}</a><a class="btn" href="${profile.cv[lang]}" download>${t(ui.cv)} ↓</a></div>
