@@ -51,9 +51,10 @@ Account opening and onboarding team for Banco PAN and BTG Pactual
 - **Portfolio with a live engine room (thiago-santana.vercel.app):** a mini Pix system running in the browser: real SQLite (WebAssembly), a MongoDB-query document store, a RabbitMQ-model broker with retry and DLQ, cache-aside, idempotency keys, HMAC-signed messages, rate limiting and a SQL-injection demo.
 - **Dealer CRM (in production at 2 dealerships):** inventory, customers with CPF/CNPJ validation and encrypted documents, installment sales with PDF contracts and promissory notes, role-based access, audit trail and verified encrypted backups. .NET API as a Windows service, SQLite, Preact/TypeScript; 130+ automated tests; ~18 ms average API latency; installer with upgrade and rollback.
 - **Multi-agent operations:** a team of specialized Claude agents (sales, marketing, finance, dev, QA, meta-agent) with written rules, file-based hand-offs, scoped tools and human approval before anything ships.
-- **Hélio (geospatial CRM):** a customer map with search and installed-capacity metrics, reusable for any address-based portfolio.
-- **Digital anamnesis system:** a 7-step form with validation, postal-code autofill, live preview and print-ready PDF.
-- **Forja:** a template-based petition generator (Next.js + FastAPI). **PILA:** an offline tool that turns 700 document photos into PDFs in ~3 minutes with no data leaving the machine.
+- **Hélio (geospatial CRM):** 3D city map built from OpenStreetMap/Overture data by a Python pipeline into a custom delta-encoded binary format, rendered in three.js (InstancedMesh, raycasting); Supabase mode with login, roles, multi-company theming and CPF lookup via an audited server-side HMAC function.
+- **Digital anamnesis system:** vanilla JavaScript, 7-step form with per-step validation and masks, ViaCEP autofill, on-screen signatures, auto-paginated A4 preview and PDF via jsPDF/html2canvas.
+- **Forja:** legal petition generator: Next.js 16, React 19, React Hook Form and Zod with dynamic forms and a server-side BFF (HMAC-signed session); Python 3.12 FastAPI/Pydantic API in clean-architecture layers generating .docx with docxtpl; no database; pytest, mypy, Vitest and Playwright.
+- **PILA:** in-browser tool (no server) that turns 700 document photos (332 MB) into PDFs in ~3 minutes: HEIC/TIFF decoding in Web Workers and its own PDF/ZIP writers.
 
 ### Skills
 - **Backend:** C#, .NET 8, ASP.NET Core, EF Core, REST, GraphQL, microservices, Worker Services, Clean Code, SOLID
@@ -107,9 +108,10 @@ Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - **Portfólio com sala de máquinas ao vivo (thiago-santana.vercel.app):** mini-sistema de Pix no navegador com SQLite real, banco de documentos com consultas MongoDB, broker no modelo do RabbitMQ com retry e DLQ, cache-aside, idempotência, HMAC, rate limit e demonstração de SQL injection.
 - **CRM para revendas de motos (em produção em 2 revendas):** estoque, clientes com validação de CPF/CNPJ e documentos cifrados, vendas parceladas com contrato e promissórias em PDF, perfis de acesso, auditoria e backup cifrado verificado; API .NET como serviço Windows, SQLite e Preact/TypeScript; 130+ testes; média de 18 ms por requisição.
 - **Operação multiagente:** time de agentes Claude especializados (vendas, marketing, financeiro, dev, QA e meta-agente), com regras escritas, passagem de bastão por arquivo e aprovação humana.
-- **Hélio (CRM geoespacial):** mapa de clientes com busca e indicadores de capacidade instalada, reaproveitável para qualquer carteira com endereço.
-- **Anamnese digital:** formulário em 7 etapas com validação, CEP automático, pré-visualização e PDF pronto para imprimir.
-- **Forja:** gerador de petições por modelo (Next.js + FastAPI). **PILA:** 700 fotos de documentos em PDF em ~3 min, sem dado sair do computador.
+- **Hélio (CRM geoespacial):** mapa 3D da cidade gerado de dados do OpenStreetMap/Overture por um pipeline em Python num formato binário próprio, renderizado em three.js; modo Supabase com login, perfis, multiempresa e busca por CPF via função no servidor com HMAC e auditoria.
+- **Anamnese digital:** JavaScript puro, 7 etapas com validação e máscaras, ViaCEP, assinatura na tela, pré-visualização paginada em A4 e PDF com jsPDF/html2canvas.
+- **Forja:** gerador de petições: Next.js 16, React 19, React Hook Form e Zod com formulários dinâmicos e BFF no servidor (sessão assinada por HMAC); API Python 3.12 com FastAPI/Pydantic em camadas gerando .docx com docxtpl; sem banco; pytest, mypy, Vitest e Playwright.
+- **PILA:** 700 fotos de documentos em PDF em ~3 min, 100% no navegador: HEIC/TIFF decodificados em Web Workers e gerador próprio de PDF e ZIP.
 
 ### Competências
 C# · .NET 8 · ASP.NET Core · EF Core · REST · GraphQL · microsserviços · Worker Services · RabbitMQ · AWS SQS/SNS · Outbox · SQL Server · PostgreSQL · MongoDB · MySQL · Redis · AWS · Docker · Kubernetes · Azure DevOps CI/CD · Datadog · testes automatizados · Bruno · Pix/SPI/DICT · Clean Code · SOLID · IA aplicada (agentes, MCP, RAG, Claude Code, GitHub Copilot)

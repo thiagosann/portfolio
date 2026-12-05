@@ -43,9 +43,10 @@ b { font-weight: 650; }
 <li><b>Portfolio with a live engine room (thiago-santana.vercel.app):</b> a mini Pix system running in the browser: real SQLite (WebAssembly), a MongoDB-query document store, a RabbitMQ-model broker with retry and DLQ, cache-aside, idempotency keys, HMAC-signed messages, rate limiting and a SQL-injection demo.</li>
 <li><b>Dealer CRM (in production at 2 dealerships):</b> inventory, customers with CPF/CNPJ validation and encrypted documents, installment sales with PDF contracts and promissory notes, role-based access, audit trail and verified encrypted backups. .NET API as a Windows service, SQLite, Preact/TypeScript; 130+ automated tests; ~18 ms average API latency; installer with upgrade and rollback.</li>
 <li><b>Multi-agent operations:</b> a team of specialized Claude agents (sales, marketing, finance, dev, QA, meta-agent) with written rules, file-based hand-offs, scoped tools and human approval before anything ships.</li>
-<li><b>Hélio (geospatial CRM):</b> a customer map with search and installed-capacity metrics, reusable for any address-based portfolio.</li>
-<li><b>Digital anamnesis system:</b> a 7-step form with validation, postal-code autofill, live preview and print-ready PDF.</li>
-<li><b>Forja:</b> a template-based petition generator (Next.js + FastAPI). <b>PILA:</b> an offline tool that turns 700 document photos into PDFs in ~3 minutes with no data leaving the machine.</li>
+<li><b>Hélio (geospatial CRM):</b> 3D city map built from OpenStreetMap/Overture data by a Python pipeline into a custom delta-encoded binary format, rendered in three.js (InstancedMesh, raycasting); Supabase mode with login, roles, multi-company theming and CPF lookup via an audited server-side HMAC function.</li>
+<li><b>Digital anamnesis system:</b> vanilla JavaScript, 7-step form with per-step validation and masks, ViaCEP autofill, on-screen signatures, auto-paginated A4 preview and PDF via jsPDF/html2canvas.</li>
+<li><b>Forja:</b> legal petition generator: Next.js 16, React 19, React Hook Form and Zod with dynamic forms and a server-side BFF (HMAC-signed session); Python 3.12 FastAPI/Pydantic API in clean-architecture layers generating .docx with docxtpl; no database; pytest, mypy, Vitest and Playwright.</li>
+<li><b>PILA:</b> in-browser tool (no server) that turns 700 document photos (332 MB) into PDFs in ~3 minutes: HEIC/TIFF decoding in Web Workers and its own PDF/ZIP writers.</li>
 </ul>
 <h2>Skills</h2>
 <ul>

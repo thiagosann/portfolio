@@ -43,9 +43,10 @@ b { font-weight: 650; }
 <li><b>Portfólio com sala de máquinas ao vivo (thiago-santana.vercel.app):</b> mini-sistema de Pix no navegador com SQLite real, banco de documentos com consultas MongoDB, broker no modelo do RabbitMQ com retry e DLQ, cache-aside, idempotência, HMAC, rate limit e demonstração de SQL injection.</li>
 <li><b>CRM para revendas de motos (em produção em 2 revendas):</b> estoque, clientes com validação de CPF/CNPJ e documentos cifrados, vendas parceladas com contrato e promissórias em PDF, perfis de acesso, auditoria e backup cifrado verificado; API .NET como serviço Windows, SQLite e Preact/TypeScript; 130+ testes; média de 18 ms por requisição.</li>
 <li><b>Operação multiagente:</b> time de agentes Claude especializados (vendas, marketing, financeiro, dev, QA e meta-agente), com regras escritas, passagem de bastão por arquivo e aprovação humana.</li>
-<li><b>Hélio (CRM geoespacial):</b> mapa de clientes com busca e indicadores de capacidade instalada, reaproveitável para qualquer carteira com endereço.</li>
-<li><b>Anamnese digital:</b> formulário em 7 etapas com validação, CEP automático, pré-visualização e PDF pronto para imprimir.</li>
-<li><b>Forja:</b> gerador de petições por modelo (Next.js + FastAPI). <b>PILA:</b> 700 fotos de documentos em PDF em ~3 min, sem dado sair do computador.</li>
+<li><b>Hélio (CRM geoespacial):</b> mapa 3D da cidade gerado de dados do OpenStreetMap/Overture por um pipeline em Python num formato binário próprio, renderizado em three.js; modo Supabase com login, perfis, multiempresa e busca por CPF via função no servidor com HMAC e auditoria.</li>
+<li><b>Anamnese digital:</b> JavaScript puro, 7 etapas com validação e máscaras, ViaCEP, assinatura na tela, pré-visualização paginada em A4 e PDF com jsPDF/html2canvas.</li>
+<li><b>Forja:</b> gerador de petições: Next.js 16, React 19, React Hook Form e Zod com formulários dinâmicos e BFF no servidor (sessão assinada por HMAC); API Python 3.12 com FastAPI/Pydantic em camadas gerando .docx com docxtpl; sem banco; pytest, mypy, Vitest e Playwright.</li>
+<li><b>PILA:</b> 700 fotos de documentos em PDF em ~3 min, 100% no navegador: HEIC/TIFF decodificados em Web Workers e gerador próprio de PDF e ZIP.</li>
 </ul>
 <h2>Competências</h2>
 <p class="">C# · .NET 8 · ASP.NET Core · EF Core · REST · GraphQL · microsserviços · Worker Services · RabbitMQ · AWS SQS/SNS · Outbox · SQL Server · PostgreSQL · MongoDB · MySQL · Redis · AWS · Docker · Kubernetes · Azure DevOps CI/CD · Datadog · testes automatizados · Bruno · Pix/SPI/DICT · Clean Code · SOLID · IA aplicada (agentes, MCP, RAG, Claude Code, GitHub Copilot)</p>
