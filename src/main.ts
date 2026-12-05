@@ -452,6 +452,11 @@ function bind() {
 
   animate();
   measure(); onScroll();
+  // a página muda de altura (demos abrindo, galeria, fontes): recalcula os pontos da câmera
+  const mainEl = document.querySelector('main')!;
+  let mTimer = 0;
+  new ResizeObserver(() => { clearTimeout(mTimer); mTimer = window.setTimeout(() => { measure(); onScroll(); }, 120); }).observe(mainEl);
+  ScrollTrigger.addEventListener('refresh', () => { measure(); onScroll(); });
   if (location.hash.startsWith('#case/')) openCase(location.hash.slice(6), false);
 }
 
