@@ -3,8 +3,8 @@ type T = { pt: string; en: string };
 
 // Fotos: coloque os arquivos em public/photos/ e preencha os caminhos.
 export const photos: Record<'portrait' | 'work' | 'client', string> = {
-  portrait: '', // ex.: '/photos/retrato.jpg'
-  work: '',
+  portrait: '/photos/retrato.webp',
+  work: '/photos/trabalhando.webp',
   client: '',
 };
 
