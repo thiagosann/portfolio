@@ -22,7 +22,25 @@ const QA: { q: { pt: string; en: string }; max: { pt: string; en: string }; pc: 
   },
 ];
 
+// Max fala com voz feminina e o PC com voz masculina, como no Conselho real (Kokoro pf_dora / pm_alex).
+// A ordem das vozes muda de computador para computador, então a escolha é pelo nome.
+const FEM = /francisca|thalita|maria|luciana|leticia|let[ií]cia|vit[oó]ria|camila|helo[ií]sa|raquel|brenda|elza|giovanna|leila|manuela|yara|fernanda|joana|catarina|zira|jenny|aria|samantha|susan|hazel|karen|moira|tessa|victoria|ava|allison|emma|michelle|female|feminin|mulher/i;
+const MAS = /antonio|ant[oô]nio|daniel|felipe|donato|f[aá]bio|humberto|j[uú]lio|nicolau|val[eé]rio|duarte|cristiano|david|guy|mark|alex\b|george|james|ryan|fred|tom|aaron|eric|male|masculin|homem/i;
+
 export function mount(el: HTMLElement, lang: Lang) {
+  const pickVoice = (g: 'f' | 'm'): { voice: SpeechSynthesisVoice | null; exact: boolean } => {
+    const all = speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith(lang === 'pt' ? 'pt' : 'en'));
+    const br = all.filter((v) => /br|us/i.test(v.lang));
+    const pool = br.length ? br : all;
+    const isF = (v: SpeechSynthesisVoice) => FEM.test(v.name) && !MAS.test(v.name);
+    const isM = (v: SpeechSynthesisVoice) => MAS.test(v.name) && !FEM.test(v.name);
+    // vozes do Google sem gênero no nome costumam ser femininas
+    const found = pool.find(g === 'f' ? isF : isM) ?? all.find(g === 'f' ? isF : isM)
+      ?? (g === 'f' ? pool.find((v) => /google/i.test(v.name)) : undefined);
+    if (found) return { voice: found, exact: true };
+    return { voice: pool[0] ?? all[0] ?? null, exact: false };
+  };
+  if ('speechSynthesis' in window) speechSynthesis.getVoices();
   const tx = (pt: string, en: string) => (lang === 'pt' ? pt : en);
   const t = (x: { pt: string; en: string }) => x[lang];
   const canSpeak = 'speechSynthesis' in window;
@@ -62,9 +80,9 @@ export function mount(el: HTMLElement, lang: Lang) {
       if (!canSpeak || !$('[data-voice]').matches(':checked')) { setTimeout(end, Math.min(4000, 900 + text.length * 35)); return; }
       const u = new SpeechSynthesisUtterance(text);
       u.lang = lang === 'pt' ? 'pt-BR' : 'en-US';
-      const voices = speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith(lang === 'pt' ? 'pt' : 'en'));
-      if (voices.length) u.voice = voices[who === 'max' ? 0 : Math.min(1, voices.length - 1)];
-      u.pitch = who === 'max' ? 1.15 : 0.85;
+      const v = pickVoice(who === 'max' ? 'f' : 'm');
+      if (v.voice) u.voice = v.voice;
+      u.pitch = v.exact ? 1 : who === 'max' ? 1.3 : 0.7;
       u.onend = end; u.onerror = end;
       speechSynthesis.speak(u);
     });
