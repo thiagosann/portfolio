@@ -84,7 +84,7 @@ export const story = {
     projects: { pt: 'Projetos · teste aqui mesmo', en: 'Projects · try them right here' },
     projectsLead: { pt: 'Cada projeto tem demo dentro do card. Os que estão no ar abrem ao vivo; os privados ganharam uma réplica com dados fictícios.', en: 'Every project has a demo inside its card. Live ones open for real; local or private ones get a replica with fictitious data.' },
     sites: { pt: 'Sites no ar', en: 'Live websites' },
-    sitesLead: { pt: 'Clique para abrir ao vivo aqui dentro.', en: 'Click to open them live, right here.' },
+    sitesLead: { pt: 'O foco é back-end, mas o front também está em dia. Confira alguns projetos que eu já coloquei no ar: movimento, responsividade, SEO e deploy na Vercel. Clique para abrir ao vivo aqui dentro.', en: 'Backend is the focus, but the front end is up to date too. Check out some projects I’ve already shipped: motion, responsive layouts, SEO and Vercel deploys. Click to open them live, right here.' },
   },
 
   engine: {
@@ -151,15 +151,13 @@ export const agents = {
   kicker: { pt: '04 · Agentes', en: '04 · Agents' },
   title: { pt: 'Eu não uso IA. Eu monto o time.', en: 'I don’t just use AI. I build the team.' },
   lead: {
-    pt: 'Pego um problema, desenho o agente e coloco ele para trabalhar: com papel claro, ferramentas na medida, regras escritas e aprovação humana antes de qualquer coisa sair. Do modelo 3D ao vídeo, do Instagram ao site, até o agente que cria outros agentes.',
-    en: 'I take a problem, design the agent and put it to work: a clear role, the right tools, written rules and human approval before anything ships. From 3D models to video, from Instagram to websites, all the way to the agent that builds other agents.',
+    pt: 'Pego um problema, desenho o agente e coloco ele para trabalhar: com papel claro, ferramentas na medida, regras escritas e aprovação humana antes de qualquer coisa sair. Do teste ao incidente, do modelo 3D ao vídeo, até o agente que cria outros agentes.',
+    en: 'I take a problem, design the agent and put it to work: a clear role, the right tools, written rules and human approval before anything ships. From tests to incidents, from 3D models to video, all the way to the agent that builds other agents.',
   },
   roster: [
-    { icon: '◆', name: { pt: 'Modelagem 3D', en: '3D modeling' }, does: { pt: 'Gera e ajusta modelos e cenas 3D a partir de uma descrição, pronto para web ou impressão.', en: 'Generates and refines 3D models and scenes from a description, ready for web or print.' }, tools: 'three.js · glTF · scripts' },
+    { icon: '◆', name: { pt: 'Modelagem 3D para front-end', en: '3D modeling for front-end' }, does: { pt: 'Gera e ajusta cenas e modelos 3D a partir de uma descrição, prontos para rodar no navegador.', en: 'Generates and refines 3D scenes and models from a description, ready to run in the browser.' }, tools: 'three.js · glTF · scripts' },
     { icon: '▶', name: { pt: 'Vídeo', en: 'Video' }, does: { pt: 'Transcreve, escolhe os melhores momentos e corta em vertical. É o coração do ClipForge.', en: 'Transcribes, picks the best moments and cuts vertical clips. The heart of ClipForge.' }, tools: 'Whisper · Claude · FFmpeg' },
-    { icon: '◎', name: { pt: 'Instagram', en: 'Instagram' }, does: { pt: 'Lê as métricas reais, monta o calendário da semana e escreve as legendas para eu aprovar.', en: 'Reads real metrics, plans the week’s calendar and drafts captions for my approval.' }, tools: 'MCP · Windsor.ai' },
     { icon: '▦', name: { pt: 'Sites', en: 'Websites' }, does: { pt: 'Do briefing ao deploy: estrutura, texto, movimento e SEO, em cima de um motor de sites reaproveitável.', en: 'From brief to deploy: structure, copy, motion and SEO, on top of a reusable site engine.' }, tools: 'Vite · GSAP · Vercel' },
-    { icon: '✦', name: { pt: 'Vendas e propostas', en: 'Sales & proposals' }, does: { pt: 'Prioriza leads, monta proposta e orçamento e agenda os follow-ups.', en: 'Prioritizes leads, drafts proposals and quotes, schedules follow-ups.' }, tools: 'pipeline · /proposta · /leads' },
     { icon: '✓', name: { pt: 'QA', en: 'QA' }, does: { pt: 'Lê o test plan no Azure DevOps, busca a massa no banco, monta os cenários no Bruno e pré-valida cada request. Usado no dia a dia no BTG.', en: 'Reads the test plan in Azure DevOps, fetches fixtures from the database, builds the scenarios in Bruno and pre-validates every request. Used daily at BTG.' }, tools: 'MCP Azure DevOps · DBCode · Bruno' },
     { icon: '{ }', name: { pt: 'Dev', en: 'Dev' }, does: { pt: 'Time de backend, front, dados/segurança e QA que construiu o CRM de motos comigo revisando.', en: 'A backend, front-end, data/security and QA crew that built the dealer CRM, with me reviewing.' }, tools: 'Claude Code · subagentes' },
     { icon: '∞', name: { pt: 'O agente que cria agentes', en: 'The agent that builds agents' }, does: { pt: 'Recebe um problema e devolve a especificação de um agente novo: papel, ferramentas, regras, passagem de bastão e ponto de aprovação.', en: 'Takes a problem and returns the spec for a new agent: role, tools, rules, hand-offs and approval point.' }, tools: 'meta-prompting · templates' },

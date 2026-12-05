@@ -303,7 +303,7 @@ html[data-mode="relax"] { --accent: #ffb547; }
 
 /* Agentes */
 .agents { background: radial-gradient(80% 60% at 80% 0%, rgba(123,92,255,.16), transparent 60%), rgba(6,7,10,.92); }
-.ag-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.ag-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 1000px) { .ag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .ag-grid { grid-template-columns: 1fr; } }
 .ag { display: flex; flex-direction: column; gap: 8px; padding: 22px; border-radius: var(--r); border: 1px solid var(--line); background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 0%), rgba(192,139,255,.12), transparent 60%), var(--bg-2); transition: transform .3s; }
