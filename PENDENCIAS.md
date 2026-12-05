@@ -22,6 +22,6 @@ The Thiago is still sending information. When he's done, he confirms everything 
 - [x] UNINTER: Feb/2024 – Dec/2026
 - [x] Bravo Home out of the site and the CV (became "independent projects"); NFC and store automation out; no client photo
 - [x] Hospital São Lucas and JN Moura removed from the site (focus on Senior roles)
-- [x] BTG: not brought in-house; period out/2025 – dez/2026, with no mention of the dismissal
+- [x] LinkedIn is the source of truth: act digital "out/2025 – atual", "Fits 450 (FitBank)", English "Full Professional" + EF SET 53/100
 - [x] No voice audio on the site
 - [x] Origin public (it's already in the CV)

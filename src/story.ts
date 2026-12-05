@@ -47,7 +47,7 @@ export const story = {
 
   scale: {
     n: '02',
-    kicker: { pt: 'A escala · FitBank · 2023 — 2025', en: 'Scale · FitBank · 2023 — 2025' },
+    kicker: { pt: 'A escala · Fits 450 (FitBank) · 2023 — 2025', en: 'Scale · Fits 450 (FitBank) · 2023 — 2025' },
     title: { pt: '2 milhões de Pix por hora.', en: '2 million Pix payments an hour.' },
     body: {
       pt: 'Pix de ponta a ponta: In/Out, chaves DICT, Agendado, Recorrente, Automático, devoluções e QR, integrado em tempo real ao SPI do Banco Central. Mais de 50 releases em produção, quase semanais. O Pix Automático virou produto vendido pela empresa. E, de jul/2024 a abr/2025, Tech Lead de 3 desenvolvedores, com as adequações regulatórias do Banco Central entregues no prazo.',
@@ -59,7 +59,7 @@ export const story = {
 
   bridge: {
     n: '03',
-    kicker: { pt: 'A travessia · BTG Pactual · 2025 — 2026', en: 'The crossing · BTG Pactual · 2025 — 2026' },
+    kicker: { pt: 'A travessia · BTG Pactual · out/2025 — atual', en: 'The crossing · BTG Pactual · Oct 2025 — Present' },
     title: { pt: '28 milhões de clientes. Zero perdidos.', en: '28 million customers. Zero lost.' },
     body: {
       pt: 'No time de abertura de contas e onboarding: microsserviços C#/.NET multi-tenant entre PAN e BTG, RabbitMQ, AWS SQS/SNS e Outbox. Sem perda de dados e 1 a 2 semanas antes do prazo. Na folha de pagamento, cerca de 130 mil contas abertas.',

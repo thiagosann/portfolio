@@ -10,7 +10,7 @@ Base: o perfil do LinkedIn de 05/12/2026 (fonte da verdade para números e cargo
 - UNINTER: fev/2024 – dez/2026.
 
 ## Dúvidas que só você responde
-1. Inglês: o LinkedIn diz "Full Professional"; o certificado é EF SET 53/100 (B2). Mantive B2 com o certificado.
+1. LinkedIn é a fonte da verdade: empresa "Fits 450 (FitBank)", act digital "out/2025 – atual", inglês "Full Professional" + certificado EF SET 53/100.
 2. Telefone: fora do PDF público do site. Nos currículos enviados direto para vaga, pode manter.
 
 ---
@@ -26,7 +26,7 @@ Senior Software Engineer specialized in backend and microservices, with about th
 
 ### Experience
 
-**Senior Software Engineer — act digital (BTG Pactual / Banco PAN)** · Oct 2025 – Dec 2026 · Remote
+**Senior Software Engineer — act digital (BTG Pactual / Banco PAN)** · Oct 2025 – Present · Remote
 Account opening and onboarding team for Banco PAN and BTG Pactual
 - Took part in the migration of about 28 million Banco PAN customers to BTG Pactual, with zero data loss, delivered 1 to 2 weeks ahead of schedule.
 - Built and supported C#/.NET microservices on a multi-tenant architecture shared by PAN and BTG: REST APIs, document processing services and legacy integrations.
@@ -37,7 +37,7 @@ Account opening and onboarding team for Banco PAN and BTG Pactual
 - Cut service calls by up to 50% by replacing a five-component flow with a single Worker Service and unifying endpoints.
 - Architecture decisions, production releases, incident investigation; mentored four new developers.
 
-**Software Engineer — FitBank** · Sep 2023 – Sep 2025 · Remote
+**Software Engineer — Fits 450 (FitBank)** · Sep 2023 – Sep 2025 · Remote
 **Tech Lead (Jul 2024 – Apr 2025):** led a team of three developers while still coding.
 - Built and supported Pix end to end: Pix in/out, DICT key management and portability, scheduled, recurring and automatic Pix, refunds, static and dynamic QR codes.
 - C#/.NET microservices with RabbitMQ between services and for real-time integration with the Central Bank's SPI; MongoDB, MySQL, Redis, Docker and Kubernetes.
@@ -66,7 +66,8 @@ Account opening and onboarding team for Banco PAN and BTG Pactual
 ### Education & languages
 - Associate degree (Technologist) in Systems Analysis and Development — UNINTER (Feb 2024 – Dec 2026)
 - GitHub Copilot certification (Microsoft) · Advanced Secure Software Development
-- Portuguese (native) · English (B2, EF SET 53/100)
+- Portuguese (native) · English (full professional)
+- EF SET English Certificate 53/100 (B2 Upper Intermediate, reading and listening)
 
 ---
 
@@ -81,7 +82,7 @@ Engenheiro de Software Sênior, especialista em backend e microsserviços, com c
 
 ### Experiência
 
-**Engenheiro de Software Sênior — act digital (BTG Pactual / Banco PAN)** · out/2025 – dez/2026 · remoto
+**Engenheiro de Software Sênior — act digital (BTG Pactual / Banco PAN)** · out/2025 – atual · remoto
 Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - Migração de cerca de 28 milhões de clientes do Banco PAN para o BTG Pactual, sem perda de dados e com entrega de 1 a 2 semanas antes do prazo.
 - Microsserviços C#/.NET em arquitetura multi-tenant compartilhada entre PAN e BTG: APIs REST, processamento de documentos e integrações com sistemas legados.
@@ -92,7 +93,7 @@ Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - Até 50% menos chamadas aos serviços, trocando um fluxo de cinco componentes por um único Worker Service e unificando endpoints.
 - Decisões arquiteturais, releases em produção, investigação de incidentes e mentoria de quatro novos desenvolvedores.
 
-**Engenheiro de Software — FitBank** · set/2023 – set/2025 · remoto
+**Engenheiro de Software — Fits 450 (FitBank)** · set/2023 – set/2025 · remoto
 **Tech Lead (jul/2024 – abr/2025):** liderança técnica de três desenvolvedores, sem sair do código.
 - Pix de ponta a ponta: Pix In/Out, gerenciamento e portabilidade de chaves DICT, Agendado, Recorrente, Automático, devoluções e QR Codes estáticos e dinâmicos.
 - Microsserviços C#/.NET com RabbitMQ entre serviços e na integração em tempo real com o SPI do Banco Central; MongoDB, MySQL, Redis, Docker e Kubernetes.
@@ -116,4 +117,5 @@ C# · .NET 8 · ASP.NET Core · EF Core · REST · GraphQL · microsserviços ·
 ### Formação e idiomas
 - Tecnólogo em Análise e Desenvolvimento de Sistemas — UNINTER (fev/2024 – dez/2026)
 - Certificação GitHub Copilot (Microsoft) · Desenvolvimento Seguro de Software Avançado
-- Português (nativo) · Inglês (B2, EF SET 53/100)
+- Português (nativo) · Inglês (profissional pleno)
+- EF SET English Certificate 53/100 (B2 Upper Intermediate, leitura e escuta)

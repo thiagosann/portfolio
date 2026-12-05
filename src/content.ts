@@ -68,7 +68,7 @@ export const ribbons: { a: T; b: T } = {
 
 export const stats: { value: string; label: T }[] = [
   { value: '28 mi', label: { pt: 'clientes migrados do PAN para o BTG, zero perda', en: 'customers migrated from PAN to BTG, zero loss' } },
-  { value: '2M', label: { pt: 'Pix por hora no pico (FitBank)', en: 'Pix payments per hour at peak (FitBank)' } },
+  { value: '2M', label: { pt: 'Pix por hora no pico (Fits 450 / FitBank)', en: 'Pix payments per hour at peak (Fits 450 / FitBank)' } },
   { value: '50+', label: { pt: 'releases do Pix em produção', en: 'Pix production releases' } },
   { value: '-90%', label: { pt: 'no tempo de investigação de incidentes, com agentes de IA', en: 'incident investigation time, with AI agents' } },
 ];
@@ -97,7 +97,7 @@ export const cases: Case[] = [
     id: 'pix',
     tag: { pt: 'Fintech · Core Banking', en: 'Fintech · Core Banking' },
     title: { pt: 'Pix ponta a ponta', en: 'Pix, end to end' },
-    org: { pt: 'FitBank · Engenheiro de Software e Tech Lead', en: 'FitBank · Software Engineer & Tech Lead' },
+    org: { pt: 'Fits 450 (FitBank) · Engenheiro de Software e Tech Lead', en: 'Fits 450 (FitBank) · Software Engineer & Tech Lead' },
     year: '2023 — 2025',
     summary: {
       pt: 'Dono técnico do ciclo completo do Pix: chaves, Pix In/Out, agendado, recorrente, automático e QR codes, integrado ao Banco Central.',
@@ -145,7 +145,7 @@ export const cases: Case[] = [
     tag: { pt: 'Banco · Migração · Onboarding', en: 'Banking · Migration · Onboarding' },
     title: { pt: 'Migração Banco PAN → BTG', en: 'Banco PAN → BTG migration' },
     org: { pt: 'BTG Pactual e Banco PAN (via act digital) · Engenheiro de Software Sênior', en: 'BTG Pactual & Banco PAN (via act digital) · Senior Software Engineer' },
-    year: '2025 — 2026',
+    year: '2025 → hoje',
     word: { pt: 'PAN→BTG', en: 'PAN→BTG' },
     summary: {
       pt: 'Time de abertura de contas e onboarding na migração de 28 milhões de clientes do Banco PAN para o BTG Pactual: zero perda de dados e entrega de 1 a 2 semanas antes do prazo.',
@@ -382,7 +382,7 @@ export const lab: { name: string; tag: T; desc: T; stack: string; href?: string;
 
 export const career: { org: string; role: T; period: T; bullets: T[] }[] = [
   {
-    org: 'act digital · BTG Pactual / Banco PAN', role: { pt: 'Engenheiro de Software Sênior', en: 'Senior Software Engineer' }, period: { pt: 'out/2025 — dez/2026', en: 'Oct 2025 — Dec 2026' },
+    org: 'act digital · BTG Pactual / Banco PAN', role: { pt: 'Engenheiro de Software Sênior', en: 'Senior Software Engineer' }, period: { pt: 'out/2025 — atual', en: 'Oct 2025 — Present' },
     bullets: [
       { pt: 'Migração de cerca de 28 milhões de clientes do Banco PAN para o BTG Pactual, sem perda de dados e 1 a 2 semanas antes do prazo.', en: 'Migration of about 28 million Banco PAN customers to BTG Pactual, with no data loss and 1 to 2 weeks ahead of schedule.' },
       { pt: 'Microsserviços C#/.NET multi-tenant (PAN e BTG), RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox.', en: 'Multi-tenant C#/.NET microservices (PAN and BTG), RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern.' },
@@ -393,7 +393,7 @@ export const career: { org: string; role: T; period: T; bullets: T[] }[] = [
     ],
   },
   {
-    org: 'FitBank', role: { pt: 'Engenheiro de Software · Tech Lead (jul/2024 – abr/2025)', en: 'Software Engineer · Tech Lead (Jul 2024 – Apr 2025)' }, period: { pt: 'set/2023 — set/2025', en: 'Sep 2023 — Sep 2025' },
+    org: 'Fits 450 (FitBank)', role: { pt: 'Engenheiro de Software · Tech Lead (jul/2024 – abr/2025)', en: 'Software Engineer · Tech Lead (Jul 2024 – Apr 2025)' }, period: { pt: 'set/2023 — set/2025', en: 'Sep 2023 — Sep 2025' },
     bullets: [
       { pt: 'Pix de ponta a ponta: In/Out, DICT, Agendado, Recorrente, Automático, devoluções e QR, integrado ao SPI do Banco Central.', en: 'Pix end to end: in/out, DICT, scheduled, recurring, automatic, refunds and QR, integrated with the Central Bank’s SPI.' },
       { pt: 'Pico de 2 milhões de Pix por hora; 50+ releases em produção; operação 24/7.', en: 'Peak of 2 million Pix per hour; 50+ production releases; 24/7 operations.' },
@@ -406,7 +406,8 @@ export const education: T[] = [
   { pt: 'CST em Análise e Desenvolvimento de Sistemas · UNINTER (2024–2026)', en: 'Associate degree in Systems Analysis & Development · UNINTER (2024–2026)' },
   { pt: 'GitHub Copilot · Microsoft (2026)', en: 'GitHub Copilot · Microsoft (2026)' },
   { pt: 'Desenvolvimento Seguro de Software Avançado (2026)', en: 'Advanced Secure Software Development (2026)' },
-  { pt: 'Inglês B2 · EF SET 53/100 · Português nativo', en: 'English B2 · EF SET 53/100 · Native Portuguese' },
+  { pt: 'Inglês profissional pleno (Full Professional) · Português nativo', en: 'English: full professional · Portuguese: native' },
+  { pt: 'EF SET English Certificate 53/100 · B2 Upper Intermediate (leitura e escuta)', en: 'EF SET English Certificate 53/100 · B2 Upper Intermediate (reading and listening)' },
 ];
 
 export const stack: { group: T; items: string[] }[] = [
@@ -426,7 +427,7 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     text: { pt: 'Modelo dados para que o estado do dinheiro nunca fique ambíguo: transações com estado explícito, chaves únicas para idempotência, auditoria e exclusão lógica.', en: 'I model data so the state of money is never ambiguous: transactions with explicit states, unique keys for idempotency, audit trails and soft deletes.' },
     proof: [
       { pt: 'Migração de 28 milhões de clientes do PAN para o BTG sem perda de dados', en: 'Migrated 28 million PAN customers to BTG with no data loss' },
-      { pt: 'Pix em SQL no FitBank, no pico de 2 milhões de transações por hora', en: 'Pix on SQL at FitBank, peaking at 2 million transactions per hour' },
+      { pt: 'Pix em SQL na Fits 450 (FitBank), no pico de 2 milhões de transações por hora', en: 'Pix on SQL at Fits 450 (FitBank), peaking at 2 million transactions per hour' },
       { pt: 'SQLite em produção na loja: auditoria, documentos cifrados, backup diário cifrado e verificado, busca em 1.000 clientes ≤150 ms', en: 'SQLite in production at the shop: audit trail, encrypted documents, verified encrypted daily backups, search over 1,000 customers ≤150 ms' },
     ],
     tech: 'SQL Server · PostgreSQL · MongoDB · MySQL · Redis · EF Core',
@@ -435,7 +436,7 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     title: { pt: 'Mensageria e eventos', en: 'Messaging & events' },
     text: { pt: 'Sistemas que conversam por eventos, aguentam falha e não processam nada duas vezes.', en: 'Systems that talk through events, survive failures and never process anything twice.' },
     proof: [
-      { pt: 'RabbitMQ no core do Pix (FitBank)', en: 'RabbitMQ at the core of Pix (FitBank)' },
+      { pt: 'RabbitMQ no core do Pix (Fits 450 / FitBank)', en: 'RabbitMQ at the core of Pix (Fits 450 / FitBank)' },
       { pt: 'RabbitMQ, AWS SQS/SNS e padrão Outbox com retry, filas de erro e reprocessamento no BTG', en: 'RabbitMQ, AWS SQS/SNS and the Outbox pattern with retries, error queues and reprocessing at BTG' },
     ],
     tech: 'RabbitMQ · AWS SQS/SNS · Outbox · retry · DLQ',
@@ -509,7 +510,7 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     title: { pt: 'Liderança técnica', en: 'Technical leadership' },
     text: { pt: 'Liderei com e sem o cargo: decisão técnica, revisão, mentoria e o cliente na mesa.', en: 'I’ve led with and without the title: technical decisions, reviews, mentoring and the client at the table.' },
     proof: [
-      { pt: 'Tech Lead do time de Pix no FitBank', en: 'Tech Lead of the Pix team at FitBank' },
+      { pt: 'Tech Lead do time de Pix na Fits 450 (FitBank)', en: 'Tech Lead of the Pix team at Fits 450 (FitBank)' },
       { pt: 'Referência técnica e onboarding de devs no BTG', en: 'Technical reference and developer onboarding at BTG' },
       { pt: 'Tech Lead de 3 desenvolvedores no Pix e mentoria de 4 novos desenvolvedores no BTG', en: 'Tech Lead for 3 developers on Pix; mentored 4 new developers at BTG' },
     ],
