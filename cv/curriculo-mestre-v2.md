@@ -33,7 +33,7 @@ Account opening and onboarding team for Banco PAN and BTG Pactual
 - Asynchronous messaging with RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern; resilience with retries, error queues and message reprocessing.
 - Payroll: changes across 13 repositories, resulting in about 130,000 accounts opened.
 - Built AI incident investigation workflows with GitHub Copilot, MCP, Azure DevOps and Datadog, cutting investigation time by more than 90%.
-- The team's AI focal point: QA agents that read the test plan from Azure DevOps (MCP), pulled fixtures from the database (DBCode), generated every scenario as ready-to-run Bruno requests and pre-validated each flow, with zero manual setup.
+- The team's AI focal point: QA agents that read the test plan from Azure DevOps (MCP), pulled fixtures from the database (DBCode), generated every scenario as ready-to-run Bruno requests and pre-validated each flow, with zero manual setup. Wrote AI-ready documentation for each repository so agents understood the environment, speeding up day-to-day development.
 - Cut service calls by up to 50% by replacing a five-component flow with a single Worker Service and unifying endpoints.
 - Architecture decisions, production releases, incident investigation; mentored four new developers.
 
@@ -93,7 +93,7 @@ Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - Comunicação assíncrona com RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox; resiliência com retry, filas de erro e reprocessamento.
 - Folha de pagamento: alterações em 13 repositórios e cerca de 130 mil contas abertas.
 - Fluxos de investigação de incidentes com IA (GitHub Copilot, MCP, Azure DevOps e Datadog), reduzindo o tempo de investigação em mais de 90%.
-- Ponto focal de IA do time: agentes de QA que liam o test plan no Azure DevOps (MCP), buscavam a massa no banco (DBCode), montavam todos os cenários prontos no Bruno e pré-validavam cada fluxo, sem preparação manual.
+- Ponto focal de IA do time: agentes de QA que liam o test plan no Azure DevOps (MCP), buscavam a massa no banco (DBCode), montavam todos os cenários prontos no Bruno e pré-validavam cada fluxo, sem preparação manual. Documentação de cada repositório gerada para IA, para os agentes entenderem o ambiente e acelerarem o desenvolvimento.
 - Até 50% menos chamadas aos serviços, trocando um fluxo de cinco componentes por um único Worker Service e unificando endpoints.
 - Decisões arquiteturais, releases em produção, investigação de incidentes e mentoria de quatro novos desenvolvedores.
 

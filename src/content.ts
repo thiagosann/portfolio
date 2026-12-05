@@ -10,7 +10,7 @@ export const profile = {
   email: 'thiagosann10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/thiagosantana-dev',
   github: '',
-  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205', en: '/cv-thiago-santana-en.pdf?v=20261205' },
+  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205b', en: '/cv-thiago-santana-en.pdf?v=20261205b' },
   location: { pt: 'Crateús-CE, Brasil · remoto (UTC-3)', en: 'Crateús, Brazil · remote (UTC-3)' },
 };
 
@@ -498,9 +498,10 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
   },
   {
     title: { pt: 'IA aplicada', en: 'Applied AI' },
-    text: { pt: 'IA como parte da engenharia, com regra escrita e aprovação humana.', en: 'AI as part of engineering, with written rules and human approval.' },
+    text: { pt: 'IA como parte da engenharia: o agente conhece o repositório, segue regra escrita e passa por aprovação humana.', en: 'AI as part of engineering: the agent knows the repository, follows written rules and goes through human approval.' },
     proof: [
       { pt: 'Ponto focal de IA do time no BTG: agentes de QA e de investigação de incidentes', en: 'The BTG team’s AI focal point: QA and incident investigation agents' },
+      { pt: 'Documentação de cada repositório gerada para IA: os agentes entendem o ambiente e o desenvolvimento anda bem mais rápido', en: 'AI-ready documentation for every repository: agents understand the environment and development moves much faster' },
       { pt: 'Time de agentes próprio e o agente que cria agentes', en: 'My own agent team and the agent that builds agents' },
     ],
     tech: 'Desenvolvimento assistido por IA · Agentes de IA · Claude Code · GitHub Copilot · MCP · Engenharia de prompt · Automação',

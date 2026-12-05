@@ -31,8 +31,8 @@ export const story = {
     kicker: { pt: 'O setup · hoje', en: 'The setup · today' },
     title: { pt: 'Engenheiro de Software Sênior.', en: 'Senior Software Engineer.' },
     body: {
-      pt: 'Cerca de 3 anos e meio construindo e sustentando sistemas críticos de alto volume no setor financeiro: bancos, fintechs e pagamentos. Microsserviços C#/.NET, sistemas distribuídos, APIs REST, arquitetura orientada a eventos e cloud, com produção 24/7. E IA no centro do fluxo: meus agentes testam, investigam incidente e preparam entrega.',
-      en: 'About three and a half years building and running high-volume, mission-critical systems in finance: banks, fintechs and payments. C#/.NET microservices, distributed systems, REST APIs, event-driven architecture and cloud, with 24/7 production. And AI at the center of the workflow: my agents test, investigate incidents and prepare deliveries.',
+      pt: 'Cerca de 3 anos e meio construindo e sustentando sistemas críticos de alto volume no setor financeiro: bancos, fintechs e pagamentos. Microsserviços C#/.NET, sistemas distribuídos, APIs REST, arquitetura orientada a eventos e cloud, com produção 24/7. E IA no centro do fluxo: documento cada repositório para que meus agentes entendam o ambiente, e com isso desenvolvo, testo e investigo incidentes muito mais rápido.',
+      en: 'About three and a half years building and running high-volume, mission-critical systems in finance: banks, fintechs and payments. C#/.NET microservices, distributed systems, REST APIs, event-driven architecture and cloud, with 24/7 production. And AI at the center of the workflow: I document every repository so my agents understand the environment, which lets me build, test and investigate incidents much faster.',
     },
     hint: { pt: 'Esse é o meu setup. Passa o mouse: tem coisa escondida aqui.', en: 'This is my setup. Hover around: there’s stuff hidden here.' },
     skills: [
@@ -41,7 +41,7 @@ export const story = {
       { k: 'RabbitMQ · SQS · SNS', v: { pt: 'Outbox, retry e reprocessamento', en: 'Outbox, retries and reprocessing' } },
       { k: 'SQL Server · PostgreSQL', v: { pt: 'MongoDB, MySQL e Redis', en: 'MongoDB, MySQL and Redis' } },
       { k: 'AWS · Docker · K8s', v: { pt: 'Azure DevOps CI/CD, Datadog', en: 'Azure DevOps CI/CD, Datadog' } },
-      { k: 'Agentes de IA · MCP', v: { pt: '-90% na investigação de incidentes', en: '-90% incident investigation time' } },
+      { k: 'Agentes de IA · MCP', v: { pt: 'repositórios documentados para IA: dev, testes e incidentes mais rápidos', en: 'AI-ready repo docs: faster dev, tests and incidents' } },
     ],
   },
 
