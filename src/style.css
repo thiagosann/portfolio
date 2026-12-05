@@ -403,3 +403,5 @@ html[data-mode="relax"] { --accent: #ffb547; }
 .once-ex .once-impact b { font-size: 52px; flex: none; width: 132px; }
 .once-ex .once-impact small { line-height: 1.35; max-width: 22ch; }
 @media (max-width: 900px) { .once-ex { grid-template-rows: none; row-gap: 14px; } .once-ex article { grid-row: auto; grid-template-rows: none; } }
+
+.logo img { width: 24px; height: auto; display: block; }

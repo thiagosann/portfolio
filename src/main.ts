@@ -48,7 +48,7 @@ function render() {
   <div class="flash" aria-hidden="true"></div>
   <div class="progress" aria-hidden="true"><i></i></div>
   <header class="nav">
-    <a href="#top" class="logo" aria-label="${profile.name}"><span>TS</span></a>
+    <a href="#top" class="logo" aria-label="${profile.name}"><span><img src="/logo-mark.svg" alt="" width="26" height="19"></span></a>
     <div class="nav-ch mono" aria-hidden="true"><b data-chn>00</b><span>/07</span></div>
     <div class="nav-right">
       <button class="btn btn-small btn-ghost" data-skip>${t(story.skip)}</button>
