@@ -10,7 +10,7 @@ export const profile = {
   email: 'thiagosann10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/thiagosantana-dev',
   github: '',
-  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205b', en: '/cv-thiago-santana-en.pdf?v=20261205b' },
+  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205c', en: '/cv-thiago-santana-en.pdf?v=20261205c' },
   location: { pt: 'Crateús-CE, Brasil · remoto (UTC-3)', en: 'Crateús, Brazil · remote (UTC-3)' },
 };
 
