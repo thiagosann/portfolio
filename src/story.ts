@@ -59,7 +59,7 @@ export const story = {
 
   bridge: {
     n: '03',
-    kicker: { pt: 'A travessia · BTG Pactual · out/2025 — atual', en: 'The crossing · BTG Pactual · Oct 2025 — Present' },
+    kicker: { pt: 'A travessia · act digital, alocado no BTG Pactual · out/2025 — atual', en: 'The crossing · act digital, allocated to BTG Pactual · Oct 2025 — Present' },
     title: { pt: '28 milhões de clientes. Zero perdidos.', en: '28 million customers. Zero lost.' },
     body: {
       pt: 'No time de abertura de contas e onboarding: microsserviços C#/.NET multi-tenant entre PAN e BTG, RabbitMQ, AWS SQS/SNS e Outbox. Sem perda de dados e 1 a 2 semanas antes do prazo. Na folha de pagamento, cerca de 130 mil contas abertas.',
@@ -83,8 +83,8 @@ export const story = {
     },
     projects: { pt: 'Projetos · teste aqui mesmo', en: 'Projects · try them right here' },
     projectsLead: { pt: 'Cada projeto tem demo dentro do card. Os que estão no ar abrem ao vivo; os privados ganharam uma réplica com dados fictícios.', en: 'Every project has a demo inside its card. Live ones open for real; local or private ones get a replica with fictitious data.' },
-    sites: { pt: 'Sites no ar', en: 'Live websites' },
-    sitesLead: { pt: 'O foco é back-end, mas o front também está em dia. Confira alguns projetos que eu já coloquei no ar: movimento, responsividade, SEO e deploy na Vercel. Clique para abrir ao vivo aqui dentro.', en: 'Backend is the focus, but the front end is up to date too. Check out some projects I’ve already shipped: motion, responsive layouts, SEO and Vercel deploys. Click to open them live, right here.' },
+    sites: { pt: 'Front-end em dia', en: 'Front-end, up to date' },
+    sitesLead: { pt: 'O foco é back-end, mas o front também está em dia. Alguns front-ends que eu coloquei no ar: animação, SVG interativo, responsividade, SEO e deploy na Vercel. Clique para abrir ao vivo aqui dentro.', en: 'Backend is the focus, but the front end is up to date too. A few front-ends I shipped: motion, interactive SVG, responsive layouts, SEO and Vercel deploys. Click to open them live, right here.' },
   },
 
   engine: {
@@ -118,13 +118,13 @@ export const story = {
   },
 
   health: [
-    'pix-api ........ 200 OK — o projeto tá bravo',
-    'onboarding ..... 200 OK — o projeto tá bravo',
-    'rabbitmq ....... 200 OK — o projeto tá bravo',
-    'postgres ....... 200 OK — o projeto tá bravo',
-    'cache .......... 200 OK — o projeto tá bravo',
-    'agents ......... 200 OK — o projeto tá bravo',
-    'uptime ......... 99.99% · p99 18 ms',
+    { pt: 'pix-api ........ 200 OK — o projeto tá bravo', en: 'pix-api ........ 200 OK — this project is fierce' },
+    { pt: 'onboarding ..... 200 OK — o projeto tá bravo', en: 'onboarding ..... 200 OK — this project is fierce' },
+    { pt: 'rabbitmq ....... 200 OK — o projeto tá bravo', en: 'rabbitmq ....... 200 OK — this project is fierce' },
+    { pt: 'postgres ....... 200 OK — o projeto tá bravo', en: 'postgres ....... 200 OK — this project is fierce' },
+    { pt: 'cache .......... 200 OK — o projeto tá bravo', en: 'cache .......... 200 OK — this project is fierce' },
+    { pt: 'agents ......... 200 OK — o projeto tá bravo', en: 'agents ......... 200 OK — this project is fierce' },
+    { pt: 'uptime ......... 99.99% · p99 18 ms', en: 'uptime ......... 99.99% · p99 18 ms' },
   ],
 };
 
@@ -138,7 +138,7 @@ export const projects: Project[] = [
   { id: 'motos', name: 'CRM para revendas de motos', tag: { pt: 'Sistema · em produção', en: 'System · in production' }, desc: { pt: 'CRM completo para revendas: estoque, clientes, vendas parceladas com contrato e promissórias em PDF, perfis de acesso, auditoria e backup cifrado. API .NET como serviço Windows, SQLite e Preact; 130+ testes e 18 ms por requisição.', en: 'A complete dealer CRM: inventory, customers, installment sales with PDF contracts and promissory notes, role-based access, audit trail and encrypted backups. A .NET API as a Windows service, SQLite and Preact; 130+ tests and 18 ms per request.' }, stack: 'C# · .NET · SQLite · Preact · xUnit', demo: { kind: 'replica', mod: 'pdv' }, status: { pt: 'em produção', en: 'in production' } },
   { id: 'aiops', name: 'Bravo AI Ops', tag: { pt: 'IA · multiagente', en: 'AI · multi-agent' }, desc: { pt: 'Time de agentes Claude Code (vendas, marketing, financeiro e dev) com orquestrador, passagem de bastão por arquivo e aprovação humana antes de qualquer envio. Métricas reais via MCP.', en: 'A Claude Code agent team (sales, marketing, finance and dev) with an orchestrator, file-based hand-offs and human approval before anything is sent. Real metrics via MCP.' }, stack: 'Claude Code · subagentes · MCP · Obsidian · PowerShell', demo: { kind: 'replica', mod: 'aiops' }, status: { pt: 'em uso', en: 'in use' } },
   { id: 'conselho', name: 'Conselho', tag: { pt: 'IA · voz · multiagente', en: 'AI · voice · multi-agent' }, desc: { pt: 'Dois agentes Claude Code que conversam comigo por voz, cada um em conta e sessão próprias, trocando recados entre si e usando o Obsidian como memória. Servidor Node.js sem dependências, com Whisper e Kokoro rodando local.', en: 'Two Claude Code agents that talk with me by voice, each on its own account and session, passing notes to each other and using Obsidian as memory. A dependency-free Node.js server, with Whisper and Kokoro running locally.' }, stack: 'Node.js · Claude Code CLI · Whisper · Kokoro · Web Audio · Obsidian', demo: { kind: 'replica', mod: 'conselho' }, status: { pt: 'em uso', en: 'in use' } },
-  { id: 'qa', name: 'Agente de QA', tag: { pt: 'IA · BTG', en: 'AI · BTG' }, desc: { pt: 'Lê o test plan no Azure DevOps via MCP, busca a massa no banco (DBCode), gera as requests no Bruno e pré-valida cada fluxo. 11 cenários prontos, sem trabalho manual.', en: 'Reads the test plan in Azure DevOps via MCP, fetches fixtures from the database (DBCode), generates the Bruno requests and pre-validates each flow. 11 scenarios ready, zero manual work.' }, stack: 'MCP Azure DevOps · DBCode · Bruno · agentes de IA', demo: { kind: 'replica', mod: 'qa' }, status: { pt: 'usado no BTG', en: 'used at BTG' } },
+  { id: 'qa', name: 'Agente de QA', tag: { pt: 'IA · método próprio', en: 'AI · my own method' }, desc: { pt: 'Meu método de QA com agentes: lê o test plan via MCP, busca a massa de dados no banco, gera as requests no Bruno e pré-valida cada fluxo. Cenários prontos, sem trabalho manual.', en: 'My agent-based QA method: reads the test plan via MCP, fetches test data from the database, generates the Bruno requests and pre-validates each flow. Scenarios ready, zero manual work.' }, stack: 'MCP · SQL · Bruno · agentes de IA', demo: { kind: 'replica', mod: 'qa' }, status: { pt: 'método próprio', en: 'my own method' } },
   { id: 'helio', name: 'Hélio', tag: { pt: 'CRM geoespacial', en: 'Geospatial CRM' }, desc: { pt: 'CRM geoespacial com mapa 3D da cidade gerado de dados do OpenStreetMap por um pipeline em Python e renderizado em three.js. Supabase com login, perfis, multiempresa e busca por CPF via HMAC.', en: 'A geospatial CRM with a 3D city map built from OpenStreetMap data by a Python pipeline and rendered in three.js. Supabase with login, roles, multi-company support and HMAC-based CPF lookup.' }, stack: 'three.js · Python · Supabase · OSM/Overture · GSAP', demo: { kind: 'iframe', url: 'https://helio-app.vercel.app', frame: 'browser' }, status: { pt: 'demo ao vivo', en: 'live demo' } },
   { id: 'forja', name: 'Forja', tag: { pt: 'Jurídico', en: 'Legal tech' }, desc: { pt: 'Gerador de petições em .docx. Next.js 16 com formulários dinâmicos e BFF no servidor; API FastAPI em camadas gerando o documento com docxtpl. Sem banco de dados, testado com pytest e Playwright.', en: 'A .docx petition generator. Next.js 16 with dynamic forms and a server-side BFF; a layered FastAPI API renders the document with docxtpl. No database, tested with pytest and Playwright.' }, stack: 'Next.js 16 · React 19 · Zod · FastAPI · Pydantic · docxtpl · Playwright', demo: { kind: 'replica', mod: 'forja' }, status: { pt: 'uso interno', en: 'internal use' } },
   { id: 'ficha', name: 'Anamnese digital', tag: { pt: 'Formulário → PDF', en: 'Form → PDF' }, desc: { pt: 'Anamnese digital para clínica: formulário em 7 etapas com validação, máscaras, CEP pela API ViaCEP e assinatura na tela. Gera o PDF com jsPDF, em JavaScript puro e sem servidor.', en: 'A digital intake form for a clinic: 7 validated steps, input masks, postal-code lookup via the ViaCEP API and on-screen signatures. Generates the PDF with jsPDF, in vanilla JavaScript with no server.' }, stack: 'JavaScript · ViaCEP · jsPDF · html2canvas · localStorage', demo: { kind: 'iframe', url: 'https://ficha-arima-de-paula.vercel.app', frame: 'browser' }, status: { pt: 'no ar', en: 'live' } },
@@ -159,7 +159,7 @@ export const agents = {
     { icon: '◆', name: { pt: 'Modelagem 3D para front-end', en: '3D modeling for front-end' }, does: { pt: 'Gera e ajusta cenas e modelos 3D a partir de uma descrição, prontos para rodar no navegador.', en: 'Generates and refines 3D scenes and models from a description, ready to run in the browser.' }, tools: 'three.js · glTF · scripts' },
     { icon: '▶', name: { pt: 'Vídeo', en: 'Video' }, does: { pt: 'Transcreve, escolhe os melhores momentos e corta em vertical. É o coração do ClipForge.', en: 'Transcribes, picks the best moments and cuts vertical clips. The heart of ClipForge.' }, tools: 'Whisper · Claude · FFmpeg' },
     { icon: '▦', name: { pt: 'Sites', en: 'Websites' }, does: { pt: 'Do briefing ao deploy: estrutura, texto, movimento e SEO, em cima de um motor de sites reaproveitável.', en: 'From brief to deploy: structure, copy, motion and SEO, on top of a reusable site engine.' }, tools: 'Vite · GSAP · Vercel' },
-    { icon: '✓', name: { pt: 'QA', en: 'QA' }, does: { pt: 'Lê o test plan no Azure DevOps, busca a massa no banco, monta os cenários no Bruno e pré-valida cada request. Usado no dia a dia no BTG.', en: 'Reads the test plan in Azure DevOps, fetches fixtures from the database, builds the scenarios in Bruno and pre-validates every request. Used daily at BTG.' }, tools: 'MCP Azure DevOps · DBCode · Bruno' },
+    { icon: '✓', name: { pt: 'QA', en: 'QA' }, does: { pt: 'Lê o test plan, busca a massa de dados no banco, monta os cenários no Bruno e pré-valida cada request. Do test plan ao teste pronto, sem trabalho manual.', en: 'Reads the test plan, fetches test data from the database, builds the scenarios in Bruno and pre-validates every request. From test plan to ready-to-run test, zero manual work.' }, tools: 'MCP · SQL · Bruno' },
     { icon: '{ }', name: { pt: 'Dev', en: 'Dev' }, does: { pt: 'Time de backend, front, dados/segurança e QA que construiu o CRM de motos comigo revisando.', en: 'A backend, front-end, data/security and QA crew that built the dealer CRM, with me reviewing.' }, tools: 'Claude Code · subagentes' },
     { icon: '∞', name: { pt: 'O agente que cria agentes', en: 'The agent that builds agents' }, does: { pt: 'Recebe um problema e devolve a especificação de um agente novo: papel, ferramentas, regras, passagem de bastão e ponto de aprovação.', en: 'Takes a problem and returns the spec for a new agent: role, tools, rules, hand-offs and approval point.' }, tools: 'meta-prompting · templates' },
   ],
@@ -175,13 +175,13 @@ export const once = {
   run: { pt: 'execução', en: 'run' },
   examples: [
     {
-      k: { pt: 'Testes · BTG', en: 'Testing · BTG' },
+      k: { pt: 'Testes · método próprio', en: 'Testing · my own method' },
       first: { pt: 'Estruturei o ambiente de teste uma vez: test plan do QA, massa no banco e requests prontas no Bruno.', en: 'I structured the test environment once: the QA test plan, database fixtures and ready-to-run requests in Bruno.' },
       then: { pt: 'Em todo test plan depois, o time já sabia arquitetar o teste e preparar o cenário. Ninguém montava mais na mão.', en: 'On every test plan after that, the team already knew how to design the test and set up the scenario. Nobody built it by hand anymore.' },
       impact: { v: '-90%', l: { pt: 'no tempo de montar os testes', en: 'time spent setting up tests' } },
     },
     {
-      k: { pt: 'Incidentes · BTG', en: 'Incidents · BTG' },
+      k: { pt: 'Incidentes', en: 'Incidents' },
       first: { pt: 'Montei meu workspace para cruzar os logs do Datadog com o MCP do Azure DevOps: horário do erro, PRs e código.', en: 'I set up my workspace to cross Datadog logs with the Azure DevOps MCP: error time, PRs and code.' },
       then: { pt: 'Nos próximos erros, a estrutura já estava pronta: o agente aponta a mudança que quebrou e a gente só confirma.', en: 'On the next errors, the structure was already there: the agent points to the breaking change and we just confirm it.' },
       impact: { v: '-90%', l: { pt: 'no tempo de investigação de problemas', en: 'time investigating issues' } },

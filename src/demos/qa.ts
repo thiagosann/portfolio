@@ -1,5 +1,5 @@
-// Réplica do agente de QA usado no BTG (dados e cenários fictícios):
-// test plan (MCP do Azure DevOps) → massa de dados no banco (DBCode) → coleção no Bruno → pré-execução e validação.
+// Réplica do meu método de QA com agentes (dados e cenários fictícios):
+// test plan (MCP) → massa de dados no banco (SQL) → coleção no Bruno → pré-execução e validação.
 import type { Lang } from '../content';
 
 type Sc = { id: string; pt: string; en: string; method: string; path: string; expect: number; sql: string; body: Record<string, unknown>; flaky?: boolean };
@@ -31,20 +31,20 @@ export function mount(el: HTMLElement, lang: Lang) {
     <div class="qa">
       <div class="qa-head">
         <div class="qa-src">
-          <span class="qa-chip ado">Azure DevOps · MCP</span><span class="qa-chip db">DBCode · SQL</span><span class="qa-chip bru">Bruno</span><span class="qa-chip ai">${tx('agentes', 'agents')}</span>
+          <span class="qa-chip ado">Azure DevOps · MCP</span><span class="qa-chip db">SQL</span><span class="qa-chip bru">Bruno</span><span class="qa-chip ai">${tx('agentes', 'agents')}</span>
         </div>
         <button class="btn btn-primary btn-small" data-go>▶ ${tx('Rodar o agente de QA', 'Run the QA agent')}</button>
       </div>
       <div class="qa-stages mono">${['Test plan', tx('Massa no banco', 'DB fixtures'), tx('Coleção Bruno', 'Bruno collection'), tx('Pré-validação', 'Pre-flight'), tx('Pronto', 'Ready')].map((s, i) => `<span data-st="${i}"><i>${i + 1}</i>${s}</span>`).join('')}</div>
       <div class="qa-board">
-        <div class="qa-plan"><p class="mono dm-label">Test plan · TP-4821 · ${tx('Abertura de contas e folha', 'Account opening & payroll')}</p><ol data-plan>${SC.map((s) => `<li data-sc="${s.id}"><span class="mono">${s.id}</span><b>${lang === 'pt' ? s.pt : s.en}</b><em class="mono" data-res></em></li>`).join('')}</ol></div>
+        <div class="qa-plan"><p class="mono dm-label">Test plan · TP-0042 · ${tx('Cadastro e pagamentos (exemplo)', 'Onboarding & payments (sample)')}</p><ol data-plan>${SC.map((s) => `<li data-sc="${s.id}"><span class="mono">${s.id}</span><b>${lang === 'pt' ? s.pt : s.en}</b><em class="mono" data-res></em></li>`).join('')}</ol></div>
         <div class="qa-right">
-          <div class="qa-tree mono" data-tree><span>📁 bruno/onboarding-tp-4821/</span></div>
+          <div class="qa-tree mono" data-tree><span>📁 bruno/exemplo-tp-0042/</span></div>
           <pre class="qa-file" data-file>${tx('Clique em “Rodar o agente de QA”.', 'Click “Run the QA agent”.')}</pre>
         </div>
       </div>
       <p class="qa-final" data-final></p>
-      <p class="dm-muted">${tx('Réplica com cenários e dados fictícios do fluxo que eu usava no BTG: os agentes liam o test plan do QA, buscavam a massa no banco, montavam os cenários no Bruno e pré-validavam cada um.', 'A replica, with fictitious scenarios and data, of the flow I used at BTG: agents read the QA test plan, fetched fixtures from the database, built the scenarios in Bruno and pre-validated each one.')}</p>
+      <p class="dm-muted">${tx('Réplica com cenários e dados fictícios do meu método de QA com agentes: ler o test plan, buscar a massa no banco, montar os cenários no Bruno e pré-validar cada um. Do test plan ao teste pronto, sem trabalho manual.', 'A replica, with fictitious scenarios and data, of my agent-based QA method: read the test plan, fetch test data from the database, build the scenarios in Bruno and pre-validate each one. From test plan to ready-to-run test, zero manual work.')}</p>
     </div>`;
   const $ = (s: string) => el.querySelector<HTMLElement>(s)!;
   let run = 0;
@@ -56,7 +56,7 @@ export function mount(el: HTMLElement, lang: Lang) {
     const id = ++run;
     const live = () => id === run;
     el.querySelectorAll<HTMLElement>('[data-sc]').forEach((li) => { li.className = ''; li.querySelector('[data-res]')!.textContent = ''; });
-    $('[data-tree]').innerHTML = '<span>📁 bruno/onboarding-tp-4821/</span>';
+    $('[data-tree]').innerHTML = '<span>📁 bruno/exemplo-tp-0042/</span>';
     $('[data-final]').textContent = '';
 
     stage(0);

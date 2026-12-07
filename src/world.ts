@@ -72,7 +72,8 @@ export type World = {
 };
 export type OfficeEvents = { onHover?: (id: string | null, x: number, y: number) => void; onClick?: (id: string) => void; health?: () => string[] };
 
-export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; events?: OfficeEvents }): World {
+export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; lang?: 'pt' | 'en'; events?: OfficeEvents }): World {
+  const en = opts.lang === 'en';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: !opts.mobile, powerPreference: 'high-performance' });
   const dpr = Math.min(window.devicePixelRatio, opts.mobile ? 1.5 : 2);
@@ -273,7 +274,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
 
   // ---------- cidade (projetos)
   const town = new THREE.Group(); town.position.copy(TOWN); scene.add(town);
-  const clientNames = ['CRM MOTOS', 'AI OPS', 'AGENTE QA', 'HÉLIO', 'FORJA', 'ANAMNESE', 'PILA', 'VILAO'];
+  const clientNames = en ? ['MOTO CRM', 'AI OPS', 'QA AGENT', 'HÉLIO', 'FORJA', 'INTAKE', 'PILA', 'VILAO'] : ['CRM MOTOS', 'AI OPS', 'AGENTE QA', 'HÉLIO', 'FORJA', 'ANAMNESE', 'PILA', 'VILAO'];
   const clients: { mat: THREE.MeshStandardMaterial; light: THREE.PointLight; tag: THREE.Sprite }[] = [];
   const winTex = (() => {
     const c = document.createElement('canvas'); c.width = 32; c.height = 64; const x = c.getContext('2d')!;
@@ -400,14 +401,14 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
         const x = s.ctx; x.fillStyle = mode === 'focus' ? '#05070b' : '#140b06'; x.fillRect(0, 0, 512, 300);
         x.font = '17px "JetBrains Mono Variable", monospace';
         if (mode === 'relax') {
-          x.fillStyle = '#ffb547'; x.font = '26px Anton, sans-serif'; x.fillText(s.kind === 'health' ? 'OFFLINE · RECARREGANDO' : '♪ trap / indie', 24, 60);
+          x.fillStyle = '#ffb547'; x.font = '26px Anton, sans-serif'; x.fillText(s.kind === 'health' ? (en ? 'OFFLINE · RECHARGING' : 'OFFLINE · RECARREGANDO') : '♪ trap / indie', 24, 60);
           x.font = '17px "JetBrains Mono Variable", monospace'; x.fillStyle = '#c9a27a';
-          x.fillText(s.kind === 'health' ? 'volta amanhã, consistente.' : 'playlist: foco desligado', 24, 100);
+          x.fillText(s.kind === 'health' ? (en ? 'back tomorrow, consistent.' : 'volta amanhã, consistente.') : (en ? 'playlist: focus off' : 'playlist: foco desligado'), 24, 100);
         } else if (s.kind === 'code') {
           const off = Math.floor(time * 1.5) % code.length;
           code.forEach((l, i) => { x.fillStyle = i === off ? '#3ee6c4' : '#8b93a3'; x.fillText(l, 16, 34 + i * 28); });
         } else if (s.kind === 'health') {
-          x.fillStyle = '#eef0f4'; x.font = '22px Anton, sans-serif'; x.fillText('OBSERVABILITY · STATUS: BRAVO', 16, 36);
+          x.fillStyle = '#eef0f4'; x.font = '22px Anton, sans-serif'; x.fillText('OBSERVABILITY · STATUS: OK', 16, 36);
           x.font = '16px "JetBrains Mono Variable", monospace';
           (opts.events?.health?.() ?? []).slice(0, 7).forEach((l, i) => { x.fillStyle = '#3ee6c4'; x.fillText(l, 16, 76 + i * 30); });
         } else {

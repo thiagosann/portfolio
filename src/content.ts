@@ -10,7 +10,7 @@ export const profile = {
   email: 'thiagosann10@gmail.com',
   linkedin: 'https://www.linkedin.com/in/thiagosantana-dev',
   github: '',
-  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261205d', en: '/cv-thiago-santana-en.pdf?v=20261205d' },
+  cv: { pt: '/cv-thiago-santana-pt.pdf?v=20261207a', en: '/cv-thiago-santana-en.pdf?v=20261207a' },
   location: { pt: 'Crateús-CE, Brasil · remoto (UTC-3)', en: 'Crateús, Brazil · remote (UTC-3)' },
 };
 
@@ -144,7 +144,7 @@ export const cases: Case[] = [
     id: 'btg',
     tag: { pt: 'Banco · Migração · Onboarding', en: 'Banking · Migration · Onboarding' },
     title: { pt: 'Migração Banco PAN → BTG', en: 'Banco PAN → BTG migration' },
-    org: { pt: 'BTG Pactual e Banco PAN (via act digital) · Engenheiro de Software Sênior', en: 'BTG Pactual & Banco PAN (via act digital) · Senior Software Engineer' },
+    org: { pt: 'act digital (alocado no BTG Pactual) · Engenheiro de Software Sênior', en: 'act digital (allocated to BTG Pactual) · Senior Software Engineer' },
     year: '2025 → hoje',
     word: { pt: 'PAN→BTG', en: 'PAN→BTG' },
     summary: {
@@ -163,7 +163,7 @@ export const cases: Case[] = [
       { pt: 'Comunicação assíncrona com RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox', en: 'Asynchronous messaging with RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern' },
       { pt: 'Resiliência: retry, filas de erro e reprocessamento de mensagens', en: 'Resilience: retries, error queues and message reprocessing' },
       { pt: 'Folha de pagamento: alterações em 13 repositórios e cerca de 130 mil contas abertas', en: 'Payroll: changes across 13 repositories and about 130,000 accounts opened' },
-      { pt: 'Ponto focal de IA do time: agentes que liam o test plan do QA (MCP do Azure DevOps), buscavam a massa no banco (DBCode), montavam todos os cenários no Bruno e pré-validavam cada request', en: 'The team’s AI focal point: agents that read the QA test plan (Azure DevOps MCP), fetched fixtures from the database (DBCode), built every scenario in Bruno and pre-validated each request' },
+      { pt: 'Referência em IA no time: investigação de incidentes com GitHub Copilot, MCP, Azure DevOps e Datadog', en: 'AI reference on the team: incident investigation with GitHub Copilot, MCP, Azure DevOps and Datadog' },
       { pt: 'Decisões arquiteturais, releases em produção, investigação de incidentes e mentoria de 4 novos desenvolvedores', en: 'Architecture decisions, production releases, incident investigation and mentoring 4 new developers' },
     ],
     how: {
@@ -184,9 +184,8 @@ export const cases: Case[] = [
       { pt: 'Cerca de 130 mil contas abertas pela folha de pagamento', en: 'About 130,000 accounts opened through payroll' },
       { pt: 'Mais de 90% de redução no tempo de investigação de incidentes', en: 'Over 90% less time investigating incidents' },
       { pt: 'Até 50% menos chamadas aos serviços', en: 'Up to 50% fewer service calls' },
-      { pt: 'Cenários de teste do QA preparados e pré-validados pelos agentes, sem trabalho manual', en: 'QA test scenarios prepared and pre-validated by agents with zero manual work' },
     ],
-    stack: ['C#', '.NET', 'ASP.NET Core', 'RabbitMQ', 'AWS SQS', 'AWS SNS', 'GraphQL', 'Outbox', 'PostgreSQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot', 'Bruno', 'DBCode'],
+    stack: ['C#', '.NET', 'ASP.NET Core', 'RabbitMQ', 'AWS SQS', 'AWS SNS', 'GraphQL', 'Outbox', 'PostgreSQL', 'Datadog', 'Azure DevOps', 'MCP', 'Copilot'],
   },
   {
     id: 'motos',
@@ -354,18 +353,12 @@ export const cases: Case[] = [
 ];
 
 export const sites: { name: string; niche: T; href: string; shot: string; note: T }[] = [
-  { name: 'Retífica Melhor', niche: { pt: 'Retífica de motores', en: 'Engine machine shop' }, href: 'https://retificamelhor.com.br', shot: '/shots/retifica.jpg', note: { pt: 'Motor em SVG que acelera com a rolagem', en: 'SVG engine that revs with scroll' } },
-  { name: 'Romeu Veículos', niche: { pt: 'Revenda de veículos', en: 'Car dealership' }, href: 'https://romeu-veiculos.vercel.app', shot: '/shots/romeu.jpg', note: { pt: 'Garagem, simulador de financiamento e consultores', en: 'Inventory, financing simulator and sales team' } },
-  { name: 'Dr. Jeferson Oliveira', niche: { pt: 'Dentista', en: 'Dentist' }, href: 'https://dentistajefersonoliveira.com.br', shot: '/shots/jeferson.jpg', note: { pt: 'Arcada interativa: clique no dente que incomoda', en: 'Interactive dental arch: tap the tooth that hurts' } },
-  { name: 'Tec.Net Informática', niche: { pt: 'Assistência técnica', en: 'Computer repair' }, href: 'https://tecnet-informatica.vercel.app', shot: '/shots/tecnet.jpg', note: { pt: 'Diagnóstico em estilo terminal no hero', en: 'Terminal-style diagnosis in the hero' } },
-  { name: 'JS Celulares', niche: { pt: 'Assistência e venda', en: 'Phone shop' }, href: 'https://js-celulares.vercel.app', shot: '/shots/jscel.jpg', note: { pt: 'Vitrine editada por planilha + sacola no WhatsApp', en: 'Spreadsheet-driven catalog + WhatsApp cart' } },
-  { name: 'Espetaria O Lincinho', niche: { pt: 'Espetaria', en: 'Barbecue restaurant' }, href: 'https://espetaria-olincinho.vercel.app', shot: '/shots/espetaria.jpg', note: { pt: 'Cardápio, espaço e rota', en: 'Menu, venue and directions' } },
-  { name: 'Torven', niche: { pt: 'Energia solar', en: 'Solar energy' }, href: 'https://torven-lemon.vercel.app', shot: '/shots/torven.jpg', note: { pt: 'Template Zênite aplicado ao nicho solar', en: 'Zênite template applied to solar' } },
-  { name: 'Mariane Alves', niche: { pt: 'Salão de beleza', en: 'Hair salon' }, href: 'https://mariane-deploy.vercel.app', shot: '/shots/mariane.jpg', note: { pt: 'Landing editorial com agendamento no WhatsApp', en: 'Editorial landing with WhatsApp booking' } },
-  { name: 'Sertão Burger', niche: { pt: 'Hamburgueria', en: 'Burger place' }, href: 'https://sertao-hamburgueria.vercel.app', shot: '/shots/sertao.jpg', note: { pt: 'Template Shari com fotos reais', en: 'Shari template with real photos' } },
-  { name: 'Jander Melo', niche: { pt: 'Fonoaudiologia', en: 'Speech therapy' }, href: 'https://jandermelofono.com.br', shot: '/shots/jander.jpg', note: { pt: 'No ar com domínio próprio', en: 'Live on its own domain' } },
-  { name: 'Neném Motos', niche: { pt: 'Loja de motos', en: 'Motorcycle shop' }, href: 'https://nenem-motos.vercel.app', shot: '/shots/nenem.jpg', note: { pt: 'Pronto para vender', en: 'Ready to sell' } },
-  { name: 'Caio Medeiros Advocacia', niche: { pt: 'Escritório de advocacia', en: 'Law firm' }, href: 'https://caio-medeiros-advocacia.vercel.app', shot: '/shots/caio.jpg', note: { pt: 'Site + consultoria de processos', en: 'Site + process consulting' } },
+  { name: 'Retífica Melhor', niche: { pt: 'Animação ligada ao scroll', en: 'Scroll-driven animation' }, href: 'https://retificamelhor.com.br', shot: '/shots/retifica.jpg', note: { pt: 'Motor em SVG animado com GSAP, sincronizado à rolagem; faíscas em canvas', en: 'SVG engine animated with GSAP, synced to scroll; canvas sparks' } },
+  { name: 'Dr. Jeferson Oliveira', niche: { pt: 'UI interativa em SVG', en: 'Interactive SVG UI' }, href: 'https://dentistajefersonoliveira.com.br', shot: '/shots/jeferson.jpg', note: { pt: 'Arcada dentária clicável em SVG, SEO técnico e domínio próprio', en: 'Clickable SVG dental chart, technical SEO and custom domain' } },
+  { name: 'Romeu Veículos', niche: { pt: 'Simulador e catálogo', en: 'Simulator & catalog' }, href: 'https://romeu-veiculos.vercel.app', shot: '/shots/romeu.jpg', note: { pt: 'Simulador de financiamento e estoque de veículos no front-end', en: 'Financing simulator and vehicle inventory on the front-end' } },
+  { name: 'JS Celulares', niche: { pt: 'Catálogo dinâmico', en: 'Dynamic catalog' }, href: 'https://js-celulares.vercel.app', shot: '/shots/jscel.jpg', note: { pt: 'Catálogo alimentado por planilha (sem back-end) e carrinho que fecha no WhatsApp', en: 'Spreadsheet-driven catalog (no back-end) and a cart that checks out on WhatsApp' } },
+  { name: 'Tec.Net Informática', niche: { pt: 'Hero em estilo terminal', en: 'Terminal-style hero' }, href: 'https://tecnet-informatica.vercel.app', shot: '/shots/tecnet.jpg', note: { pt: 'Diagnóstico animado em estilo terminal, layout responsivo', en: 'Animated terminal-style diagnosis, responsive layout' } },
+  { name: 'O Lincinho', niche: { pt: 'Cenas presas ao scroll', en: 'Pinned scroll scenes' }, href: 'https://espetaria-olincinho.vercel.app', shot: '/shots/espetaria.jpg', note: { pt: 'Cenas fixas na rolagem, carrossel e tipografia em destaque', en: 'Scroll-pinned scenes, carousel and bold typography' } },
 ];
 
 export const lab: { name: string; tag: T; desc: T; stack: string; href?: string; status: T; shot?: string }[] = [
@@ -382,14 +375,14 @@ export const lab: { name: string; tag: T; desc: T; stack: string; href?: string;
 
 export const career: { org: string; role: T; period: T; bullets: T[] }[] = [
   {
-    org: 'act digital · BTG Pactual / Banco PAN', role: { pt: 'Engenheiro de Software Sênior', en: 'Senior Software Engineer' }, period: { pt: 'out/2025 — atual', en: 'Oct 2025 — Present' },
+    org: 'act digital (alocado no BTG Pactual)', role: { pt: 'Engenheiro de Software Sênior', en: 'Senior Software Engineer' }, period: { pt: 'out/2025 — atual', en: 'Oct 2025 — Present' },
     bullets: [
       { pt: 'Migração de cerca de 28 milhões de clientes do Banco PAN para o BTG Pactual, sem perda de dados e 1 a 2 semanas antes do prazo.', en: 'Migration of about 28 million Banco PAN customers to BTG Pactual, with no data loss and 1 to 2 weeks ahead of schedule.' },
       { pt: 'Microsserviços C#/.NET multi-tenant (PAN e BTG), RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox.', en: 'Multi-tenant C#/.NET microservices (PAN and BTG), RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern.' },
       { pt: 'Folha de pagamento: 13 repositórios e cerca de 130 mil contas abertas.', en: 'Payroll: 13 repositories and about 130,000 accounts opened.' },
       { pt: 'Investigação de incidentes com IA (Copilot, MCP, Azure DevOps, Datadog): mais de 90% mais rápida.', en: 'AI-assisted incident investigation (Copilot, MCP, Azure DevOps, Datadog): over 90% faster.' },
       { pt: 'Até 50% menos chamadas aos serviços: 5 componentes viraram 1 Worker Service.', en: 'Up to 50% fewer service calls: 5 components became 1 Worker Service.' },
-      { pt: 'Ponto focal de IA do time e mentoria de 4 novos desenvolvedores.', en: 'The team’s AI focal point; mentored 4 new developers.' },
+      { pt: 'Referência em IA no time e mentoria de 4 novos desenvolvedores.', en: 'AI reference on the team; mentored 4 new developers.' },
     ],
   },
   {
@@ -500,7 +493,7 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     title: { pt: 'IA aplicada', en: 'Applied AI' },
     text: { pt: 'IA como parte da engenharia: o agente conhece o repositório, segue regra escrita e passa por aprovação humana.', en: 'AI as part of engineering: the agent knows the repository, follows written rules and goes through human approval.' },
     proof: [
-      { pt: 'Ponto focal de IA do time no BTG: agentes de QA e de investigação de incidentes', en: 'The BTG team’s AI focal point: QA and incident investigation agents' },
+      { pt: 'Investigação de incidentes com IA mais de 90% mais rápida; agentes de QA como método próprio', en: 'AI incident investigation over 90% faster; QA agents as my own method' },
       { pt: 'Documentação de cada repositório gerada para IA: os agentes entendem o ambiente e o desenvolvimento anda bem mais rápido', en: 'AI-ready documentation for every repository: agents understand the environment and development moves much faster' },
       { pt: 'Time de agentes próprio e o agente que cria agentes', en: 'My own agent team and the agent that builds agents' },
     ],
@@ -511,7 +504,7 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     text: { pt: 'O foco é back-end, mas eu entrego a ponta inteira quando o projeto pede.', en: 'Backend is the focus, but I ship the whole stack when the project needs it.' },
     proof: [
       { pt: 'React, Next.js e TypeScript nos projetos pessoais', en: 'React, Next.js and TypeScript in personal projects' },
-      { pt: 'Este portfólio em three.js e 12 sites no ar', en: 'This portfolio in three.js and 12 live websites' },
+      { pt: 'Este portfólio em three.js e front-ends com animação, SEO e deploy na Vercel', en: 'This portfolio in three.js and front-ends with motion, SEO and Vercel deploys' },
     ],
     tech: 'Desenvolvimento full stack · TypeScript · JavaScript · Node.js · React.js · HTML5 · CSS · Web design',
   },
@@ -534,3 +527,20 @@ export const fundamentals: { title: T; text: T; proof: T[]; tech: string }[] = [
     tech: 'SDLC · Metodologias Agile · Scrum · Kanban · Desenvolvimento de software',
   },
 ];
+
+// Glossário PT → EN para termos que aparecem como string simples (competências, stacks, nomes de projeto).
+const glossary: Record<string, string> = {
+  'Microsserviços': 'Microservices', 'Desenvolvimento de back-end': 'Back-end development', 'Sistemas distribuídos': 'Distributed systems',
+  'Arquitetura de software': 'Software architecture', 'Arquitetura orientada a eventos': 'Event-driven architecture', 'Princípios SOLID': 'SOLID principles',
+  'Escalabilidade': 'Scalability', 'Desenvolvimento de API': 'API development', 'Gateway de API': 'API gateway', 'Padrão Outbox': 'Outbox pattern',
+  'Computação em nuvem': 'Cloud computing', 'Observabilidade de software': 'Software observability', 'Análise de causa raiz (RCA)': 'Root cause analysis (RCA)',
+  'Testes automatizados': 'Automated testing', 'Automação de testes': 'Test automation', 'Teste de unidade': 'Unit testing', 'Teste de integração': 'Integration testing',
+  'Segurança de aplicações': 'Application security', 'Gestão de vulnerabilidade': 'Vulnerability management', 'Pagamentos eletrônicos': 'Electronic payments',
+  'Pix Automático': 'Pix Automático (recurring Pix)', 'Idempotência': 'Idempotency', 'Desenvolvimento assistido por IA': 'AI-assisted development',
+  'Agentes de IA': 'AI agents', 'agentes de IA': 'AI agents', 'Inteligência artificial': 'Artificial intelligence', 'Engenharia de prompt': 'Prompt engineering',
+  'Automação': 'Automation', 'Desenvolvimento full stack': 'Full-stack development', 'Liderança técnica': 'Technical leadership', 'Metodologias Agile': 'Agile methodologies',
+  'Desenvolvimento de software': 'Software development', 'Inglês': 'English', 'API REST': 'REST API', 'act digital (alocado no BTG Pactual)': 'act digital (allocated to BTG Pactual)', 'Mentoria': 'Mentoring', 'subagentes': 'subagents', 'scripts': 'scripts',
+  'CRM para revendas de motos': 'CRM for motorcycle dealers', 'Agente de QA': 'QA agent', 'Anamnese digital': 'Digital patient intake',
+};
+/** Traduz um termo (ou lista separada por " · ") para EN quando lang = 'en'. */
+export const term = (s: string, lang: Lang) => (lang === 'en' ? s.split(' · ').map((x) => glossary[x] ?? x).join(' · ') : s);

@@ -26,14 +26,14 @@ Senior Software Engineer specialized in backend and microservices, with about th
 
 ### Experience
 
-**Senior Software Engineer — act digital (BTG Pactual / Banco PAN)** · Oct 2025 – Present · Remote
+**Senior Software Engineer — act digital (allocated to BTG Pactual)** · Oct 2025 – Present · Remote
 Account opening and onboarding team for Banco PAN and BTG Pactual
 - Took part in the migration of about 28 million Banco PAN customers to BTG Pactual, with zero data loss, delivered 1 to 2 weeks ahead of schedule.
 - Built and supported C#/.NET microservices on a multi-tenant architecture shared by PAN and BTG: REST APIs, document processing services and legacy integrations.
 - Asynchronous messaging with RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern; resilience with retries, error queues and message reprocessing.
 - Payroll: changes across 13 repositories, resulting in about 130,000 accounts opened.
 - Built AI incident investigation workflows with GitHub Copilot, MCP, Azure DevOps and Datadog, cutting investigation time by more than 90%.
-- The team's AI focal point: QA agents that read the test plan from Azure DevOps (MCP), pulled fixtures from the database (DBCode), generated every scenario as ready-to-run Bruno requests and pre-validated each flow, with zero manual setup. Wrote AI-ready documentation for each repository so agents understood the environment, speeding up day-to-day development.
+- The team's AI reference: wrote AI-ready documentation for each repository so agents understood the environment, speeding up development, testing and incident work.
 - Cut service calls by up to 50% by replacing a five-component flow with a single Worker Service and unifying endpoints.
 - Architecture decisions, production releases, incident investigation; mentored four new developers.
 
@@ -51,7 +51,7 @@ Account opening and onboarding team for Banco PAN and BTG Pactual
 - **Portfolio with a live engine room (thiago-santana.vercel.app):** a mini Pix system running in the browser: real SQLite (WebAssembly), a MongoDB-query document store, a RabbitMQ-model broker with retry and DLQ, cache-aside, idempotency keys, HMAC-signed messages, rate limiting and a SQL-injection demo.
 - **Dealer CRM (in production at 2 dealerships):** inventory, customers with CPF/CNPJ validation and encrypted documents, installment sales with PDF contracts and promissory notes, role-based access, audit trail and verified encrypted backups. .NET API as a Windows service, SQLite, Preact/TypeScript; 130+ automated tests; ~18 ms average API latency; installer with upgrade and rollback.
 - **Conselho:** two Claude Code agents that talk with me by voice (separate accounts and sessions, inter-agent notes, Obsidian memory); dependency-free Node.js server with local Whisper and Kokoro.
-- **Multi-agent operations:** a team of specialized Claude agents (sales, marketing, finance, dev, QA, meta-agent) with written rules, file-based hand-offs, scoped tools and human approval before anything ships.
+- **Multi-agent operations (my own method):** a team of specialized Claude agents (sales, marketing, finance, dev, QA, meta-agent) with written rules, file-based hand-offs, scoped tools and human approval before anything ships. The QA agent reads the test plan via MCP, pulls fixtures with SQL, builds ready-to-run Bruno requests and pre-validates each flow.
 - **Hélio (geospatial CRM):** 3D city map built from OpenStreetMap/Overture data by a Python pipeline into a custom delta-encoded binary format, rendered in three.js (InstancedMesh, raycasting); Supabase mode with login, roles, multi-company theming and CPF lookup via an audited server-side HMAC function.
 - **Digital anamnesis system:** vanilla JavaScript, 7-step form with per-step validation and masks, ViaCEP autofill, on-screen signatures, auto-paginated A4 preview and PDF via jsPDF/html2canvas.
 - **Forja:** legal petition generator: Next.js 16, React 19, React Hook Form and Zod with dynamic forms and a server-side BFF (HMAC-signed session); Python 3.12 FastAPI/Pydantic API in clean-architecture layers generating .docx with docxtpl; no database; pytest, mypy, Vitest and Playwright.
@@ -87,14 +87,14 @@ Engenheiro de Software Sênior, especialista em backend e microsserviços, com c
 
 ### Experiência
 
-**Engenheiro de Software Sênior — act digital (BTG Pactual / Banco PAN)** · out/2025 – atual · remoto
+**Engenheiro de Software Sênior — act digital (alocado no BTG Pactual)** · out/2025 – atual · remoto
 Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - Migração de cerca de 28 milhões de clientes do Banco PAN para o BTG Pactual, sem perda de dados e com entrega de 1 a 2 semanas antes do prazo.
 - Microsserviços C#/.NET em arquitetura multi-tenant compartilhada entre PAN e BTG: APIs REST, processamento de documentos e integrações com sistemas legados.
 - Comunicação assíncrona com RabbitMQ, AWS SQS/SNS, GraphQL e padrão Outbox; resiliência com retry, filas de erro e reprocessamento.
 - Folha de pagamento: alterações em 13 repositórios e cerca de 130 mil contas abertas.
 - Fluxos de investigação de incidentes com IA (GitHub Copilot, MCP, Azure DevOps e Datadog), reduzindo o tempo de investigação em mais de 90%.
-- Ponto focal de IA do time: agentes de QA que liam o test plan no Azure DevOps (MCP), buscavam a massa no banco (DBCode), montavam todos os cenários prontos no Bruno e pré-validavam cada fluxo, sem preparação manual. Documentação de cada repositório gerada para IA, para os agentes entenderem o ambiente e acelerarem o desenvolvimento.
+- Referência em IA no time: documentação de cada repositório gerada para IA, para os agentes entenderem o ambiente e acelerarem desenvolvimento, testes e incidentes.
 - Até 50% menos chamadas aos serviços, trocando um fluxo de cinco componentes por um único Worker Service e unificando endpoints.
 - Decisões arquiteturais, releases em produção, investigação de incidentes e mentoria de quatro novos desenvolvedores.
 
@@ -112,7 +112,7 @@ Time de abertura de contas e onboarding do Banco PAN e do BTG Pactual
 - **Portfólio com sala de máquinas ao vivo (thiago-santana.vercel.app):** mini-sistema de Pix no navegador com SQLite real, banco de documentos com consultas MongoDB, broker no modelo do RabbitMQ com retry e DLQ, cache-aside, idempotência, HMAC, rate limit e demonstração de SQL injection.
 - **CRM para revendas de motos (em produção em 2 revendas):** estoque, clientes com validação de CPF/CNPJ e documentos cifrados, vendas parceladas com contrato e promissórias em PDF, perfis de acesso, auditoria e backup cifrado verificado; API .NET como serviço Windows, SQLite e Preact/TypeScript; 130+ testes; média de 18 ms por requisição.
 - **Conselho:** dois agentes Claude Code que conversam comigo por voz (contas e sessões separadas, recados entre eles, memória no Obsidian); servidor Node.js sem dependências, com Whisper e Kokoro locais.
-- **Operação multiagente:** time de agentes Claude especializados (vendas, marketing, financeiro, dev, QA e meta-agente), com regras escritas, passagem de bastão por arquivo e aprovação humana.
+- **Operação multiagente (método próprio):** time de agentes Claude especializados (vendas, marketing, financeiro, dev, QA e meta-agente), com regras escritas, passagem de bastão por arquivo e aprovação humana. O agente de QA lê o test plan via MCP, busca a massa com SQL, monta as requests no Bruno e pré-valida cada fluxo.
 - **Hélio (CRM geoespacial):** mapa 3D da cidade gerado de dados do OpenStreetMap/Overture por um pipeline em Python num formato binário próprio, renderizado em three.js; modo Supabase com login, perfis, multiempresa e busca por CPF via função no servidor com HMAC e auditoria.
 - **Anamnese digital:** JavaScript puro, 7 etapas com validação e máscaras, ViaCEP, assinatura na tela, pré-visualização paginada em A4 e PDF com jsPDF/html2canvas.
 - **Forja:** gerador de petições: Next.js 16, React 19, React Hook Form e Zod com formulários dinâmicos e BFF no servidor (sessão assinada por HMAC); API Python 3.12 com FastAPI/Pydantic em camadas gerando .docx com docxtpl; sem banco; pytest, mypy, Vitest e Playwright.

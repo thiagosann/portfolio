@@ -15,7 +15,7 @@ b { font-weight: 650; }
 <h2>Summary</h2>
 <p class="">Senior Software Engineer specialized in backend and microservices, with about three and a half years building and running high-volume, mission-critical systems in finance: banks, fintechs and payment platforms. Solid experience in C#/.NET, distributed systems, REST APIs, event-driven architecture and cloud, on products such as the full Pix infrastructure, account opening platforms, payroll and 24/7 production support. Strong in technical leadership, architecture decisions, code review, mentoring and AI-assisted software development. My rule: I only do something by hand the first time; from then on, my agents know how to run it.</p>
 <h2>Experience</h2>
-<p class="job"><b>Senior Software Engineer — act digital (BTG Pactual / Banco PAN)</b> · Oct 2025 – Present · Remote</p>
+<p class="job"><b>Senior Software Engineer — act digital (allocated to BTG Pactual)</b> · Oct 2025 – Present · Remote</p>
 <p class="">Account opening and onboarding team for Banco PAN and BTG Pactual</p>
 <ul>
 <li>Took part in the migration of about 28 million Banco PAN customers to BTG Pactual, with zero data loss, delivered 1 to 2 weeks ahead of schedule.</li>
@@ -23,7 +23,7 @@ b { font-weight: 650; }
 <li>Asynchronous messaging with RabbitMQ, AWS SQS/SNS, GraphQL and the Outbox pattern; resilience with retries, error queues and message reprocessing.</li>
 <li>Payroll: changes across 13 repositories, resulting in about 130,000 accounts opened.</li>
 <li>Built AI incident investigation workflows with GitHub Copilot, MCP, Azure DevOps and Datadog, cutting investigation time by more than 90%.</li>
-<li>The team&#x27;s AI focal point: QA agents that read the test plan from Azure DevOps (MCP), pulled fixtures from the database (DBCode), generated every scenario as ready-to-run Bruno requests and pre-validated each flow, with zero manual setup. Wrote AI-ready documentation for each repository so agents understood the environment, speeding up day-to-day development.</li>
+<li>The team&#x27;s AI reference: wrote AI-ready documentation for each repository so agents understood the environment, speeding up development, testing and incident work.</li>
 <li>Cut service calls by up to 50% by replacing a five-component flow with a single Worker Service and unifying endpoints.</li>
 <li>Architecture decisions, production releases, incident investigation; mentored four new developers.</li>
 </ul>
@@ -43,7 +43,7 @@ b { font-weight: 650; }
 <li><b>Portfolio with a live engine room (thiago-santana.vercel.app):</b> a mini Pix system running in the browser: real SQLite (WebAssembly), a MongoDB-query document store, a RabbitMQ-model broker with retry and DLQ, cache-aside, idempotency keys, HMAC-signed messages, rate limiting and a SQL-injection demo.</li>
 <li><b>Dealer CRM (in production at 2 dealerships):</b> inventory, customers with CPF/CNPJ validation and encrypted documents, installment sales with PDF contracts and promissory notes, role-based access, audit trail and verified encrypted backups. .NET API as a Windows service, SQLite, Preact/TypeScript; 130+ automated tests; ~18 ms average API latency; installer with upgrade and rollback.</li>
 <li><b>Conselho:</b> two Claude Code agents that talk with me by voice (separate accounts and sessions, inter-agent notes, Obsidian memory); dependency-free Node.js server with local Whisper and Kokoro.</li>
-<li><b>Multi-agent operations:</b> a team of specialized Claude agents (sales, marketing, finance, dev, QA, meta-agent) with written rules, file-based hand-offs, scoped tools and human approval before anything ships.</li>
+<li><b>Multi-agent operations (my own method):</b> a team of specialized Claude agents (sales, marketing, finance, dev, QA, meta-agent) with written rules, file-based hand-offs, scoped tools and human approval before anything ships. The QA agent reads the test plan via MCP, pulls fixtures with SQL, builds ready-to-run Bruno requests and pre-validates each flow.</li>
 <li><b>Hélio (geospatial CRM):</b> 3D city map built from OpenStreetMap/Overture data by a Python pipeline into a custom delta-encoded binary format, rendered in three.js (InstancedMesh, raycasting); Supabase mode with login, roles, multi-company theming and CPF lookup via an audited server-side HMAC function.</li>
 <li><b>Digital anamnesis system:</b> vanilla JavaScript, 7-step form with per-step validation and masks, ViaCEP autofill, on-screen signatures, auto-paginated A4 preview and PDF via jsPDF/html2canvas.</li>
 <li><b>Forja:</b> legal petition generator: Next.js 16, React 19, React Hook Form and Zod with dynamic forms and a server-side BFF (HMAC-signed session); Python 3.12 FastAPI/Pydantic API in clean-architecture layers generating .docx with docxtpl; no database; pytest, mypy, Vitest and Playwright.</li>

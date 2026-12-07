@@ -7,7 +7,7 @@ import './style.css';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { profile, ui, ribbons, stats, cases, sites, career, education, stack, fundamentals, type Lang, type Case } from './content';
+import { profile, ui, ribbons, stats, cases, sites, career, education, stack, fundamentals, term, type Lang, type Case } from './content';
 import { story, photos, projects, agents, once } from './story';
 import type { World } from './world';
 
@@ -86,7 +86,7 @@ function render() {
       <div class="panel">
         ${chapterHead(story.origin.n, story.origin.kicker, story.origin.title)}
         <p class="ch-body reveal">${t(story.origin.body)}</p>
-        <ul class="skill-grid reveal">${story.origin.skills.map((x) => `<li><b>${x.k}</b><span>${t(x.v)}</span></li>`).join('')}</ul>
+        <ul class="skill-grid reveal">${story.origin.skills.map((x) => `<li><b>${term(x.k, lang)}</b><span>${t(x.v)}</span></li>`).join('')}</ul>
         <p class="egg-hint mono reveal">◎ ${t(story.origin.hint)}</p>
       </div>
       <div class="side-photo reveal">${photo('work')}</div>
@@ -116,7 +116,7 @@ function render() {
         </div>
         <p class="ch-body reveal">${t(story.bridge.body)}</p>
         <div class="incident" data-inc><p class="mono"><i></i>${t(story.bridge.incT)}</p><p>${t(story.bridge.incB)}</p><div class="inc-time"><s>dias</s> → <b>~15 min</b></div></div>
-        <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-qa>▶ ${t(story.bridge.qaBtn)}</button><button class="btn magnetic" data-case="btg">${t(ui.open)} ${arrow}</button></div>
+        <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-case="btg">${t(ui.open)} ${arrow}</button></div>
       </div>
     </div>
   </section>
@@ -137,22 +137,22 @@ function render() {
       <h2 class="once-title"><span class="reveal">${t(once.a)}</span><span class="outline reveal">${t(once.b)}</span></h2>
       <p class="once-sub reveal">${t(once.sub)}</p>
       <div class="ledger" data-ledger>
-        ${Array.from({ length: 9 }, (_, i) => `<div class="lg-row ${i === 0 ? 'me' : ''}" style="--d:${i * 0.14}s;--w:${i === 0 ? 100 : 9 + ((i * 7) % 5)}%"><span class="mono">${i + 1}ª ${t(once.run)}</span><i><b></b></i><em class="mono">${i === 0 ? t(once.me) : `${t(once.agent)} ✓`}</em></div>`).join('')}
+        ${Array.from({ length: 9 }, (_, i) => `<div class="lg-row ${i === 0 ? 'me' : ''}" style="--d:${i * 0.14}s;--w:${i === 0 ? 100 : 9 + ((i * 7) % 5)}%"><span class="mono">${lang === 'pt' ? `${i + 1}ª` : ['1st', '2nd', '3rd'][i] ?? `${i + 1}th`} ${t(once.run)}</span><i><b></b></i><em class="mono">${i === 0 ? t(once.me) : `${t(once.agent)} ✓`}</em></div>`).join('')}
       </div>
-      <div class="once-ex">${once.examples.map((x) => `<article class="reveal"><p class="mono">${t(x.k)}</p><h3><span>1ª</span> ${t(x.first)}</h3><p><span>2ª+</span> ${t(x.then)}</p><div class="once-impact"><b>${x.impact.v}</b><small>${t(x.impact.l)}</small></div></article>`).join('')}</div>
+      <div class="once-ex">${once.examples.map((x) => `<article class="reveal"><p class="mono">${t(x.k)}</p><h3><span>${lang === 'pt' ? '1ª' : '1st'}</span> ${t(x.first)}</h3><p><span>${lang === 'pt' ? '2ª+' : '2nd+'}</span> ${t(x.then)}</p><div class="once-impact"><b>${x.impact.v}</b><small>${t(x.impact.l)}</small></div></article>`).join('')}</div>
     </div>
   </section>
 
   <section class="solid" id="projetos">
     <div class="wrap">
-      <div class="sec-head"><p class="mono ch-kicker reveal"><span>04 · Projetos</span>${t(story.home.projects)}</p><p class="ch-body reveal">${t(story.home.projectsLead)}</p></div>
+      <div class="sec-head"><p class="mono ch-kicker reveal"><span>04 · ${lang === 'pt' ? 'Projetos' : 'Projects'}</span>${t(story.home.projects)}</p><p class="ch-body reveal">${t(story.home.projectsLead)}</p></div>
       <div class="pj-grid">
         ${projects.map((pj) => `
           <article class="pj reveal" data-pj="${pj.id}">
             <div class="pj-top mono"><span>${t(pj.tag)}</span><span class="pj-status">${t(pj.status)}</span></div>
-            <h3>${pj.name}</h3>
+            <h3>${term(pj.name, lang)}</h3>
             <p>${t(pj.desc)}</p>
-            <div class="pj-foot"><span class="mono pj-stack">${pj.stack}</span><button class="btn btn-small btn-primary" data-try="${pj.id}">▶ ${lang === 'pt' ? 'Testar aqui' : 'Try it here'}</button></div>
+            <div class="pj-foot"><span class="mono pj-stack">${term(pj.stack, lang)}</span><button class="btn btn-small btn-primary" data-try="${pj.id}">▶ ${lang === 'pt' ? 'Testar aqui' : 'Try it here'}</button></div>
             <div class="pj-demo" data-demo></div>
           </article>`).join('')}
       </div>
@@ -163,23 +163,9 @@ function render() {
     <div class="wrap">
       <div class="sec-head"><p class="mono ch-kicker reveal"><span>${t(agents.kicker)}</span>Bravo AI Ops</p><h2 class="ch-title reveal">${t(agents.title)}</h2><p class="ch-body reveal">${t(agents.lead)}</p></div>
       <div class="ag-grid">
-        ${agents.roster.map((a, i) => `<article class="ag reveal ${i === agents.roster.length - 1 ? 'meta' : ''}"><span class="ag-icon">${a.icon}</span><h3>${t(a.name)}</h3><p>${t(a.does)}</p><span class="mono ag-tools">${a.tools}</span></article>`).join('')}
+        ${agents.roster.map((a, i) => `<article class="ag reveal ${i === agents.roster.length - 1 ? 'meta' : ''}"><span class="ag-icon">${a.icon}</span><h3>${t(a.name)}</h3><p>${t(a.does)}</p><span class="mono ag-tools">${term(a.tools, lang)}</span></article>`).join('')}
       </div>
       <div class="ag-factory reveal"><p class="mono ch-kicker"><span>∞</span>${t(agents.factoryTitle)}</p><div data-factory></div></div>
-    </div>
-  </section>
-
-  <section class="hscroll solid" id="sites">
-    <div class="hscroll-pin">
-      <div class="wrap hs-head"><p class="mono ch-kicker"><span>04 · Web</span>${t(story.home.sites)}</p><p class="ch-body">${t(story.home.sitesLead)}</p></div>
-      <div class="hs-track">
-        ${sites.map((s, i) => `
-          <button class="polaroid" data-site="${i}" style="--r:${[-2.5, 1.8, -1.2, 2.4, -1.8, 1.2][i % 6]}deg">
-            <img src="${s.shot}" alt="${esc(s.name)}" loading="lazy" width="1440" height="900">
-            <span class="pol-label"><span class="mono">${String(i + 1).padStart(2, '0')}</span><b>${s.name}</b><small>${t(s.niche)}</small></span>
-            <span class="pol-note">${t(s.note)} · ${lang === 'pt' ? 'abrir ao vivo' : 'open live'} ▶</span>
-          </button>`).join('')}
-      </div>
     </div>
   </section>
 
@@ -201,11 +187,25 @@ function render() {
             <span class="fund-n">${String(i + 1).padStart(2, '0')}</span>
             <h3>${t(f.title)}</h3><p>${t(f.text)}</p>
             <ul>${f.proof.map((x) => `<li>${t(x)}</li>`).join('')}</ul>
-            <span class="mono fund-tech">${f.tech}</span>
+            <span class="mono fund-tech">${term(f.tech, lang)}</span>
           </article>`).join('')}
       </div>
       <p class="mono stack-count reveal">${stack.reduce((n, g) => n + g.items.length, 0)} ${lang === 'pt' ? 'competências' : 'skills'}</p>
-      <div class="stack-strip reveal">${stack.map((g) => `<div><span class="mono">${t(g.group)}</span><p>${g.items.map((i) => `<i>${i}</i>`).join('')}</p></div>`).join('')}</div>
+      <div class="stack-strip reveal">${stack.map((g) => `<div><span class="mono">${t(g.group)}</span><p>${g.items.map((i) => `<i>${term(i, lang)}</i>`).join('')}</p></div>`).join('')}</div>
+    </div>
+  </section>
+
+  <section class="hscroll solid" id="sites">
+    <div class="hscroll-pin">
+      <div class="wrap hs-head"><p class="mono ch-kicker"><span>${lang === 'pt' ? 'Extra' : 'Bonus'} · Front-end</span>${t(story.home.sites)}</p><p class="ch-body">${t(story.home.sitesLead)}</p></div>
+      <div class="hs-track">
+        ${sites.map((s, i) => `
+          <button class="polaroid" data-site="${i}" style="--r:${[-2.5, 1.8, -1.2, 2.4, -1.8, 1.2][i % 6]}deg">
+            <img src="${s.shot}" alt="${esc(s.name)}" loading="lazy" width="1440" height="900">
+            <span class="pol-label"><span class="mono">${String(i + 1).padStart(2, '0')}</span><b>${s.name}</b><small>${t(s.niche)}</small></span>
+            <span class="pol-note">${t(s.note)} · ${lang === 'pt' ? 'abrir ao vivo' : 'open live'} ▶</span>
+          </button>`).join('')}
+      </div>
     </div>
   </section>
 
@@ -220,7 +220,7 @@ function render() {
         <a class="btn magnetic" href="${profile.cv.pt}" download>CV PT ↓</a>
         <a class="btn magnetic" href="${profile.cv.en}" download>CV EN ↓</a>
       </div>
-      <ol class="final-tl reveal">${career.slice().reverse().map((c) => `<li><span class="mono">${t(c.period)}</span><b>${c.org}</b><small>${t(c.role)}</small></li>`).join('')}</ol>
+      <ol class="final-tl reveal">${career.slice().reverse().map((c) => `<li><span class="mono">${t(c.period)}</span><b>${term(c.org, lang)}</b><small>${t(c.role)}</small></li>`).join('')}</ol>
     </div>
   </section>
   </main>
@@ -263,7 +263,7 @@ function caseHTML(c: Case) {
       <section><h3 class="mono">${t(ui.how)}</h3>${how}</section>
       <section><h3 class="mono">${t(ui.challenge)}</h3><p>${t(c.challenge)}</p></section>
       <section><h3 class="mono">${t(ui.results)}</h3><ul class="results">${c.results.map((r) => `<li>${t(r)}</li>`).join('')}</ul></section>
-      <section><h3 class="mono">${t(ui.stack)}</h3><p class="chips">${c.stack.map((s) => `<i>${s}</i>`).join('')}</p></section>
+      <section><h3 class="mono">${t(ui.stack)}</h3><p class="chips">${c.stack.map((s) => `<i>${term(s, lang)}</i>`).join('')}</p></section>
       <button class="next" data-case="${next.id}"><span class="mono">${t(ui.next)}</span><b>${t(next.title)} →</b></button>
     </div>`;
 }
@@ -276,11 +276,11 @@ function resumeHTML() {
       <p class="resume-role">${t(story.prologue.role)} · ${t(profile.location)}</p>
       <div class="resume-stats">${stats.map((s) => `<div><b>${s.value}</b><span>${t(s.label)}</span></div>`).join('')}</div>
       <h3 class="mono">${t(ui.careerTitle)}</h3>
-      <ol class="resume-tl">${career.map((c) => `<li><span class="mono">${t(c.period)}</span><div><b>${c.org}</b> · ${t(c.role)}${c.bullets.length ? `<ul>${c.bullets.map((b) => `<li>${t(b)}</li>`).join('')}</ul>` : ''}</div></li>`).join('')}</ol>
+      <ol class="resume-tl">${career.map((c) => `<li><span class="mono">${t(c.period)}</span><div><b>${term(c.org, lang)}</b> · ${t(c.role)}${c.bullets.length ? `<ul>${c.bullets.map((b) => `<li>${t(b)}</li>`).join('')}</ul>` : ''}</div></li>`).join('')}</ol>
       <h3 class="mono">${t(ui.workTitle)}</h3>
       <div class="resume-cases">${cases.map((c) => `<button data-case="${c.id}" style="--accent:${c.accent}"><b>${t(c.title)}</b><span>${c.metric.value} · ${t(c.metric.label)}</span></button>`).join('')}</div>
       <h3 class="mono">${t(ui.stackTitle)}</h3>
-      <div class="resume-skills">${stack.map((g) => `<p><b>${t(g.group)}</b> ${g.items.join(' · ')}</p>`).join('')}</div>
+      <div class="resume-skills">${stack.map((g) => `<p><b>${t(g.group)}</b> ${term(g.items.join(' · '), lang)}</p>`).join('')}</div>
       <h3 class="mono">${t(ui.educationTitle)}</h3>
       <ul class="resume-edu">${education.map((e) => `<li>${t(e)}</li>`).join('')}</ul>
       <div class="contact-links"><a class="btn btn-primary" href="mailto:${profile.email}">${profile.email}</a><a class="btn" href="${profile.linkedin}" target="_blank" rel="noopener">LinkedIn ${arrow}</a><a class="btn" href="${profile.cv[lang]}" download>${t(ui.cv)} ↓</a></div>
@@ -398,11 +398,12 @@ function bind() {
     if (!canvas.isConnected) return;
     world = createWorld(canvas, {
       mobile,
+      lang,
       events: {
-        health: () => story.health,
+        health: () => story.health.map(t),
         onHover: (id, x, y) => {
           if (!id) { tip.classList.remove('on'); return; }
-          const txt: Record<string, string> = { monitor: t(story.eggs.monitor), ps2: t(story.eggs.ps2), book: 'Vegvísir · A Arte da Guerra', ball: '⚽ ' + t(story.eggs.hint), switch: mode === 'focus' ? 'Foco ⇄ Relax' : 'Relax ⇄ Foco' };
+          const txt: Record<string, string> = { monitor: t(story.eggs.monitor), ps2: t(story.eggs.ps2), book: lang === 'pt' ? 'Vegvísir · A Arte da Guerra' : 'Vegvísir · The Art of War', ball: '⚽ ' + t(story.eggs.hint), switch: mode === 'focus' ? (lang === 'pt' ? 'Foco ⇄ Relax' : 'Focus ⇄ Relax') : (lang === 'pt' ? 'Relax ⇄ Foco' : 'Relax ⇄ Focus') };
           tip.textContent = `${txt[id]} · ${t(story.eggs.hint)}`;
           tip.style.transform = `translate(${x + 16}px, ${y + 16}px)`;
           tip.classList.add('on');

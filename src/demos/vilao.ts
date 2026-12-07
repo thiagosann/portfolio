@@ -15,7 +15,9 @@ export function mount(el: HTMLElement, lang: Lang) {
   try { const s = localStorage.getItem('vilao-demo'); if (s) state = JSON.parse(s); } catch {}
   const save = () => { try { localStorage.setItem('vilao-demo', JSON.stringify(state)); } catch {} };
   const days = tx('SEG TER QUA QUI SEX', 'MON TUE WED THU FRI').split(' ');
-  const plan = [['Pix review', 'Treino'], ['Cliente: retífica', 'Inglês'], ['Deploy', 'Altinha'], ['Agentes', 'Leitura'], ['Planejar semana', 'Pelada']];
+  const plan = lang === 'pt'
+    ? [['Pix review', 'Treino'], ['Cliente: retífica', 'Inglês'], ['Deploy', 'Altinha'], ['Agentes', 'Leitura'], ['Planejar semana', 'Pelada']]
+    : [['Pix review', 'Workout'], ['Client: engine shop', 'English'], ['Deploy', 'Keepy-uppy'], ['Agents', 'Reading'], ['Plan the week', 'Pickup soccer']];
 
   el.innerHTML = `
     <div class="vl">

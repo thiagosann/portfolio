@@ -54,7 +54,7 @@ export function mount(el: HTMLElement, lang: Lang) {
             <p class="cs-say" data-say></p>
           </div>`).join('')}
       </div>
-      <div class="cs-pipe mono">${['🎙 push-to-talk', 'Whisper · STT', 'Claude Code · sessão', 'Kokoro · TTS', tx('Obsidian · memória', 'Obsidian · memory')].map((s, i) => `<span data-p="${i}">${s}</span>`).join('<i>→</i>')}</div>
+      <div class="cs-pipe mono">${['🎙 push-to-talk', 'Whisper · STT', tx('Claude Code · sessão', 'Claude Code · session'), 'Kokoro · TTS', tx('Obsidian · memória', 'Obsidian · memory')].map((s, i) => `<span data-p="${i}">${s}</span>`).join('<i>→</i>')}</div>
       <div class="cs-ctl">
         <div class="dm-presets">${QA.map((x, i) => `<button type="button" data-q="${i}">${t(x.q)}</button>`).join('')}</div>
         <div class="dm-row">

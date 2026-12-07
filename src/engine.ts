@@ -643,7 +643,7 @@ function runNosql() {
     const docs = (Array.isArray(q) ? aggregate(events, q) : find(events, q).all()) as Record<string, unknown>[];
     const list = Array.isArray(q) ? docs : docs.slice().reverse();
     const ms = (performance.now() - t0).toFixed(2);
-    out.innerHTML = `<p class="en-muted">${docs.length} ${t(tx.docs)} · ${ms} ms${list.length > 30 ? ' · 30 mostrados' : ''}</p>` +
+    out.innerHTML = `<p class="en-muted">${docs.length} ${t(tx.docs)} · ${ms} ms${list.length > 30 ? lx(' · 30 mostrados', ' · showing 30') : ''}</p>` +
       `<pre class="en-json">${list.slice(0, 30).map((d) => esc(JSON.stringify(d, null, 2))).join(',\n') || '[]'}</pre>`;
   } catch (e) {
     out.innerHTML = `<p class="en-err">${esc((e as Error).message)}</p>`;
@@ -655,14 +655,14 @@ function runLogin(mode: 'vuln' | 'safe') {
   const p = root!.querySelector<HTMLInputElement>('[data-p]')!.value;
   const out = root!.querySelector('.en-inj-out')!;
   // a senha digitada seria passada por PBKDF2 antes de comparar; aqui o hash nunca vai bater
-  const ph = `pbkdf2$…${p.length ? '(hash da senha digitada)' : ''}`;
+  const ph = `pbkdf2$…${p.length ? lx('(hash da senha digitada)', '(hash of the typed password)') : ''}`;
   let sql: string; let rows: SqlValue[][] = []; let err = '';
   try {
     if (mode === 'vuln') {
       sql = `SELECT id, login, perfil FROM usuarios\nWHERE login = '${u}' AND senha_hash = '${ph}'`;
       rows = db.exec(sql)[0]?.values ?? [];
     } else {
-      sql = `SELECT id, login, perfil FROM usuarios\nWHERE login = ? AND senha_hash = ?\n-- parâmetros: [${JSON.stringify(u)}, "${ph}"]`;
+      sql = `SELECT id, login, perfil FROM usuarios\nWHERE login = ? AND senha_hash = ?\n-- ${lx('parâmetros', 'parameters')}: [${JSON.stringify(u)}, "${ph}"]`;
       const st = db.prepare('SELECT id, login, perfil FROM usuarios WHERE login = ? AND senha_hash = ?');
       st.bind([u, ph]);
       while (st.step()) rows.push(st.get());
@@ -671,7 +671,7 @@ function runLogin(mode: 'vuln' | 'safe') {
   } catch (e) { sql = ''; err = (e as Error).message; }
   const ok = rows.length > 0;
   emit({ tipo: ok ? 'seguranca.login_indevido' : 'seguranca.login_negado', modo: mode, input: u });
-  log('SEC', `${mode === 'vuln' ? 'query concatenada' : 'query parametrizada'} → ${ok ? `${rows.length} usuário(s) retornado(s)` : '0 linhas'}`, ok ? 'err' : 'ok');
+  log('SEC', `${mode === 'vuln' ? lx('query concatenada', 'concatenated query') : lx('query parametrizada', 'parameterized query')} → ${ok ? lx(`${rows.length} usuário(s) retornado(s)`, `${rows.length} user(s) returned`) : lx('0 linhas', '0 rows')}`, ok ? 'err' : 'ok');
   out.innerHTML = `<pre class="en-code">${esc(sql! || err)}</pre>` +
     `<p class="en-verdict ${ok ? 'bad' : 'good'}">${ok ? `${t(tx.granted)} · ${rows.map((r) => r[1]).join(', ')}` : t(tx.denied)}</p>`;
 }

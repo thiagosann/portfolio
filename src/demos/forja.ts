@@ -12,7 +12,7 @@ export function mount(el: HTMLElement, lang: Lang) {
   el.innerHTML = `
     <div class="dm-split">
       <form class="dm-form" data-f>
-        <label>${tx('Tipo de ação', 'Case type')}<select name="tipo"><option value="cobranca">Ação de cobrança</option><option value="danos">Indenização por danos morais</option></select></label>
+        <label>${tx('Tipo de ação', 'Case type')}<select name="tipo"><option value="cobranca">${tx('Ação de cobrança', 'Debt collection')}</option><option value="danos">${tx('Indenização por danos morais', 'Moral damages claim')}</option></select></label>
         <label>${tx('Autor', 'Plaintiff')}<input name="autor" value="João da Silva (fictício)"></label>
         <label>${tx('Réu', 'Defendant')}<input name="reu" value="Loja Exemplo LTDA (fictícia)"></label>
         <label>${tx('Valor (R$)', 'Amount (R$)')}<input name="valor" value="4.850,00"></label>
@@ -35,7 +35,7 @@ export function mount(el: HTMLElement, lang: Lang) {
       <h6>III · DOS PEDIDOS</h6><ol>${m.pedidos.map((p) => `<li>${p.replace('{valor}', valor)}</li>`).join('')}</ol>
       <p>Dá-se à causa o valor de ${valor}.</p>
       <p class="fj-c">Crateús/CE, ${new Date().toLocaleDateString('pt-BR')}.<br>_____________________<br>Advogado(a) · OAB/CE</p>
-      <p class="dm-muted">${tx('Modelo de demonstração com dados fictícios. Não é peça real.', 'Demo template with fictitious data. Not a real filing.')}</p>`;
+      <p class="dm-muted">${tx('Modelo de demonstração com dados fictícios. Não é peça real.', 'Demo template with fictitious data. Not a real filing. The petition itself is generated in Portuguese, as filed in Brazilian courts.')}</p>`;
   };
   form.addEventListener('submit', (e) => { e.preventDefault(); gen(); });
   form.tipo.addEventListener('change', gen);
