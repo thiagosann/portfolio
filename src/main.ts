@@ -459,7 +459,16 @@ function bind() {
   // a página muda de altura (demos abrindo, galeria, fontes): recalcula os pontos da câmera
   const mainEl = document.querySelector('main')!;
   let mTimer = 0;
-  new ResizeObserver(() => { clearTimeout(mTimer); mTimer = window.setTimeout(() => { measure(); onScroll(); }, 120); }).observe(mainEl);
+  // Quando a altura da página muda (imagens, demos e sala de máquinas carregando), recalcula os gatilhos do GSAP.
+  // Sem isso, a faixa horizontal dos sites começava já deslocada, porque o início dela ficava calculado numa altura antiga.
+  let lastH = 0;
+  new ResizeObserver(() => {
+    clearTimeout(mTimer);
+    mTimer = window.setTimeout(() => {
+      const h = mainEl.scrollHeight;
+      if (Math.abs(h - lastH) > 2) { lastH = h; ScrollTrigger.refresh(); } else { measure(); onScroll(); }
+    }, 150);
+  }).observe(mainEl);
   ScrollTrigger.addEventListener('refresh', () => { measure(); onScroll(); });
   if (location.hash.startsWith('#case/')) openCase(location.hash.slice(6), false);
 }
