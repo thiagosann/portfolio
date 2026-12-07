@@ -200,10 +200,10 @@ function render() {
       <div class="wrap hs-head"><p class="mono ch-kicker"><span>${lang === 'pt' ? 'Extra' : 'Bonus'} · Front-end</span>${t(story.home.sites)}</p><p class="ch-body">${t(story.home.sitesLead)}</p></div>
       <div class="hs-track">
         ${sites.map((s, i) => `
-          <button class="polaroid" data-site="${i}" style="--r:${[-2.5, 1.8, -1.2, 2.4, -1.8, 1.2][i % 6]}deg">
+          <button class="polaroid" data-site="${i}">
             <img src="${s.shot}" alt="${esc(s.name)}" loading="lazy" width="1440" height="900">
             <span class="pol-label"><span class="mono">${String(i + 1).padStart(2, '0')}</span><b>${s.name}</b><small>${t(s.niche)}</small></span>
-            <span class="pol-note">${t(s.note)} · ${lang === 'pt' ? 'abrir ao vivo' : 'open live'} ▶</span>
+            <span class="pol-note">${t(s.note)}</span><span class="pol-go mono">${lang === 'pt' ? 'abrir ao vivo' : 'open live'} ▶</span>
           </button>`).join('')}
       </div>
     </div>
