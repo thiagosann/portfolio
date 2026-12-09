@@ -407,3 +407,13 @@ html[data-mode="relax"] { --accent: #ffb547; }
 @media (max-width: 900px) { .once-ex { grid-template-rows: none; row-gap: 14px; } .once-ex article { grid-row: auto; grid-template-rows: none; } }
 
 .logo img { width: 24px; height: auto; display: block; }
+
+/* ---------- celular: menos efeitos caros de composição (blur por trás, grão em tela cheia) */
+@media (max-width: 760px), (hover: none) and (pointer: coarse) {
+  body::after { display: none; }
+  .btn, .logo span, .lang, .panel, .photo.empty, .fund-card, .drawer-bg, .nav { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  .panel { background: linear-gradient(160deg, rgba(10,12,18,.92), rgba(6,7,10,.85)); }
+  .lang { background: rgba(6,7,10,.85); }
+  .drawer-head::before { display: none; }
+  .hs-track { will-change: auto; }
+}

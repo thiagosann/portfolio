@@ -68,6 +68,7 @@ export type World = {
   setLocal: (ch: number, p: number) => void; // progresso dentro de um capítulo (0..1)
   pulseCount: () => number;
   setMode: (m: 'focus' | 'relax') => void;
+  setPaused: (p: boolean) => void; // seção opaca cobrindo a tela: não precisa renderizar
   dispose: () => void;
 };
 export type OfficeEvents = { onHover?: (id: string | null, x: number, y: number) => void; onClick?: (id: string) => void; health?: () => string[] };
@@ -76,7 +77,8 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   const en = opts.lang === 'en';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: !opts.mobile, powerPreference: 'high-performance' });
-  const dpr = Math.min(window.devicePixelRatio, opts.mobile ? 1.5 : 2);
+  // no celular a tela tem DPR ~3: renderizar em 1x é o que mais pesa na fluidez
+  const dpr = opts.mobile ? 1 : Math.min(window.devicePixelRatio, 2);
   renderer.setPixelRatio(dpr);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -92,6 +94,13 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   const pmat = new THREE.ShaderMaterial({ vertexShader: POINT_VERT, fragmentShader: POINT_FRAG, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uPR: { value: dpr } } });
   const wireables: THREE.MeshStandardMaterial[] = [];
   const std = (color: string, extra: THREE.MeshStandardMaterialParameters = {}) => {
+    // no celular, Lambert no lugar do PBR: bem mais barato por pixel e o visual low-poly quase não muda
+    if (opts.mobile) {
+      const { roughness: _r, metalness: _m, ...rest } = extra;
+      const m = new THREE.MeshLambertMaterial({ color, flatShading: true, ...(rest as THREE.MeshLambertMaterialParameters) }) as unknown as THREE.MeshStandardMaterial;
+      wireables.push(m);
+      return m;
+    }
     const m = new THREE.MeshStandardMaterial({ color, flatShading: true, roughness: 0.9, ...extra });
     wireables.push(m);
     return m;
@@ -117,7 +126,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   });
   const sky = new THREE.Mesh(new THREE.SphereGeometry(600, 32, 16), skyMat);
   scene.add(sky);
-  const STARS = opts.mobile ? 900 : 1800;
+  const STARS = opts.mobile ? 500 : 1800;
   const stars = points(STARS, pmat);
   {
     const a = stars.geometry.attributes;
@@ -209,7 +218,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   globe.position.copy(G);
   scene.add(globe);
   const R = 10;
-  const NODES = opts.mobile ? 1200 : 2200;
+  const NODES = opts.mobile ? 700 : 2200;
   const nodes = points(NODES, pmat);
   {
     const a = nodes.geometry.attributes; const gold = Math.PI * (3 - Math.sqrt(5));
@@ -236,7 +245,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   }
   const ring = new THREE.Mesh(new THREE.TorusGeometry(15, 0.03, 6, 200), new THREE.MeshBasicMaterial({ color: accent, transparent: true, opacity: 0.25 }));
   ring.rotation.x = Math.PI / 2.3; globe.add(ring);
-  const POOL = 140, TR = 7;
+  const POOL = opts.mobile ? 60 : 140, TR = opts.mobile ? 5 : 7;
   const pulses = Array.from({ length: POOL }, () => ({ arc: 0, t: 0, sp: 0, on: false }));
   const pp = points(POOL * TR, pmat); globe.add(pp);
   let pulseTotal = 0;
@@ -260,7 +269,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   platform(28, '#3ee6c4', 'BTG');
   const bCurve = new THREE.QuadraticBezierCurve3(V(-22, 3, 0), V(0, 18, 0), V(22, 3, 0));
   bridge.add(new THREE.Mesh(new THREE.TubeGeometry(bCurve, 80, 0.12, 6), new THREE.MeshBasicMaterial({ color: '#2a3550' })));
-  const FLOW = opts.mobile ? 1500 : 3500;
+  const FLOW = opts.mobile ? 700 : 3500;
   const flow = points(FLOW, pmat); bridge.add(flow);
   const flowSeed = Float32Array.from({ length: FLOW * 3 }, () => Math.random());
   // repositórios do incidente
@@ -293,7 +302,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
     b.position.set(gx * 6 + rnd(-0.6, 0.6), h / 2, gz * 6 + rnd(-0.6, 0.6));
     town.add(b);
     if (isClient) {
-      const light = new THREE.PointLight('#3ee6c4', 0, 18, 2); light.position.set(b.position.x, h + 2, b.position.z); town.add(light);
+      const light = new THREE.PointLight('#3ee6c4', 0, 18, 2); light.position.set(b.position.x, h + 2, b.position.z); if (!opts.mobile) town.add(light);
       const tag = label(clientNames[ci], '#3ee6c4', 56); tag.position.set(b.position.x, h + 3.2, b.position.z); tag.material.opacity = 0; town.add(tag);
       clients.push({ mat, light, tag }); ci++;
     }
@@ -481,6 +490,9 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
   const white = C('#ffffff');
   const clock = new THREE.Clock();
   let raf = 0, time = 0, spawnAcc = 0, lastWire = -1;
+  let pulsesDirty = true, flowDirty = true, paused = false, acc = 0, slow = 0, frames = 0, scale = 1;
+  // celular: 30 quadros por segundo bastam para o fundo e liberam a CPU/GPU para a rolagem
+  const minDt = opts.mobile && !reduced ? 1 / 30 : 0;
 
   function lerpKey(f: number) {
     const i = Math.min(KEYS.length - 2, Math.floor(f)), k = f - i, a = KEYS[i], b = KEYS[i + 1];
@@ -495,7 +507,16 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
 
   function frame() {
     raf = requestAnimationFrame(frame);
-    const dt = Math.min(clock.getDelta(), 0.05);
+    const raw = clock.getDelta();
+    if (paused) return;
+    acc += raw;
+    if (acc < minDt) return;
+    const interval = acc; const dt = Math.min(acc, 0.05); acc = 0;
+    // celular lento: se a média passar de ~40 ms por quadro, baixa a resolução do 3D (até 60%)
+    if (opts.mobile) {
+      slow = slow * 0.9 + interval * 1000 * 0.1; frames++;
+      if (frames > 45 && slow > 40 && scale > 0.6) { scale = Math.max(0.6, scale - 0.15); renderer.setPixelRatio(dpr * scale); pmat.uniforms.uPR.value = dpr * scale; resize(); frames = 0; }
+    }
     time += dt;
     uS += (u - uS) * Math.min(1, dt * 4);
     pointer.x += (pointer.tx - pointer.x) * 0.05; pointer.y += (pointer.ty - pointer.y) * 0.05;
@@ -519,7 +540,9 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
     globe.rotation.y += dt * 0.08;
     const gOn = uS > 2.2 && uS < 4.6;
     if (gOn) { spawnAcc += dt * 30; while (spawnAcc > 1) { const p = pulses.find((x) => !x.on); if (p) { p.on = true; p.arc = (Math.random() * arcs.length) | 0; p.t = 0; p.sp = 0.4 + Math.random() * 0.5; pulseTotal++; } spawnAcc--; } }
-    {
+    const anyPulse = gOn || pulses.some((x) => x.on);
+    if (anyPulse || pulsesDirty) {
+      pulsesDirty = anyPulse;
       const a = pp.geometry.attributes;
       for (let i = 0; i < POOL; i++) {
         const p = pulses[i];
@@ -542,6 +565,9 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
       const lp = local[4];
       const a = flow.geometry.attributes;
       const active = Math.floor(FLOW * Math.min(1, lp * 1.3));
+      const flowOn = uS >= 3.2 && uS <= 5.4 && active > 0;
+      if (flowOn || flowDirty) {
+      flowDirty = flowOn;
       for (let i = 0; i < FLOW; i++) {
         if (i >= active || uS < 3.2 || uS > 5.4) { (a.aAlpha.array as Float32Array)[i] = 0; continue; }
         const t = (flowSeed[i * 3] + time * (0.08 + flowSeed[i * 3 + 1] * 0.08)) % 1;
@@ -554,6 +580,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
         col.copy(cool).lerp(accent, t).toArray(a.aColor.array as Float32Array, i * 3);
       }
       a.position.needsUpdate = a.aSize.needsUpdate = a.aAlpha.needsUpdate = a.aColor.needsUpdate = true;
+      }
       // incidente: alerta e varredura nos 3 repositórios
       const inc = THREE.MathUtils.clamp((lp - 0.62) / 0.3, 0, 1);
       repos.forEach((r, i) => ((r.material as THREE.MeshStandardMaterial).emissiveIntensity = inc > 0 && inc < 1 ? 0.3 + Math.sin(time * 8 + i) * 0.25 : inc >= 1 && i === 2 ? 0.9 : 0));
@@ -591,6 +618,7 @@ export function createWorld(canvas: HTMLCanvasElement, opts: { mobile: boolean; 
     setLocal: (ch, p) => { local[ch] = p; },
     pulseCount: () => pulseTotal,
     setMode: (m) => office.setMode(m),
+    setPaused: (p) => { paused = p; },
     dispose: () => { cancelAnimationFrame(raf); ro.disconnect(); removeEventListener('pointermove', onMove); renderer.dispose(); },
   };
 }

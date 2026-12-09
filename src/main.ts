@@ -115,7 +115,7 @@ function render() {
           <div class="big-counter zero"><b>0</b><span class="mono">${t(story.bridge.lost)}</span></div>
         </div>
         <p class="ch-body reveal">${t(story.bridge.body)}</p>
-        <div class="incident" data-inc><p class="mono"><i></i>${t(story.bridge.incT)}</p><p>${t(story.bridge.incB)}</p><div class="inc-time"><s>dias</s> → <b>~15 min</b></div></div>
+        <div class="incident" data-inc><p class="mono"><i></i>${t(story.bridge.incT)}</p><p>${t(story.bridge.incB)}</p><div class="inc-time"><s>${lang === 'pt' ? 'dias' : 'days'}</s> → <b>~15 min</b></div></div>
         <div class="ch-cta reveal"><button class="btn btn-primary magnetic" data-case="btg">${t(ui.open)} ${arrow}</button></div>
       </div>
     </div>
@@ -292,7 +292,8 @@ let lenis: Lenis | null = null;
 let world: World | null = null;
 let lastFocus: HTMLElement | null = null;
 let mm: gsap.MatchMedia | null = null;
-let anchors: { y: number; k: number; el: HTMLElement }[] = [];
+let anchors: { y: number; k: number; el: HTMLElement; top: number; h: number }[] = [];
+let covers: { top: number; bottom: number }[] = [];
 let pixStart = 0;
 let altinha = 0;
 let mode: 'focus' | 'relax' = 'focus';
@@ -352,11 +353,14 @@ function toast(text: string) {
 // ---------- rolagem → câmera
 function measure() {
   const vh = innerHeight;
+  // seções opacas: quando uma delas cobre a tela inteira, o 3D pode parar de renderizar
+  // (no celular, também as quase opacas: o fundo fica congelado e a rolagem fica livre)
+  covers = [...document.querySelectorAll<HTMLElement>(mobile ? '.solid, .solid-soft, .once' : '.solid')].map((el) => { const r = el.getBoundingClientRect(); return { top: r.top + scrollY, bottom: r.bottom + scrollY }; });
   anchors = [...document.querySelectorAll<HTMLElement>('[data-k]')].map((el) => {
     const top = el.getBoundingClientRect().top + scrollY;
     const tall = el.classList.contains('tall');
     const y = el.id === 'top' ? 0 : Math.max(0, tall ? top + (el.offsetHeight - vh) * 0.28 : top + el.offsetHeight / 2 - vh / 2);
-    return { y, k: +el.dataset.k!, el };
+    return { y, k: +el.dataset.k!, el, top, h: el.offsetHeight };
   });
 }
 function onScroll() {
@@ -370,15 +374,17 @@ function onScroll() {
   world?.setU(u);
   // flash na passagem janela → setup
   const fl = Math.max(0, 1 - Math.abs(u - 1.45) / 0.18);
-  document.querySelector<HTMLElement>('.flash')!.style.opacity = String(fl);
+  const flash = document.querySelector<HTMLElement>('.flash')!; const fo = fl.toFixed(3); if (flash.style.opacity !== fo) flash.style.opacity = fo;
   // capítulo atual
   const nearest = Object.keys(CH_LABEL).map(Number).reduce((a, b) => (Math.abs(b - u) < Math.abs(a - u) ? b : a));
   const chn = document.querySelector('[data-chn]');
   if (chn && chn.textContent !== CH_LABEL[nearest]) chn.textContent = CH_LABEL[nearest];
   // progresso local dos capítulos
+  const vh = innerHeight;
+  world?.setPaused(covers.some((c) => y >= c.top && y + vh <= c.bottom));
   for (const a of anchors) {
-    const top = a.el.getBoundingClientRect().top;
-    const lp = Math.min(1, Math.max(0, -top / Math.max(1, a.el.offsetHeight - innerHeight)));
+    // usa as posições medidas em measure(): sem ler layout a cada evento de rolagem
+    const lp = Math.min(1, Math.max(0, (y - a.top) / Math.max(1, a.h - vh)));
     world?.setLocal(a.k, lp);
     if (a.k === 4) {
       const mig = document.querySelector('[data-mig]');
