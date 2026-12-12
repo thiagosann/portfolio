@@ -141,7 +141,7 @@
 .en-layers li { padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; font-size: 14px; color: #c4c9d4; }
 @media (max-width: 860px) { .en-sec { grid-template-columns: 1fr; } }
 
-/* revisão PIX-2.0: outbox, broker fora do ar, reentrega, 8 contadores */
+/* outbox, broker fora do ar, reentrega, 8 contadores */
 .en-stats { grid-template-columns: repeat(8, 1fr); }
 @media (max-width: 1100px) { .en-stats { grid-template-columns: repeat(4, 1fr); } .en-stats div:nth-child(-n+4) { border-bottom: 1px solid var(--line); } .en-stats div:nth-child(4) { border-right: 0; } .en-stats div:nth-child(3) { border-right: 1px solid var(--line); } }
 .bk-col:first-child { align-content: center; }

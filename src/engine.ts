@@ -6,7 +6,7 @@
 //   claim com UPDATE condicional, fila de retry com TTL, consulta antes de reenviar, razão (D/C) e conciliação
 // - Cache-aside de DICT (chave → conta) com TTL
 // - Segurança: idempotência por payload, HMAC-SHA256 (WebCrypto), rate limit (token bucket), SQL injection vs. query parametrizada
-// Revisão de fidelidade feita pela equipe do PIX-2.0 (só conceitos e padrões de mercado).
+// Modelagem baseada em conceitos e padrões de mercado de Pix (sem código de terceiros).
 import './engine.css';
 import initSqlJs, { type Database, type SqlValue } from 'sql.js';
 import wasmUrl from 'sql.js/dist/sql-wasm.wasm?url';
